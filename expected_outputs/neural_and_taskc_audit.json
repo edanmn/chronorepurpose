@@ -1,0 +1,210 @@
+{
+  "21.04_to_23.02": {
+    "DistMult": {
+      "TaskA_G0": {
+        "n_pairs": 4621,
+        "MRR": 0.0077,
+        "Hits@10": 0.0136,
+        "Hits@50": 0.0777
+      },
+      "TaskA_G3": {
+        "n_pairs": 4621,
+        "MRR": 0.0145,
+        "Hits@10": 0.0288,
+        "Hits@50": 0.114
+      },
+      "TaskC_G0": {
+        "n_pairs": 2325,
+        "MRR": 0.0042,
+        "Hits@10": 0.0082,
+        "Hits@50": 0.0387
+      },
+      "TaskC_G3": {
+        "n_pairs": 2325,
+        "MRR": 0.018,
+        "Hits@10": 0.0357,
+        "Hits@50": 0.1101
+      }
+    },
+    "RGCN": {
+      "TaskA_G0": {
+        "n_pairs": 4621,
+        "MRR": 0.009,
+        "Hits@10": 0.0132,
+        "Hits@50": 0.0439
+      },
+      "TaskA_G1": {
+        "n_pairs": 4621,
+        "MRR": 0.0094,
+        "Hits@10": 0.0132,
+        "Hits@50": 0.0489
+      },
+      "TaskA_G2a": {
+        "n_pairs": 4621,
+        "MRR": 0.0089,
+        "Hits@10": 0.0115,
+        "Hits@50": 0.0541
+      },
+      "TaskA_G3": {
+        "n_pairs": 4621,
+        "MRR": 0.0079,
+        "Hits@10": 0.0113,
+        "Hits@50": 0.0452
+      },
+      "TaskC_G0": {
+        "n_pairs": 2325,
+        "MRR": 0.0038,
+        "Hits@10": 0.0056,
+        "Hits@50": 0.0202
+      },
+      "TaskC_G2a": {
+        "n_pairs": 2325,
+        "MRR": 0.0042,
+        "Hits@10": 0.0022,
+        "Hits@50": 0.0409
+      },
+      "TaskC_G3": {
+        "n_pairs": 2325,
+        "MRR": 0.0032,
+        "Hits@10": 0.0013,
+        "Hits@50": 0.0219
+      }
+    },
+    "IncompleteProvenance_30pct_on_G0": {
+      "RGCN_Naive_Unfiltered": {
+        "n_pairs": 4621,
+        "MRR": 0.0091,
+        "Hits@10": 0.0136,
+        "Hits@50": 0.045
+      },
+      "RGCN_Partial_Filter": {
+        "n_pairs": 4621,
+        "MRR": 0.0091,
+        "Hits@10": 0.0126,
+        "Hits@50": 0.0472
+      },
+      "RGCN_Aggressive_CleanOnly": {
+        "n_pairs": 4621,
+        "MRR": 0.0083,
+        "Hits@10": 0.0121,
+        "Hits@50": 0.0433
+      },
+      "RGCN_Oracle_100pct_Clean": {
+        "n_pairs": 4621,
+        "MRR": 0.009,
+        "Hits@10": 0.0132,
+        "Hits@50": 0.0439
+      },
+      "RGCN_Invariant_MultiEnv_Ours": {
+        "n_pairs": 4621,
+        "MRR": 0.0097,
+        "Hits@10": 0.0156,
+        "Hits@50": 0.0569
+      }
+    }
+  },
+  "23.02_to_25.03": {
+    "DistMult": {
+      "TaskA_G0": {
+        "n_pairs": 1922,
+        "MRR": 0.0157,
+        "Hits@10": 0.0395,
+        "Hits@50": 0.1363
+      },
+      "TaskA_G3": {
+        "n_pairs": 1922,
+        "MRR": 0.0216,
+        "Hits@10": 0.0515,
+        "Hits@50": 0.1675
+      },
+      "TaskC_G0": {
+        "n_pairs": 495,
+        "MRR": 0.015,
+        "Hits@10": 0.0283,
+        "Hits@50": 0.101
+      },
+      "TaskC_G3": {
+        "n_pairs": 495,
+        "MRR": 0.0358,
+        "Hits@10": 0.0788,
+        "Hits@50": 0.2283
+      }
+    },
+    "RGCN": {
+      "TaskA_G0": {
+        "n_pairs": 1922,
+        "MRR": 0.012,
+        "Hits@10": 0.0198,
+        "Hits@50": 0.0666
+      },
+      "TaskA_G1": {
+        "n_pairs": 1922,
+        "MRR": 0.0118,
+        "Hits@10": 0.0219,
+        "Hits@50": 0.0661
+      },
+      "TaskA_G2a": {
+        "n_pairs": 1922,
+        "MRR": 0.0109,
+        "Hits@10": 0.0198,
+        "Hits@50": 0.0578
+      },
+      "TaskA_G3": {
+        "n_pairs": 1922,
+        "MRR": 0.011,
+        "Hits@10": 0.0193,
+        "Hits@50": 0.0593
+      },
+      "TaskC_G0": {
+        "n_pairs": 495,
+        "MRR": 0.0069,
+        "Hits@10": 0.0081,
+        "Hits@50": 0.0303
+      },
+      "TaskC_G2a": {
+        "n_pairs": 495,
+        "MRR": 0.0027,
+        "Hits@10": 0.002,
+        "Hits@50": 0.0061
+      },
+      "TaskC_G3": {
+        "n_pairs": 495,
+        "MRR": 0.0042,
+        "Hits@10": 0.002,
+        "Hits@50": 0.004
+      }
+    },
+    "IncompleteProvenance_30pct_on_G0": {
+      "RGCN_Naive_Unfiltered": {
+        "n_pairs": 1922,
+        "MRR": 0.0115,
+        "Hits@10": 0.0193,
+        "Hits@50": 0.0645
+      },
+      "RGCN_Partial_Filter": {
+        "n_pairs": 1922,
+        "MRR": 0.0111,
+        "Hits@10": 0.0203,
+        "Hits@50": 0.0624
+      },
+      "RGCN_Aggressive_CleanOnly": {
+        "n_pairs": 1922,
+        "MRR": 0.0104,
+        "Hits@10": 0.0213,
+        "Hits@50": 0.0692
+      },
+      "RGCN_Oracle_100pct_Clean": {
+        "n_pairs": 1922,
+        "MRR": 0.012,
+        "Hits@10": 0.0198,
+        "Hits@50": 0.0666
+      },
+      "RGCN_Invariant_MultiEnv_Ours": {
+        "n_pairs": 1922,
+        "MRR": 0.0114,
+        "Hits@10": 0.0208,
+        "Hits@50": 0.0718
+      }
+    }
+  }
+}

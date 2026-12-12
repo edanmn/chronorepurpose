@@ -1,0 +1,884 @@
+{
+  "21.04_to_23.02": {
+    "integrity": {
+      "total_novel_p34": 4621,
+      "excluded_new_drug_not_in_t0": 830,
+      "excluded_new_disease_not_in_t0": 2036,
+      "excluded_ontology_ancestor_overlap": 785,
+      "strict_repurposing_pairs": 970
+    },
+    "random_baseline": {
+      "n_cand": 3211,
+      "MRR": 0.0027,
+      "Hits@10": 0.0031
+    },
+    "G0_clean_hist": {
+      "2Hop": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 51.6,
+        "MRR": 0.0033,
+        "MRR_95CI": [
+          0.0025,
+          0.0043
+        ],
+        "Hits@10": 0.0062,
+        "Hits@10_95CI": [
+          0.0011,
+          0.012
+        ],
+        "Hits@50": 0.0278
+      },
+      "ResourceAlloc": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 51.6,
+        "MRR": 0.0051,
+        "MRR_95CI": [
+          0.0037,
+          0.0067
+        ],
+        "Hits@10": 0.0052,
+        "Hits@10_95CI": [
+          0.0011,
+          0.0097
+        ],
+        "Hits@50": 0.0474
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.006,
+        "MRR_95CI": [
+          0.0039,
+          0.0086
+        ],
+        "Hits@10": 0.0072,
+        "Hits@10_95CI": [
+          0.0021,
+          0.0128
+        ],
+        "Hits@50": 0.0443
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0084,
+        "MRR_95CI": [
+          0.0063,
+          0.0111
+        ],
+        "Hits@10": 0.0165,
+        "Hits@10_95CI": [
+          0.0074,
+          0.0271
+        ],
+        "Hits@50": 0.0784
+      }
+    },
+    "G1_indep_new_bio": {
+      "2Hop": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 56.6,
+        "MRR": 0.0032,
+        "MRR_95CI": [
+          0.0026,
+          0.0041
+        ],
+        "Hits@10": 0.0031,
+        "Hits@10_95CI": [
+          0.0,
+          0.0072
+        ],
+        "Hits@50": 0.0206
+      },
+      "ResourceAlloc": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 56.6,
+        "MRR": 0.0062,
+        "MRR_95CI": [
+          0.0044,
+          0.0085
+        ],
+        "Hits@10": 0.0144,
+        "Hits@10_95CI": [
+          0.0076,
+          0.0226
+        ],
+        "Hits@50": 0.0454
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0046,
+        "MRR_95CI": [
+          0.0036,
+          0.0062
+        ],
+        "Hits@10": 0.0052,
+        "Hits@10_95CI": [
+          0.001,
+          0.01
+        ],
+        "Hits@50": 0.0392
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0065,
+        "MRR_95CI": [
+          0.0049,
+          0.0086
+        ],
+        "Hits@10": 0.0062,
+        "Hits@10_95CI": [
+          0.002,
+          0.0117
+        ],
+        "Hits@50": 0.0557
+      }
+    },
+    "G3_minus_DirectCirc": {
+      "2Hop": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 26.8,
+        "MRR": 0.0098,
+        "MRR_95CI": [
+          0.0071,
+          0.0133
+        ],
+        "Hits@10": 0.0175,
+        "Hits@10_95CI": [
+          0.0086,
+          0.0277
+        ],
+        "Hits@50": 0.0794
+      },
+      "ResourceAlloc": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 26.8,
+        "MRR": 0.0149,
+        "MRR_95CI": [
+          0.0099,
+          0.0212
+        ],
+        "Hits@10": 0.0278,
+        "Hits@10_95CI": [
+          0.0157,
+          0.0437
+        ],
+        "Hits@50": 0.1134
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0131,
+        "MRR_95CI": [
+          0.0097,
+          0.017
+        ],
+        "Hits@10": 0.0299,
+        "Hits@10_95CI": [
+          0.0187,
+          0.043
+        ],
+        "Hits@50": 0.0907
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0175,
+        "MRR_95CI": [
+          0.0135,
+          0.0223
+        ],
+        "Hits@10": 0.0392,
+        "Hits@10_95CI": [
+          0.0266,
+          0.0512
+        ],
+        "Hits@50": 0.1423
+      }
+    },
+    "G3_unmodified": {
+      "2Hop": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0267,
+        "MRR_95CI": [
+          0.0191,
+          0.0363
+        ],
+        "Hits@10": 0.0557,
+        "Hits@10_95CI": [
+          0.039,
+          0.0745
+        ],
+        "Hits@50": 0.1546
+      },
+      "ResourceAlloc": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0398,
+        "MRR_95CI": [
+          0.0297,
+          0.0524
+        ],
+        "Hits@10": 0.0742,
+        "Hits@10_95CI": [
+          0.0536,
+          0.0976
+        ],
+        "Hits@50": 0.2093
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0355,
+        "MRR_95CI": [
+          0.0265,
+          0.0463
+        ],
+        "Hits@10": 0.0711,
+        "Hits@10_95CI": [
+          0.0512,
+          0.0928
+        ],
+        "Hits@50": 0.1763
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 970,
+        "n_drugs": 552,
+        "n_cand_universe": 3211,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0485,
+        "MRR_95CI": [
+          0.0345,
+          0.0732
+        ],
+        "Hits@10": 0.0856,
+        "Hits@10_95CI": [
+          0.0638,
+          0.1164
+        ],
+        "Hits@50": 0.2619
+      }
+    }
+  },
+  "23.02_to_25.03": {
+    "integrity": {
+      "total_novel_p34": 1922,
+      "excluded_new_drug_not_in_t0": 543,
+      "excluded_new_disease_not_in_t0": 311,
+      "excluded_ontology_ancestor_overlap": 675,
+      "strict_repurposing_pairs": 393
+    },
+    "random_baseline": {
+      "n_cand": 4026,
+      "MRR": 0.0022,
+      "Hits@10": 0.0025
+    },
+    "G0_clean_hist": {
+      "2Hop": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 52.2,
+        "MRR": 0.0052,
+        "MRR_95CI": [
+          0.0031,
+          0.0079
+        ],
+        "Hits@10": 0.0153,
+        "Hits@10_95CI": [
+          0.0046,
+          0.0298
+        ],
+        "Hits@50": 0.0458
+      },
+      "ResourceAlloc": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 52.2,
+        "MRR": 0.0092,
+        "MRR_95CI": [
+          0.0049,
+          0.0153
+        ],
+        "Hits@10": 0.0254,
+        "Hits@10_95CI": [
+          0.0115,
+          0.0439
+        ],
+        "Hits@50": 0.0636
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.008,
+        "MRR_95CI": [
+          0.0048,
+          0.0128
+        ],
+        "Hits@10": 0.0178,
+        "Hits@10_95CI": [
+          0.0052,
+          0.0322
+        ],
+        "Hits@50": 0.056
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0138,
+        "MRR_95CI": [
+          0.0084,
+          0.0209
+        ],
+        "Hits@10": 0.0254,
+        "Hits@10_95CI": [
+          0.0114,
+          0.0428
+        ],
+        "Hits@50": 0.0891
+      }
+    },
+    "G1_indep_new_bio": {
+      "2Hop": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 42.2,
+        "MRR": 0.0072,
+        "MRR_95CI": [
+          0.0029,
+          0.0129
+        ],
+        "Hits@10": 0.0102,
+        "Hits@10_95CI": [
+          0.0025,
+          0.0211
+        ],
+        "Hits@50": 0.0382
+      },
+      "ResourceAlloc": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 42.2,
+        "MRR": 0.0086,
+        "MRR_95CI": [
+          0.0043,
+          0.0146
+        ],
+        "Hits@10": 0.0153,
+        "Hits@10_95CI": [
+          0.005,
+          0.0284
+        ],
+        "Hits@50": 0.0585
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0102,
+        "MRR_95CI": [
+          0.0055,
+          0.0167
+        ],
+        "Hits@10": 0.0178,
+        "Hits@10_95CI": [
+          0.0055,
+          0.0323
+        ],
+        "Hits@50": 0.0738
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0112,
+        "MRR_95CI": [
+          0.0062,
+          0.0173
+        ],
+        "Hits@10": 0.0127,
+        "Hits@10_95CI": [
+          0.0025,
+          0.0268
+        ],
+        "Hits@50": 0.0865
+      }
+    },
+    "G3_minus_DirectCirc": {
+      "2Hop": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 28.8,
+        "MRR": 0.0086,
+        "MRR_95CI": [
+          0.0041,
+          0.0144
+        ],
+        "Hits@10": 0.0178,
+        "Hits@10_95CI": [
+          0.0052,
+          0.0335
+        ],
+        "Hits@50": 0.0611
+      },
+      "ResourceAlloc": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 28.8,
+        "MRR": 0.0116,
+        "MRR_95CI": [
+          0.0055,
+          0.0191
+        ],
+        "Hits@10": 0.0204,
+        "Hits@10_95CI": [
+          0.0074,
+          0.036
+        ],
+        "Hits@50": 0.0687
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0123,
+        "MRR_95CI": [
+          0.007,
+          0.0192
+        ],
+        "Hits@10": 0.028,
+        "Hits@10_95CI": [
+          0.0105,
+          0.0486
+        ],
+        "Hits@50": 0.084
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.01,
+        "MRR_95CI": [
+          0.0072,
+          0.0135
+        ],
+        "Hits@10": 0.0204,
+        "Hits@10_95CI": [
+          0.0073,
+          0.0359
+        ],
+        "Hits@50": 0.1094
+      }
+    },
+    "G3_unmodified": {
+      "2Hop": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0274,
+        "MRR_95CI": [
+          0.0174,
+          0.039
+        ],
+        "Hits@10": 0.0509,
+        "Hits@10_95CI": [
+          0.0283,
+          0.0774
+        ],
+        "Hits@50": 0.145
+      },
+      "ResourceAlloc": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0362,
+        "MRR_95CI": [
+          0.0246,
+          0.0499
+        ],
+        "Hits@10": 0.0712,
+        "Hits@10_95CI": [
+          0.0429,
+          0.1003
+        ],
+        "Hits@50": 0.1985
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0386,
+        "MRR_95CI": [
+          0.0267,
+          0.0529
+        ],
+        "Hits@10": 0.0763,
+        "Hits@10_95CI": [
+          0.0485,
+          0.1076
+        ],
+        "Hits@50": 0.1628
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 393,
+        "n_drugs": 266,
+        "n_cand_universe": 4026,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0511,
+        "MRR_95CI": [
+          0.0365,
+          0.0658
+        ],
+        "Hits@10": 0.1043,
+        "Hits@10_95CI": [
+          0.0733,
+          0.1363
+        ],
+        "Hits@50": 0.2494
+      }
+    }
+  },
+  "25.03_to_25.12": {
+    "integrity": {
+      "total_novel_p34": 350,
+      "excluded_new_drug_not_in_t0": 3,
+      "excluded_new_disease_not_in_t0": 2,
+      "excluded_ontology_ancestor_overlap": 115,
+      "strict_repurposing_pairs": 230
+    },
+    "random_baseline": {
+      "n_cand": 4274,
+      "MRR": 0.0021,
+      "Hits@10": 0.0023
+    },
+    "G0_clean_hist": {
+      "2Hop": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 63.5,
+        "MRR": 0.0059,
+        "MRR_95CI": [
+          0.0027,
+          0.0099
+        ],
+        "Hits@10": 0.0174,
+        "Hits@10_95CI": [
+          0.0042,
+          0.0349
+        ],
+        "Hits@50": 0.0565
+      },
+      "ResourceAlloc": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 63.5,
+        "MRR": 0.007,
+        "MRR_95CI": [
+          0.0024,
+          0.0144
+        ],
+        "Hits@10": 0.0087,
+        "Hits@10_95CI": [
+          0.0,
+          0.0221
+        ],
+        "Hits@50": 0.0478
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0071,
+        "MRR_95CI": [
+          0.0039,
+          0.0107
+        ],
+        "Hits@10": 0.0174,
+        "Hits@10_95CI": [
+          0.0042,
+          0.0349
+        ],
+        "Hits@50": 0.0391
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0075,
+        "MRR_95CI": [
+          0.0049,
+          0.0111
+        ],
+        "Hits@10": 0.0043,
+        "Hits@10_95CI": [
+          0.0,
+          0.0154
+        ],
+        "Hits@50": 0.0739
+      }
+    },
+    "G1_indep_new_bio": {
+      "2Hop": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 20.4,
+        "MRR": 0.0134,
+        "MRR_95CI": [
+          0.0058,
+          0.0228
+        ],
+        "Hits@10": 0.0261,
+        "Hits@10_95CI": [
+          0.0062,
+          0.0479
+        ],
+        "Hits@50": 0.0783
+      },
+      "ResourceAlloc": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 20.4,
+        "MRR": 0.0115,
+        "MRR_95CI": [
+          0.0054,
+          0.0199
+        ],
+        "Hits@10": 0.0174,
+        "Hits@10_95CI": [
+          0.002,
+          0.035
+        ],
+        "Hits@50": 0.087
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0141,
+        "MRR_95CI": [
+          0.0067,
+          0.0236
+        ],
+        "Hits@10": 0.0261,
+        "Hits@10_95CI": [
+          0.0062,
+          0.0479
+        ],
+        "Hits@50": 0.0957
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0161,
+        "MRR_95CI": [
+          0.0085,
+          0.0263
+        ],
+        "Hits@10": 0.0174,
+        "Hits@10_95CI": [
+          0.0042,
+          0.0359
+        ],
+        "Hits@50": 0.113
+      }
+    },
+    "G3_minus_DirectCirc": {
+      "2Hop": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 8.3,
+        "MRR": 0.011,
+        "MRR_95CI": [
+          0.0043,
+          0.0207
+        ],
+        "Hits@10": 0.0174,
+        "Hits@10_95CI": [
+          0.002,
+          0.035
+        ],
+        "Hits@50": 0.0478
+      },
+      "ResourceAlloc": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 8.3,
+        "MRR": 0.0064,
+        "MRR_95CI": [
+          0.0034,
+          0.0109
+        ],
+        "Hits@10": 0.0087,
+        "Hits@10_95CI": [
+          0.0,
+          0.0219
+        ],
+        "Hits@50": 0.0348
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0121,
+        "MRR_95CI": [
+          0.0055,
+          0.0208
+        ],
+        "Hits@10": 0.0217,
+        "Hits@10_95CI": [
+          0.0043,
+          0.0427
+        ],
+        "Hits@50": 0.0826
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0171,
+        "MRR_95CI": [
+          0.0074,
+          0.0263
+        ],
+        "Hits@10": 0.0304,
+        "Hits@10_95CI": [
+          0.0087,
+          0.0518
+        ],
+        "Hits@50": 0.0826
+      }
+    },
+    "G3_unmodified": {
+      "2Hop": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0152,
+        "MRR_95CI": [
+          0.0061,
+          0.0274
+        ],
+        "Hits@10": 0.0304,
+        "Hits@10_95CI": [
+          0.0107,
+          0.0574
+        ],
+        "Hits@50": 0.0609
+      },
+      "ResourceAlloc": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0144,
+        "MRR_95CI": [
+          0.0055,
+          0.0271
+        ],
+        "Hits@10": 0.0304,
+        "Hits@10_95CI": [
+          0.0088,
+          0.0575
+        ],
+        "Hits@50": 0.0522
+      },
+      "LogReg_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0205,
+        "MRR_95CI": [
+          0.0101,
+          0.0338
+        ],
+        "Hits@10": 0.0435,
+        "Hits@10_95CI": [
+          0.0175,
+          0.0721
+        ],
+        "Hits@50": 0.1217
+      },
+      "HistGB_GraphML": {
+        "n_pairs": 230,
+        "n_drugs": 217,
+        "n_cand_universe": 4274,
+        "pct_zero_score": 0.0,
+        "MRR": 0.0266,
+        "MRR_95CI": [
+          0.0118,
+          0.0434
+        ],
+        "Hits@10": 0.0435,
+        "Hits@10_95CI": [
+          0.0177,
+          0.0706
+        ],
+        "Hits@50": 0.0826
+      }
+    }
+  }
+}

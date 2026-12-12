@@ -1,0 +1,687 @@
+{
+  "S_therapeutic_role_breakdown": {
+    "therapeutic": 67,
+    "perioperative_bundle": 12,
+    "procedural_analgesia_sedation": 19,
+    "comparator_or_conditioning": 2,
+    "supportive_symptom": 1,
+    "adverse_event_or_safety": 4
+  },
+  "S_therapeutic_n75_results": {
+    "2Hop": {
+      "G0": {
+        "MRR": 0.0013,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0
+      },
+      "G3_minus_C": {
+        "MRR": 0.0043,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0597
+      },
+      "G3": {
+        "MRR": 0.0077,
+        "Hits@10": 0.0,
+        "Hits@50": 0.1045
+      }
+    },
+    "ResourceAlloc": {
+      "G0": {
+        "MRR": 0.0094,
+        "Hits@10": 0.0149,
+        "Hits@50": 0.0299
+      },
+      "G3_minus_C": {
+        "MRR": 0.0055,
+        "Hits@10": 0.0,
+        "Hits@50": 0.1045
+      },
+      "G3": {
+        "MRR": 0.008,
+        "Hits@10": 0.0,
+        "Hits@50": 0.1045
+      }
+    },
+    "LogReg_GraphML": {
+      "G0": {
+        "MRR": 0.0026,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0149
+      },
+      "G3_minus_C": {
+        "MRR": 0.008,
+        "Hits@10": 0.0299,
+        "Hits@50": 0.0896
+      },
+      "G3": {
+        "MRR": 0.0142,
+        "Hits@10": 0.0597,
+        "Hits@50": 0.1343
+      }
+    },
+    "HistGB_GraphML": {
+      "G0": {
+        "MRR": 0.0054,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0896
+      },
+      "G3_minus_C": {
+        "MRR": 0.0069,
+        "Hits@10": 0.0149,
+        "Hits@50": 0.0746
+      },
+      "G3": {
+        "MRR": 0.0157,
+        "Hits@10": 0.0299,
+        "Hits@50": 0.1343
+      }
+    },
+    "DistMult_5seed": {
+      "G0": {
+        "MRR_mean": 0.0337,
+        "MRR_std": 0.0118,
+        "Hits@10_mean": 0.0597
+      },
+      "G3m": {
+        "MRR_mean": 0.0406,
+        "MRR_std": 0.0137,
+        "Hits@10_mean": 0.0776
+      },
+      "G3": {
+        "MRR_mean": 0.0413,
+        "MRR_std": 0.0132,
+        "Hits@10_mean": 0.0866
+      }
+    },
+    "HeteroRGCN_5seed": {
+      "G0": {
+        "MRR_mean": 0.0196,
+        "MRR_std": 0.0055,
+        "Hits@10_mean": 0.0388
+      },
+      "G3m": {
+        "MRR_mean": 0.0191,
+        "MRR_std": 0.0039,
+        "Hits@10_mean": 0.0388
+      },
+      "G3": {
+        "MRR_mean": 0.0186,
+        "MRR_std": 0.0046,
+        "Hits@10_mean": 0.0358
+      }
+    }
+  },
+  "RGCN_SettingA_vs_SettingB": {
+    "SettingA_Retrained": {
+      "S_strict": {
+        "G3m": {
+          "MRR_mean": 0.0136,
+          "MRR_std": 0.0026
+        },
+        "G3": {
+          "MRR_mean": 0.0137,
+          "MRR_std": 0.0025
+        }
+      },
+      "S_verified": {
+        "G3m": {
+          "MRR_mean": 0.0304,
+          "MRR_std": 0.0116
+        },
+        "G3": {
+          "MRR_mean": 0.0303,
+          "MRR_std": 0.0114
+        }
+      },
+      "S_therapeutic": {
+        "G3m": {
+          "MRR_mean": 0.0191,
+          "MRR_std": 0.0039
+        },
+        "G3": {
+          "MRR_mean": 0.0186,
+          "MRR_std": 0.0046
+        }
+      }
+    },
+    "SettingB_G0Weights_ContempInf": {
+      "S_strict": {
+        "G3m": {
+          "MRR_mean": 0.0147,
+          "MRR_std": 0.0016
+        },
+        "G3": {
+          "MRR_mean": 0.0145,
+          "MRR_std": 0.0017
+        }
+      },
+      "S_verified": {
+        "G3m": {
+          "MRR_mean": 0.0316,
+          "MRR_std": 0.0059
+        },
+        "G3": {
+          "MRR_mean": 0.0316,
+          "MRR_std": 0.0059
+        }
+      },
+      "S_therapeutic": {
+        "G3m": {
+          "MRR_mean": 0.0219,
+          "MRR_std": 0.0079
+        },
+        "G3": {
+          "MRR_mean": 0.0219,
+          "MRR_std": 0.0079
+        }
+      }
+    }
+  },
+  "Stats_10k_Bootstrap_Ensemble": {
+    "S_strict": {
+      "HistGB_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0138,
+          "Drug_CI": [
+            -0.0191,
+            -0.0087
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0192,
+            -0.0088
+          ],
+          "Dis_p": 0.0001
+        },
+        "Diff_G3": {
+          "est": 0.025,
+          "Drug_CI": [
+            0.0095,
+            0.0468
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0134,
+            0.0381
+          ],
+          "Dis_p": 0.0001
+        },
+        "Delta_circ": {
+          "est": 0.0302,
+          "Drug_CI": [
+            0.0154,
+            0.0517
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0197,
+            0.0423
+          ],
+          "Dis_p": 0.0001,
+          "Dis_lt_1e4": true
+        }
+      },
+      "RA_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0171,
+          "Drug_CI": [
+            -0.0219,
+            -0.0126
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0222,
+            -0.0125
+          ],
+          "Dis_p": 0.0001
+        },
+        "Diff_G3": {
+          "est": 0.0163,
+          "Drug_CI": [
+            0.0049,
+            0.0287
+          ],
+          "Drug_p": 0.0024,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            0.0053,
+            0.0287
+          ],
+          "Dis_p": 0.0028
+        },
+        "Delta_circ": {
+          "est": 0.024,
+          "Drug_CI": [
+            0.0155,
+            0.0342
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0152,
+            0.0346
+          ],
+          "Dis_p": 0.0001,
+          "Dis_lt_1e4": true
+        }
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Diff_G0": {
+          "est": -0.0066,
+          "Drug_CI": [
+            -0.0144,
+            0.0004
+          ],
+          "Drug_p": 0.063,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0115,
+            -0.0018
+          ],
+          "Dis_p": 0.008
+        },
+        "Diff_G3": {
+          "est": 0.0348,
+          "Drug_CI": [
+            0.0179,
+            0.0575
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0232,
+            0.048
+          ],
+          "Dis_p": 0.0001
+        },
+        "Delta_circ": {
+          "est": 0.0309,
+          "Drug_CI": [
+            0.016,
+            0.0528
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0203,
+            0.043
+          ],
+          "Dis_p": 0.0001,
+          "Dis_lt_1e4": true
+        }
+      }
+    },
+    "S_verified": {
+      "HistGB_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0322,
+          "Drug_CI": [
+            -0.0477,
+            -0.0181
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0483,
+            -0.0168
+          ],
+          "Dis_p": 0.0001
+        },
+        "Diff_G3": {
+          "est": -0.0157,
+          "Drug_CI": [
+            -0.0361,
+            0.0107
+          ],
+          "Drug_p": 0.2044,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0399,
+            0.0137
+          ],
+          "Dis_p": 0.2578
+        },
+        "Delta_circ": {
+          "est": 0.0153,
+          "Drug_CI": [
+            0.001,
+            0.0387
+          ],
+          "Drug_p": 0.021,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            0.001,
+            0.0399
+          ],
+          "Dis_p": 0.0202,
+          "Dis_lt_1e4": false
+        }
+      },
+      "RA_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0306,
+          "Drug_CI": [
+            -0.0478,
+            -0.0132
+          ],
+          "Drug_p": 0.001,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0486,
+            -0.0115
+          ],
+          "Dis_p": 0.002
+        },
+        "Diff_G3": {
+          "est": -0.0303,
+          "Drug_CI": [
+            -0.0458,
+            -0.0165
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.048,
+            -0.0142
+          ],
+          "Dis_p": 0.0001
+        },
+        "Delta_circ": {
+          "est": 0.0027,
+          "Drug_CI": [
+            -0.0008,
+            0.0072
+          ],
+          "Drug_p": 0.1562,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0009,
+            0.0076
+          ],
+          "Dis_p": 0.1746,
+          "Dis_lt_1e4": false
+        }
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Diff_G0": {
+          "est": -0.0264,
+          "Drug_CI": [
+            -0.0461,
+            -0.0103
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0408,
+            -0.0117
+          ],
+          "Dis_p": 0.0001
+        },
+        "Diff_G3": {
+          "est": -0.0056,
+          "Drug_CI": [
+            -0.0308,
+            0.0236
+          ],
+          "Drug_p": 0.6602,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0293,
+            0.0263
+          ],
+          "Dis_p": 0.6742
+        },
+        "Delta_circ": {
+          "est": 0.0164,
+          "Drug_CI": [
+            0.0026,
+            0.0401
+          ],
+          "Drug_p": 0.0002,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            0.0029,
+            0.0411
+          ],
+          "Dis_p": 0.0001,
+          "Dis_lt_1e4": true
+        }
+      }
+    },
+    "S_therapeutic": {
+      "HistGB_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0283,
+          "Drug_CI": [
+            -0.0472,
+            -0.0124
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0499,
+            -0.0112
+          ],
+          "Dis_p": 0.0001
+        },
+        "Diff_G3": {
+          "est": -0.0256,
+          "Drug_CI": [
+            -0.0468,
+            -0.0055
+          ],
+          "Drug_p": 0.013,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0523,
+            -0.0031
+          ],
+          "Dis_p": 0.0286
+        },
+        "Delta_circ": {
+          "est": 0.0081,
+          "Drug_CI": [
+            -0.0002,
+            0.0207
+          ],
+          "Drug_p": 0.065,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0006,
+            0.0202
+          ],
+          "Dis_p": 0.0832,
+          "Dis_lt_1e4": false
+        }
+      },
+      "RA_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0243,
+          "Drug_CI": [
+            -0.0471,
+            -0.0013
+          ],
+          "Drug_p": 0.0376,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0487,
+            -0.0
+          ],
+          "Dis_p": 0.0496
+        },
+        "Diff_G3": {
+          "est": -0.0333,
+          "Drug_CI": [
+            -0.054,
+            -0.0162
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            -0.0586,
+            -0.0138
+          ],
+          "Dis_p": 0.0001
+        },
+        "Delta_circ": {
+          "est": 0.0018,
+          "Drug_CI": [
+            -0.0021,
+            0.0071
+          ],
+          "Drug_p": 0.5064,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0022,
+            0.0074
+          ],
+          "Dis_p": 0.4884,
+          "Dis_lt_1e4": false
+        }
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Diff_G0": {
+          "est": -0.0141,
+          "Drug_CI": [
+            -0.0284,
+            -0.0035
+          ],
+          "Drug_p": 0.0018,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0278,
+            -0.0037
+          ],
+          "Dis_p": 0.0014
+        },
+        "Diff_G3": {
+          "est": -0.0029,
+          "Drug_CI": [
+            -0.0182,
+            0.013
+          ],
+          "Drug_p": 0.7036,
+          "Drug_lt_1e4": false,
+          "Dis_CI": [
+            -0.0181,
+            0.0128
+          ],
+          "Dis_p": 0.6948
+        },
+        "Delta_circ": {
+          "est": 0.0093,
+          "Drug_CI": [
+            0.003,
+            0.0207
+          ],
+          "Drug_p": 0.0001,
+          "Drug_lt_1e4": true,
+          "Dis_CI": [
+            0.0027,
+            0.0206
+          ],
+          "Dis_p": 0.0001,
+          "Dis_lt_1e4": true
+        }
+      }
+    }
+  },
+  "Selection_Bias_Profile": {
+    "S_strict_all": {
+      "n": 970,
+      "pct_small_molecule": 90.3,
+      "pct_antibody": 2.5,
+      "pct_phase4": 84.3,
+      "pct_zero_2hop_G0": 51.6,
+      "mean_2hop_G0": 0.68,
+      "mean_drug_deg_G0": 2.51,
+      "mean_dis_deg_G0": 1043.69,
+      "pct_missing_SMILES": 7.1,
+      "mean_ECFP4_MaxSim": 0.317,
+      "therapeutic_area_pct": {
+        "Other/Rare": 71.0,
+        "Neuro/Psych": 11.0,
+        "Cardio/Metabolic": 7.2,
+        "Infectious": 4.4,
+        "Immune/Pulmonary": 3.8,
+        "Oncology": 2.5
+      }
+    },
+    "S_verified": {
+      "n": 105,
+      "pct_small_molecule": 85.7,
+      "pct_antibody": 8.6,
+      "pct_phase4": 62.9,
+      "pct_zero_2hop_G0": 60.0,
+      "mean_2hop_G0": 0.47,
+      "mean_drug_deg_G0": 2.04,
+      "mean_dis_deg_G0": 992.36,
+      "pct_missing_SMILES": 11.4,
+      "mean_ECFP4_MaxSim": 0.28,
+      "therapeutic_area_pct": {
+        "Other/Rare": 52.4,
+        "Neuro/Psych": 21.9,
+        "Infectious": 10.5,
+        "Immune/Pulmonary": 7.6,
+        "Cardio/Metabolic": 6.7,
+        "Oncology": 1.0
+      }
+    },
+    "S_therapeutic": {
+      "n": 67,
+      "pct_small_molecule": 77.6,
+      "pct_antibody": 13.4,
+      "pct_phase4": 55.2,
+      "pct_zero_2hop_G0": 53.7,
+      "mean_2hop_G0": 0.51,
+      "mean_drug_deg_G0": 1.85,
+      "mean_dis_deg_G0": 1118.19,
+      "pct_missing_SMILES": 17.9,
+      "mean_ECFP4_MaxSim": 0.272,
+      "therapeutic_area_pct": {
+        "Other/Rare": 55.2,
+        "Infectious": 16.4,
+        "Neuro/Psych": 10.4,
+        "Immune/Pulmonary": 9.0,
+        "Cardio/Metabolic": 7.5,
+        "Oncology": 1.5
+      }
+    },
+    "Excluded_from_S_verified": {
+      "n": 865,
+      "pct_small_molecule": 90.9,
+      "pct_antibody": 1.7,
+      "pct_phase4": 86.9,
+      "pct_zero_2hop_G0": 50.6,
+      "mean_2hop_G0": 0.71,
+      "mean_drug_deg_G0": 2.56,
+      "mean_dis_deg_G0": 1049.92,
+      "pct_missing_SMILES": 6.6,
+      "mean_ECFP4_MaxSim": 0.322,
+      "therapeutic_area_pct": {
+        "Other/Rare": 73.3,
+        "Neuro/Psych": 9.7,
+        "Cardio/Metabolic": 7.3,
+        "Infectious": 3.7,
+        "Immune/Pulmonary": 3.4,
+        "Oncology": 2.7
+      }
+    }
+  },
+  "Graph_Regime_Stats": {
+    "n_cand_drugs_D_t0": 3211,
+    "n_targets_union": 30395,
+    "n_diseases_union": 18692,
+    "n_train_pos_Phase34_t0": 16733,
+    "edges_DT_t0": 8267,
+    "edges_DT_t1": 8293,
+    "edges_TS_G0": 2490661,
+    "edges_TS_G1": 1991760,
+    "edges_TS_G3_minus_DirectCirc": 2045599,
+    "edges_TS_G3": 2046204
+  }
+}

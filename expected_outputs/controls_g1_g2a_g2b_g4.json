@@ -1,0 +1,327 @@
+{
+  "controls": {
+    "G0": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0033,
+          "Hits@10": 0.0062,
+          "Hits@50": 0.0278
+        },
+        "S_therapeutic": {
+          "MRR": 0.0013,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0051,
+          "Hits@10": 0.0052,
+          "Hits@50": 0.0474
+        },
+        "S_therapeutic": {
+          "MRR": 0.0094,
+          "Hits@10": 0.0149,
+          "Hits@50": 0.0299
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0084,
+          "Hits@10": 0.0165,
+          "Hits@50": 0.0784
+        },
+        "S_therapeutic": {
+          "MRR": 0.0054,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0896
+        }
+      }
+    },
+    "G1": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0032,
+          "Hits@10": 0.0031,
+          "Hits@50": 0.0206
+        },
+        "S_therapeutic": {
+          "MRR": 0.0019,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0149
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0062,
+          "Hits@10": 0.0144,
+          "Hits@50": 0.0454
+        },
+        "S_therapeutic": {
+          "MRR": 0.0045,
+          "Hits@10": 0.0149,
+          "Hits@50": 0.0746
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0065,
+          "Hits@10": 0.0062,
+          "Hits@50": 0.0557
+        },
+        "S_therapeutic": {
+          "MRR": 0.0078,
+          "Hits@10": 0.0149,
+          "Hits@50": 0.0299
+        }
+      }
+    },
+    "G2a_DirectCirc": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0451,
+          "Hits@10": 0.0907,
+          "Hits@50": 0.2577
+        },
+        "S_therapeutic": {
+          "MRR": 0.0108,
+          "Hits@10": 0.0,
+          "Hits@50": 0.1343
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0591,
+          "Hits@10": 0.1247,
+          "Hits@50": 0.3072
+        },
+        "S_therapeutic": {
+          "MRR": 0.0319,
+          "Hits@10": 0.0448,
+          "Hits@50": 0.2836
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0567,
+          "Hits@10": 0.1351,
+          "Hits@50": 0.3722
+        },
+        "S_therapeutic": {
+          "MRR": 0.033,
+          "Hits@10": 0.0746,
+          "Hits@50": 0.2985
+        }
+      }
+    },
+    "G2b_OtherDrugChEMBL": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0095,
+          "Hits@10": 0.0175,
+          "Hits@50": 0.0701
+        },
+        "S_therapeutic": {
+          "MRR": 0.0036,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0299
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0143,
+          "Hits@10": 0.0237,
+          "Hits@50": 0.0979
+        },
+        "S_therapeutic": {
+          "MRR": 0.0046,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0597
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0147,
+          "Hits@10": 0.0351,
+          "Hits@50": 0.133
+        },
+        "S_therapeutic": {
+          "MRR": 0.0069,
+          "Hits@10": 0.0299,
+          "Hits@50": 0.0597
+        }
+      }
+    },
+    "G4_RandomMatched": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0032,
+          "Hits@10": 0.0062,
+          "Hits@50": 0.0278
+        },
+        "S_therapeutic": {
+          "MRR": 0.0013,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0049,
+          "Hits@10": 0.0052,
+          "Hits@50": 0.0351
+        },
+        "S_therapeutic": {
+          "MRR": 0.0092,
+          "Hits@10": 0.0149,
+          "Hits@50": 0.0299
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0092,
+          "Hits@10": 0.0144,
+          "Hits@50": 0.0773
+        },
+        "S_therapeutic": {
+          "MRR": 0.0041,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0299
+        }
+      }
+    },
+    "G3_minus_DirectCirc": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0098,
+          "Hits@10": 0.0175,
+          "Hits@50": 0.0794
+        },
+        "S_therapeutic": {
+          "MRR": 0.0043,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0597
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0149,
+          "Hits@10": 0.0278,
+          "Hits@50": 0.1134
+        },
+        "S_therapeutic": {
+          "MRR": 0.0055,
+          "Hits@10": 0.0,
+          "Hits@50": 0.1045
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0175,
+          "Hits@10": 0.0392,
+          "Hits@50": 0.1423
+        },
+        "S_therapeutic": {
+          "MRR": 0.0069,
+          "Hits@10": 0.0149,
+          "Hits@50": 0.0746
+        }
+      }
+    },
+    "G3_Unmodified": {
+      "2Hop": {
+        "S_strict": {
+          "MRR": 0.0267,
+          "Hits@10": 0.0557,
+          "Hits@50": 0.1546
+        },
+        "S_therapeutic": {
+          "MRR": 0.0077,
+          "Hits@10": 0.0,
+          "Hits@50": 0.1045
+        }
+      },
+      "ResourceAlloc": {
+        "S_strict": {
+          "MRR": 0.0398,
+          "Hits@10": 0.0742,
+          "Hits@50": 0.2093
+        },
+        "S_therapeutic": {
+          "MRR": 0.008,
+          "Hits@10": 0.0,
+          "Hits@50": 0.1045
+        }
+      },
+      "HistGB_GraphML": {
+        "S_strict": {
+          "MRR": 0.0485,
+          "Hits@10": 0.0856,
+          "Hits@50": 0.2619
+        },
+        "S_therapeutic": {
+          "MRR": 0.0157,
+          "Hits@10": 0.0299,
+          "Hits@50": 0.1343
+        }
+      }
+    }
+  },
+  "verified_window_flips": [
+    {
+      "idx": 81,
+      "drugName": "ATROPINE",
+      "diseaseName": "newborn respiratory distress syndrome",
+      "earliest_start": "2022-04",
+      "nct": "NCT05065424",
+      "title": "Premedication for Less Invasive Surfactant Administration Study (PRELISA)",
+      "role": "procedural_analgesia_sedation",
+      "rank_G3": 37.5,
+      "rank_G3_minus_DirectCirc": 2598.5
+    },
+    {
+      "idx": 7,
+      "drugName": "ACETAMINOPHEN",
+      "diseaseName": "third-degree atrioventricular block",
+      "earliest_start": "2021-12",
+      "nct": "NCT04931693",
+      "title": "PECs Block for Pacemaker Insertion in Children",
+      "role": "procedural_analgesia_sedation",
+      "rank_G3": 1.0,
+      "rank_G3_minus_DirectCirc": 2536.0
+    },
+    {
+      "idx": 76,
+      "drugName": "MELATONIN",
+      "diseaseName": "Agitation",
+      "earliest_start": "2021-06",
+      "nct": "NCT04908605",
+      "title": "Emergence Agitation After Nasal Surgery: a Randomized Controlled Comparison Between Melatonin and Mirtazapine",
+      "role": "procedural_analgesia_sedation",
+      "rank_G3": 23.0,
+      "rank_G3_minus_DirectCirc": 2091.5
+    },
+    {
+      "idx": 75,
+      "drugName": "MELATONIN",
+      "diseaseName": "postmenopausal osteoporosis",
+      "earliest_start": "2021-05",
+      "nct": "NCT04864509",
+      "title": "The Effects of Melatonin Treatment on Bone, Marrow, Sleep and Blood Pressure",
+      "role": "therapeutic",
+      "rank_G3": 3.0,
+      "rank_G3_minus_DirectCirc": 1924.0
+    },
+    {
+      "idx": 45,
+      "drugName": "NALTREXONE",
+      "diseaseName": "sleep apnea",
+      "earliest_start": "2021-08",
+      "nct": "NCT05037032",
+      "title": "Effects of Naltrexone on Nocturnal Breathing Patterns at Altitude",
+      "role": "therapeutic",
+      "rank_G3": 29.0,
+      "rank_G3_minus_DirectCirc": 751.5
+    }
+  ]
+}

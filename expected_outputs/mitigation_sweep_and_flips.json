@@ -1,0 +1,344 @@
+{
+  "sweep_21_23": {
+    "Naive_Unfiltered_MRR": 0.008,
+    "frac_10pct": {
+      "Partial_MRR_mean_std": [
+        0.0078,
+        0.0
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0042,
+        0.0002
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0063,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0082,
+      "CleanOnly_H10_mean": 0.0065,
+      "Invariant_H10_mean": 0.01,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00157,
+        [
+          -0.00454,
+          0.00127
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00183,
+        [
+          -0.00012,
+          0.00421
+        ]
+      ]
+    },
+    "frac_30pct": {
+      "Partial_MRR_mean_std": [
+        0.0077,
+        0.0
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0058,
+        0.0001
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0064,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0082,
+      "CleanOnly_H10_mean": 0.0062,
+      "Invariant_H10_mean": 0.0103,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00123,
+        [
+          -0.00394,
+          0.00102
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00072,
+        [
+          -0.00013,
+          0.00162
+        ]
+      ]
+    },
+    "frac_50pct": {
+      "Partial_MRR_mean_std": [
+        0.0075,
+        0.0
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.006,
+        0.0
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0068,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0072,
+      "CleanOnly_H10_mean": 0.0069,
+      "Invariant_H10_mean": 0.0103,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00072,
+        [
+          -0.00343,
+          0.00186
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00076,
+        [
+          5e-05,
+          0.00152
+        ]
+      ]
+    },
+    "frac_70pct": {
+      "Partial_MRR_mean_std": [
+        0.009,
+        0.0006
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.006,
+        0.0
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0066,
+        0.0001
+      ],
+      "Partial_H10_mean": 0.0103,
+      "CleanOnly_H10_mean": 0.0062,
+      "Invariant_H10_mean": 0.0103,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00296,
+        [
+          -0.00608,
+          -0.00025
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00044,
+        [
+          -0.00016,
+          0.00106
+        ]
+      ]
+    }
+  },
+  "sweep_23_25": {
+    "Naive_Unfiltered_MRR": 0.0083,
+    "frac_10pct": {
+      "Partial_MRR_mean_std": [
+        0.0084,
+        0.0001
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0075,
+        0.0002
+      ],
+      "Invariant_MRR_mean_std": [
+        0.008,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0187,
+      "CleanOnly_H10_mean": 0.0195,
+      "Invariant_H10_mean": 0.0229,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00043,
+        [
+          -0.00211,
+          0.00133
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.0003,
+        [
+          -0.00157,
+          0.00194
+        ]
+      ]
+    },
+    "frac_30pct": {
+      "Partial_MRR_mean_std": [
+        0.0092,
+        0.0001
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0076,
+        0.0003
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0088,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0254,
+      "CleanOnly_H10_mean": 0.0136,
+      "Invariant_H10_mean": 0.0178,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00046,
+        [
+          -0.00166,
+          0.00069
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00102,
+        [
+          0.00026,
+          0.00208
+        ]
+      ]
+    },
+    "frac_50pct": {
+      "Partial_MRR_mean_std": [
+        0.0093,
+        0.0001
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0077,
+        0.0001
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0088,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0187,
+      "CleanOnly_H10_mean": 0.0119,
+      "Invariant_H10_mean": 0.0178,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00057,
+        [
+          -0.00185,
+          0.00042
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00126,
+        [
+          0.00017,
+          0.00263
+        ]
+      ]
+    },
+    "frac_70pct": {
+      "Partial_MRR_mean_std": [
+        0.0089,
+        0.0
+      ],
+      "CleanOnly_MRR_mean_std": [
+        0.0075,
+        0.0002
+      ],
+      "Invariant_MRR_mean_std": [
+        0.0088,
+        0.0
+      ],
+      "Partial_H10_mean": 0.0178,
+      "CleanOnly_H10_mean": 0.0119,
+      "Invariant_H10_mean": 0.0178,
+      "Paired_dMRR_vs_Partial_95CI": [
+        -0.00017,
+        [
+          -0.0007,
+          0.00037
+        ]
+      ],
+      "Paired_dMRR_vs_CleanOnly_95CI": [
+        0.00153,
+        [
+          0.0002,
+          0.00309
+        ]
+      ]
+    }
+  },
+  "candidate_flips": {
+    "n_eval_diseases": 355,
+    "mean_top10_jaccard": 0.7997,
+    "mean_spearman_rho": 0.9558,
+    "n_top10_to_gt100_flips": 37,
+    "top_10_examples": [
+      {
+        "drugId": "CHEMBL4297711",
+        "drugName": "BULEVIRTIDE",
+        "diseaseId": "EFO_0008496",
+        "diseaseName": "chronic hepatitis",
+        "rank_G3_unmodified": 8.0,
+        "rank_G3_minus_DirectCirc": 1962.5
+      },
+      {
+        "drugId": "CHEMBL2367706",
+        "drugName": "SUCRALFATE",
+        "diseaseId": "EFO_0004607",
+        "diseaseName": "duodenal ulcer",
+        "rank_G3_unmodified": 1.0,
+        "rank_G3_minus_DirectCirc": 1846.0
+      },
+      {
+        "drugId": "CHEMBL3989780",
+        "drugName": "SUCRALFATE",
+        "diseaseId": "EFO_0004607",
+        "diseaseName": "duodenal ulcer",
+        "rank_G3_unmodified": 1.0,
+        "rank_G3_minus_DirectCirc": 1846.0
+      },
+      {
+        "drugId": "CHEMBL95889",
+        "drugName": "BETAINE",
+        "diseaseId": "EFO_0009869",
+        "diseaseName": "xerostomia",
+        "rank_G3_unmodified": 1.0,
+        "rank_G3_minus_DirectCirc": 1831.0
+      },
+      {
+        "drugId": "CHEMBL1200694",
+        "drugName": "SEVOFLURANE",
+        "diseaseId": "HP_0200042",
+        "diseaseName": "Skin ulcer",
+        "rank_G3_unmodified": 3.0,
+        "rank_G3_minus_DirectCirc": 1789.0
+      },
+      {
+        "drugId": "CHEMBL256087",
+        "drugName": "MENTHOL",
+        "diseaseId": "MONDO_0021201",
+        "diseaseName": "skin infection",
+        "rank_G3_unmodified": 4.0,
+        "rank_G3_minus_DirectCirc": 1789.0
+      },
+      {
+        "drugId": "CHEMBL1743087",
+        "drugName": "VEDOLIZUMAB",
+        "diseaseId": "EFO_0003921",
+        "diseaseName": "pouchitis",
+        "rank_G3_unmodified": 5.0,
+        "rank_G3_minus_DirectCirc": 1736.0
+      },
+      {
+        "drugId": "CHEMBL679",
+        "drugName": "EPINEPHRINE",
+        "diseaseId": "EFO_0009846",
+        "diseaseName": "muscle cramp",
+        "rank_G3_unmodified": 10.0,
+        "rank_G3_minus_DirectCirc": 1725.5
+      },
+      {
+        "drugId": "CHEMBL2108709",
+        "drugName": "COLLAGENASE CLOSTRIDIUM HISTOLYTICUM",
+        "diseaseId": "EFO_1000466",
+        "diseaseName": "Penile Fibromatosis",
+        "rank_G3_unmodified": 2.0,
+        "rank_G3_minus_DirectCirc": 1693.0
+      },
+      {
+        "drugId": "CHEMBL1201564",
+        "drugName": "INTERFERON GAMMA-1B",
+        "diseaseId": "EFO_0007147",
+        "diseaseName": "anogenital venereal wart",
+        "rank_G3_unmodified": 1.0,
+        "rank_G3_minus_DirectCirc": 1687.5
+      }
+    ]
+  }
+}

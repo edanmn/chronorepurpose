@@ -1,0 +1,454 @@
+{
+  "provenance_reconstruction_validation": {
+    "21.04->23.02": {
+      "reconstructed_chembl_pairs": 72868,
+      "actual_chembl_pairs": 72870,
+      "intersection": 72868,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "unmatched_reconstructed": 0,
+      "unmatched_actual": 2,
+      "removed_DirectCirc_edges": 605,
+      "removed_in_actual_chembl": 605,
+      "removed_in_non_chembl": 0,
+      "sample_removed_edges": [
+        {
+          "drug": "CROFELEMER",
+          "target": "CFTR",
+          "disease": "AIDS",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "CARBAMAZEPINE",
+          "target": "SCN4A",
+          "disease": "myelosuppression",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "LIDOCAINE",
+          "target": "SCN4A",
+          "disease": "non-allergic rhinitis",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "ROPIVACAINE",
+          "target": "SCN4A",
+          "disease": "respiratory depression",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "BUPIVACAINE",
+          "target": "SCN4A",
+          "disease": "dysphoria",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        }
+      ]
+    },
+    "23.02->25.03": {
+      "reconstructed_chembl_pairs": 74156,
+      "actual_chembl_pairs": 74197,
+      "intersection": 74156,
+      "precision": 1.0,
+      "recall": 0.9994,
+      "f1": 0.9997,
+      "unmatched_reconstructed": 0,
+      "unmatched_actual": 41,
+      "removed_DirectCirc_edges": 403,
+      "removed_in_actual_chembl": 403,
+      "removed_in_non_chembl": 0,
+      "sample_removed_edges": [
+        {
+          "drug": "ANDEXANET ALFA",
+          "target": "TFPI",
+          "disease": "drug toxicity",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "METFORMIN",
+          "target": "NDUFAB1",
+          "disease": "epilepsy",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "DIAZEPAM",
+          "target": "GABRA3",
+          "disease": "Vertigo",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "SULFASALAZINE",
+          "target": "ALOX5",
+          "disease": "metastatic colorectal cancer",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        },
+        {
+          "drug": "GEMCITABINE",
+          "target": "POLA2",
+          "disease": "Hernia",
+          "in_actual_chembl": true,
+          "in_non_chembl": false
+        }
+      ]
+    }
+  },
+  "W2_direct_and_holm_stats": {
+    "S_verified": {
+      "HistGB_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0174,
+          "Drug_CI": [
+            -0.03,
+            -0.006
+          ],
+          "Drug_p_raw": 0.001,
+          "Dis_CI": [
+            -0.0296,
+            -0.0071
+          ],
+          "Dis_p_raw": 0.0006,
+          "Trial_CI": [
+            -0.0297,
+            -0.0069
+          ],
+          "Trial_p_raw": 0.0006,
+          "Drug_p_holm": 0.002,
+          "Dis_p_holm": 0.0012,
+          "Trial_p_holm": 0.0012
+        },
+        "Diff_G3m": {
+          "est": -0.0237,
+          "Drug_CI": [
+            -0.0407,
+            -0.0095
+          ],
+          "Drug_p_raw": 0.0002,
+          "Dis_CI": [
+            -0.0403,
+            -0.01
+          ],
+          "Dis_p_raw": 0.0004,
+          "Trial_CI": [
+            -0.0409,
+            -0.0102
+          ],
+          "Trial_p_raw": 0.0002,
+          "Drug_p_holm": 0.0004,
+          "Dis_p_holm": 0.0008,
+          "Trial_p_holm": 0.0004
+        },
+        "Diff_G3": {
+          "est": 0.0133,
+          "Drug_CI": [
+            -0.0137,
+            0.043
+          ],
+          "Drug_p_raw": 0.3428,
+          "Dis_CI": [
+            -0.016,
+            0.0475
+          ],
+          "Dis_p_raw": 0.4242,
+          "Trial_CI": [
+            -0.0156,
+            0.0477
+          ],
+          "Trial_p_raw": 0.4276,
+          "Drug_p_holm": 0.6855,
+          "Dis_p_holm": 0.8483,
+          "Trial_p_holm": 0.8551
+        },
+        "Delta_circ": {
+          "est": 0.037,
+          "Drug_CI": [
+            0.0163,
+            0.0624
+          ],
+          "Drug_p_raw": 0.0002,
+          "Dis_CI": [
+            0.0129,
+            0.0696
+          ],
+          "Dis_p_raw": 0.0002,
+          "Trial_CI": [
+            0.0128,
+            0.0693
+          ],
+          "Trial_p_raw": 0.0002,
+          "Drug_p_holm": 0.0004,
+          "Dis_p_holm": 0.0004,
+          "Trial_p_holm": 0.0004
+        }
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Diff_G0": {
+          "est": -0.0196,
+          "Drug_CI": [
+            -0.0547,
+            0.0016
+          ],
+          "Drug_p_raw": 0.1132,
+          "Dis_CI": [
+            -0.0409,
+            -0.0032
+          ],
+          "Dis_p_raw": 0.0106,
+          "Trial_CI": [
+            -0.04,
+            -0.003
+          ],
+          "Trial_p_raw": 0.0106,
+          "Drug_p_holm": 0.1132,
+          "Dis_p_holm": 0.0106,
+          "Trial_p_holm": 0.0106
+        },
+        "Diff_G3m": {
+          "est": -0.029,
+          "Drug_CI": [
+            -0.0766,
+            -0.0015
+          ],
+          "Drug_p_raw": 0.0178,
+          "Dis_CI": [
+            -0.0544,
+            -0.0087
+          ],
+          "Dis_p_raw": 0.0006,
+          "Trial_CI": [
+            -0.0538,
+            -0.0087
+          ],
+          "Trial_p_raw": 0.0006,
+          "Drug_p_holm": 0.0178,
+          "Dis_p_holm": 0.0008,
+          "Trial_p_holm": 0.0006
+        },
+        "Diff_G3": {
+          "est": 0.0079,
+          "Drug_CI": [
+            -0.049,
+            0.0521
+          ],
+          "Drug_p_raw": 0.6977,
+          "Dis_CI": [
+            -0.0289,
+            0.0466
+          ],
+          "Dis_p_raw": 0.7203,
+          "Trial_CI": [
+            -0.0289,
+            0.0473
+          ],
+          "Trial_p_raw": 0.6791,
+          "Drug_p_holm": 0.6977,
+          "Dis_p_holm": 0.8483,
+          "Trial_p_holm": 0.8551
+        },
+        "Delta_circ": {
+          "est": 0.0369,
+          "Drug_CI": [
+            0.016,
+            0.0623
+          ],
+          "Drug_p_raw": 0.0002,
+          "Dis_CI": [
+            0.0126,
+            0.0694
+          ],
+          "Dis_p_raw": 0.0002,
+          "Trial_CI": [
+            0.0124,
+            0.0693
+          ],
+          "Trial_p_raw": 0.0002,
+          "Drug_p_holm": 0.0004,
+          "Dis_p_holm": 0.0004,
+          "Trial_p_holm": 0.0004
+        }
+      }
+    },
+    "S_therapeutic": {
+      "HistGB_vs_DistMult": {
+        "Diff_G0": {
+          "est": -0.0192,
+          "Drug_CI": [
+            -0.0344,
+            -0.0055
+          ],
+          "Drug_p_raw": 0.0046,
+          "Dis_CI": [
+            -0.0337,
+            -0.0068
+          ],
+          "Dis_p_raw": 0.0014,
+          "Trial_CI": [
+            -0.0337,
+            -0.007
+          ],
+          "Trial_p_raw": 0.0016,
+          "Drug_p_holm": 0.0092,
+          "Dis_p_holm": 0.0028,
+          "Trial_p_holm": 0.0032
+        },
+        "Diff_G3m": {
+          "est": -0.0248,
+          "Drug_CI": [
+            -0.0454,
+            -0.0071
+          ],
+          "Drug_p_raw": 0.002,
+          "Dis_CI": [
+            -0.0453,
+            -0.0085
+          ],
+          "Dis_p_raw": 0.0008,
+          "Trial_CI": [
+            -0.045,
+            -0.0087
+          ],
+          "Trial_p_raw": 0.0008,
+          "Drug_p_holm": 0.004,
+          "Dis_p_holm": 0.0016,
+          "Trial_p_holm": 0.0016
+        },
+        "Diff_G3": {
+          "est": 0.0197,
+          "Drug_CI": [
+            -0.013,
+            0.0558
+          ],
+          "Drug_p_raw": 0.256,
+          "Dis_CI": [
+            -0.0159,
+            0.0606
+          ],
+          "Dis_p_raw": 0.3292,
+          "Trial_CI": [
+            -0.0158,
+            0.0625
+          ],
+          "Trial_p_raw": 0.3268,
+          "Drug_p_holm": 0.5119,
+          "Dis_p_holm": 0.6583,
+          "Trial_p_holm": 0.6535
+        },
+        "Delta_circ": {
+          "est": 0.0445,
+          "Drug_CI": [
+            0.0187,
+            0.0757
+          ],
+          "Drug_p_raw": 0.0002,
+          "Dis_CI": [
+            0.0147,
+            0.0827
+          ],
+          "Dis_p_raw": 0.0002,
+          "Trial_CI": [
+            0.0143,
+            0.0846
+          ],
+          "Trial_p_raw": 0.0002,
+          "Drug_p_holm": 0.0004,
+          "Dis_p_holm": 0.0004,
+          "Trial_p_holm": 0.0004
+        }
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Diff_G0": {
+          "est": -0.0239,
+          "Drug_CI": [
+            -0.0649,
+            0.0019
+          ],
+          "Drug_p_raw": 0.119,
+          "Dis_CI": [
+            -0.0501,
+            -0.0044
+          ],
+          "Dis_p_raw": 0.009,
+          "Trial_CI": [
+            -0.0502,
+            -0.004
+          ],
+          "Trial_p_raw": 0.009,
+          "Drug_p_holm": 0.119,
+          "Dis_p_holm": 0.009,
+          "Trial_p_holm": 0.009
+        },
+        "Diff_G3m": {
+          "est": -0.0338,
+          "Drug_CI": [
+            -0.0898,
+            0.0001
+          ],
+          "Drug_p_raw": 0.052,
+          "Dis_CI": [
+            -0.0656,
+            -0.0089
+          ],
+          "Dis_p_raw": 0.0028,
+          "Trial_CI": [
+            -0.0652,
+            -0.0088
+          ],
+          "Trial_p_raw": 0.002,
+          "Drug_p_holm": 0.052,
+          "Dis_p_holm": 0.0028,
+          "Trial_p_holm": 0.002
+        },
+        "Diff_G3": {
+          "est": 0.0107,
+          "Drug_CI": [
+            -0.057,
+            0.0654
+          ],
+          "Drug_p_raw": 0.6523,
+          "Dis_CI": [
+            -0.0364,
+            0.059
+          ],
+          "Dis_p_raw": 0.6769,
+          "Trial_CI": [
+            -0.0355,
+            0.0605
+          ],
+          "Trial_p_raw": 0.6697,
+          "Drug_p_holm": 0.6523,
+          "Dis_p_holm": 0.6769,
+          "Trial_p_holm": 0.6697
+        },
+        "Delta_circ": {
+          "est": 0.0445,
+          "Drug_CI": [
+            0.0184,
+            0.0761
+          ],
+          "Drug_p_raw": 0.0002,
+          "Dis_CI": [
+            0.0145,
+            0.083
+          ],
+          "Dis_p_raw": 0.0004,
+          "Trial_CI": [
+            0.014,
+            0.085
+          ],
+          "Trial_p_raw": 0.0002,
+          "Drug_p_holm": 0.0004,
+          "Dis_p_holm": 0.0004,
+          "Trial_p_holm": 0.0004
+        }
+      }
+    }
+  }
+}

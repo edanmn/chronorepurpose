@@ -1,0 +1,86 @@
+[
+  {
+    "drugId": "CHEMBL1200694",
+    "drugName": "SEVOFLURANE",
+    "diseaseId": "HP_0200042",
+    "diseaseName": "Skin ulcer",
+    "ncts": [
+      "NCT05303805"
+    ],
+    "earliest_start": "2022-05",
+    "rank_G3": 3.0,
+    "rank_G3_minus_DirectCirc": 1789.0
+  },
+  {
+    "drugId": "CHEMBL87493",
+    "drugName": "FENFLURAMINE",
+    "diseaseId": "EFO_0003925",
+    "diseaseName": "cognition",
+    "ncts": [
+      "NCT05026398"
+    ],
+    "earliest_start": "2021-04",
+    "rank_G3": 1.5,
+    "rank_G3_minus_DirectCirc": 1676.0
+  },
+  {
+    "drugId": "CHEMBL112",
+    "drugName": "ACETAMINOPHEN",
+    "diseaseId": "MONDO_0000468",
+    "diseaseName": "third-degree atrioventricular block",
+    "ncts": [
+      "NCT04931693"
+    ],
+    "earliest_start": "2021-12",
+    "rank_G3": 7.0,
+    "rank_G3_minus_DirectCirc": 1649.0
+  },
+  {
+    "drugId": "CHEMBL526",
+    "drugName": "PROPOFOL",
+    "diseaseId": "EFO_0009658",
+    "diseaseName": "adverse effect",
+    "ncts": [
+      "NCT05358535"
+    ],
+    "earliest_start": "2022-09",
+    "rank_G3": 8.0,
+    "rank_G3_minus_DirectCirc": 1619.5
+  },
+  {
+    "drugId": "CHEMBL681",
+    "drugName": "ETOMIDATE",
+    "diseaseId": "EFO_0009658",
+    "diseaseName": "adverse effect",
+    "ncts": [
+      "NCT05358535"
+    ],
+    "earliest_start": "2022-09",
+    "rank_G3": 8.0,
+    "rank_G3_minus_DirectCirc": 1619.5
+  },
+  {
+    "drugId": "CHEMBL1568698",
+    "drugName": "GANAXOLONE",
+    "diseaseId": "MONDO_0100039",
+    "diseaseName": "CDKL5 disorder",
+    "ncts": [
+      "NCT05249556"
+    ],
+    "earliest_start": "2027-03",
+    "rank_G3": 7.5,
+    "rank_G3_minus_DirectCirc": 1606.0
+  },
+  {
+    "drugId": "CHEMBL1431",
+    "drugName": "METFORMIN",
+    "diseaseId": "HP_0001685",
+    "diseaseName": "Myocardial fibrosis",
+    "ncts": [
+      "NCT05317806"
+    ],
+    "earliest_start": "2022-10",
+    "rank_G3": 1.5,
+    "rank_G3_minus_DirectCirc": 275.0
+  }
+]

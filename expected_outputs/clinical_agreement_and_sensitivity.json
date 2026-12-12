@@ -1,0 +1,426 @@
+{
+  "W1": {
+    "n": 105,
+    "manual_therapeutic": 67,
+    "rule_therapeutic": 64,
+    "consensus_therapeutic": 60,
+    "inclusive_therapeutic": 71,
+    "agreement": 0.8952,
+    "cohens_kappa": 0.777,
+    "n_disagreements": 11,
+    "disagreements": [
+      {
+        "idx": 11,
+        "drugId": "CHEMBL1200409",
+        "diseaseId": "EFO_0004888",
+        "ncts": [
+          "NCT04810494"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Intranasal Lidocaine for Prevention of Postoperative Nausea and Vomiting."
+      },
+      {
+        "idx": 17,
+        "drugId": "CHEMBL1201129",
+        "diseaseId": "MONDO_0013730",
+        "ncts": [
+          "NCT04945096"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Outcomes of Patients After Allo-HSCT With Decitabine and NAC"
+      },
+      {
+        "idx": 40,
+        "drugId": "CHEMBL1690",
+        "diseaseId": "EFO_0000699",
+        "ncts": [
+          "NCT04981145"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "comparator_or_conditioning",
+        "title": "The Efficacy and Safety of Iguratimod (IGU) in the Treatment of Primary Sj\u00f6gren's Syndrome"
+      },
+      {
+        "idx": 55,
+        "drugId": "CHEMBL2219418",
+        "diseaseId": "MONDO_0043510",
+        "ncts": [
+          "NCT05008926"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "supportive_symptom",
+        "title": "The NIPA Study Naloxegol Administration to Prevent Opioids Induced Gastrointestinal Motility Disturbance in Brain Injured PAtients"
+      },
+      {
+        "idx": 69,
+        "drugId": "CHEMBL4297526",
+        "diseaseId": "EFO_0003843",
+        "ncts": [
+          "NCT04947345"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "The Availability and Safety Study of Remimazolam Besylate for Injection on Sedation of ERAS Patients"
+      },
+      {
+        "idx": 70,
+        "drugId": "CHEMBL4297526",
+        "diseaseId": "EFO_0004888",
+        "ncts": [
+          "NCT04861337"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Remimazolam and Postoperative Nausea and Vomiting in High-risk Patients"
+      },
+      {
+        "idx": 71,
+        "drugId": "CHEMBL4297526",
+        "diseaseId": "EFO_0005251",
+        "ncts": [
+          "NCT04908553",
+          "NCT05436522"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "adverse_event_or_safety",
+        "title": "Study on the Safety and Effectiveness of Remimazolam Tosilate for Injection for Short-term Elective Surgery in Adults | "
+      },
+      {
+        "idx": 79,
+        "drugId": "CHEMBL469",
+        "diseaseId": "EFO_0003959",
+        "ncts": [
+          "NCT04771156"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "procedural_analgesia_sedation",
+        "title": "Ketorolac in Palatoplasty"
+      },
+      {
+        "idx": 83,
+        "drugId": "CHEMBL569713",
+        "diseaseId": "HP_0002013",
+        "ncts": [
+          "NCT04785118"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Hyoscine Butyl-bromide Versus Ondansetron for Nausea and Vomiting During Cesarean Section Under Spinal Anesthesia"
+      },
+      {
+        "idx": 97,
+        "drugId": "CHEMBL79",
+        "diseaseId": "EFO_0004888",
+        "ncts": [
+          "NCT04810494"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Intranasal Lidocaine for Prevention of Postoperative Nausea and Vomiting."
+      },
+      {
+        "idx": 100,
+        "drugId": "CHEMBL877",
+        "diseaseId": "EFO_0009373",
+        "ncts": [
+          "NCT04951128"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "The Effect of Local Tranexamic Acid on Post-operative Edema and Ecchymosis in Eyelid Surgery"
+      }
+    ]
+  },
+  "W2": {
+    "n": 109,
+    "manual_therapeutic": 87,
+    "rule_therapeutic": 99,
+    "consensus_therapeutic": 85,
+    "inclusive_therapeutic": 101,
+    "agreement": 0.8532,
+    "cohens_kappa": 0.4278,
+    "n_disagreements": 16,
+    "disagreements": [
+      {
+        "idx": 6,
+        "drugId": "CHEMBL1200490",
+        "diseaseId": "MONDO_0100234",
+        "ncts": [
+          "NCT05972902"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "ivf_ontology_artifact",
+        "title": "Dydrogesterone, Cetrorelix Acetate and Triptorelin in Intra Cytoplasmic Sperm Injection Outcomes"
+      },
+      {
+        "idx": 8,
+        "drugId": "CHEMBL1200853",
+        "diseaseId": "MONDO_0100234",
+        "ncts": [
+          "NCT05972902"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "ivf_ontology_artifact",
+        "title": "Dydrogesterone, Cetrorelix Acetate and Triptorelin in Intra Cytoplasmic Sperm Injection Outcomes"
+      },
+      {
+        "idx": 9,
+        "drugId": "CHEMBL1201010",
+        "diseaseId": "EFO_0000196",
+        "ncts": [
+          "NCT06136624"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "co_medication",
+        "title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)"
+      },
+      {
+        "idx": 10,
+        "drugId": "CHEMBL1201010",
+        "diseaseId": "EFO_0000673",
+        "ncts": [
+          "NCT06136650"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "co_medication",
+        "title": "A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer "
+      },
+      {
+        "idx": 12,
+        "drugId": "CHEMBL1201109",
+        "diseaseId": "EFO_0000341",
+        "ncts": [
+          "NCT06067828"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "comparator_or_background",
+        "title": "A Study to Evaluate the Effect of Budesonide, Glycopyrronium, Formoterol Fumarate (BGF) Metered Dose Inhaler (MDI), Budesonide and Formotero"
+      },
+      {
+        "idx": 13,
+        "drugId": "CHEMBL1201109",
+        "diseaseId": "MONDO_0004979",
+        "ncts": [
+          "NCT06245551"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "comparator_or_background",
+        "title": "A Study to Investigate the Effects of PT027 (Budesonide/Albuterol Sulfate) Metered-dose Inhaler Compared With Placebo on Exercise-Induced Br"
+      },
+      {
+        "idx": 14,
+        "drugId": "CHEMBL1201129",
+        "diseaseId": "EFO_0004599",
+        "ncts": [
+          "NCT05669079",
+          "NCT05907499"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Decitabine and Umbilical Cord Blood for Poor Graft Function Post Allo-HSCT | Decitabine for Poor Graft Function Post Allo-HSCT"
+      },
+      {
+        "idx": 18,
+        "drugId": "CHEMBL1201334",
+        "diseaseId": "MONDO_0100234",
+        "ncts": [
+          "NCT05972902"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "ivf_ontology_artifact",
+        "title": "Dydrogesterone, Cetrorelix Acetate and Triptorelin in Intra Cytoplasmic Sperm Injection Outcomes"
+      },
+      {
+        "idx": 37,
+        "drugId": "CHEMBL1620",
+        "diseaseId": "MONDO_0018170",
+        "ncts": [
+          "NCT05627557"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "premedication",
+        "title": "A Study to Evaluate the Efficacy and Safety of Obinutuzumab Versus MMF in Participants With Childhood Onset Idiopathic Nephrotic Syndrome"
+      },
+      {
+        "idx": 46,
+        "drugId": "CHEMBL2103735",
+        "diseaseId": "MONDO_0100234",
+        "ncts": [
+          "NCT05972902"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "ivf_ontology_artifact",
+        "title": "Dydrogesterone, Cetrorelix Acetate and Triptorelin in Intra Cytoplasmic Sperm Injection Outcomes"
+      },
+      {
+        "idx": 90,
+        "drugId": "CHEMBL527",
+        "diseaseId": "EFO_0000546",
+        "ncts": [
+          "NCT06404177"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "procedural_analgesia_sedation",
+        "title": "Enantyum\u00ae IV Versus Piroxen\u00ae IM in Emergency Pain Management"
+      },
+      {
+        "idx": 94,
+        "drugId": "CHEMBL632",
+        "diseaseId": "EFO_0004274",
+        "ncts": [
+          "NCT06169891"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "comparator_or_background",
+        "title": "A Study of Recombinant Anti-IL-1\u03b2 Humanized Monoclonal Antibody Injection in Chinese Participants With Acute Gout"
+      },
+      {
+        "idx": 99,
+        "drugId": "CHEMBL742",
+        "diseaseId": "EFO_0007490",
+        "ncts": [
+          "NCT06140927"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "procedural_analgesia_sedation",
+        "title": "Effect of Ketamine on Intraoperative Motor Evoked Potentials"
+      },
+      {
+        "idx": 100,
+        "drugId": "CHEMBL75435",
+        "diseaseId": "EFO_0000546",
+        "ncts": [
+          "NCT06404177"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "procedural_analgesia_sedation",
+        "title": "Enantyum\u00ae IV Versus Piroxen\u00ae IM in Emergency Pain Management"
+      },
+      {
+        "idx": 103,
+        "drugId": "CHEMBL803",
+        "diseaseId": "MONDO_0000831",
+        "ncts": [
+          "NCT05907486"
+        ],
+        "manual": "non_therapeutic",
+        "rule": "therapeutic",
+        "manual_reason": "comparator_or_background",
+        "title": "The Use of N-acetylcysteine for Thrombotic Events After Allogenic Hematopoietic Stem Cell Transplantation"
+      },
+      {
+        "idx": 106,
+        "drugId": "CHEMBL877",
+        "diseaseId": "EFO_0000756",
+        "ncts": [
+          "NCT05899465"
+        ],
+        "manual": "therapeutic",
+        "rule": "non_therapeutic",
+        "manual_reason": "therapeutic",
+        "title": "Perioperative Treatment With Tranexamic Acid in Melanoma"
+      }
+    ]
+  },
+  "Combined_214": {
+    "n": 214,
+    "agreement": 0.8738,
+    "cohens_kappa": 0.6723,
+    "n_disagreements": 27
+  },
+  "W1_sensitivity": {
+    "Primary_Manual (n=67)": {
+      "n": 67,
+      "HistGB_G3m": 0.0069,
+      "HistGB_G3": 0.0157,
+      "DistMult_G3": 0.0413,
+      "HistGB_vs_DistMult_Delta_circ": [
+        0.0081,
+        [
+          -0.0002,
+          0.0207
+        ],
+        0.0652
+      ],
+      "HistGB_vs_HeteroRGCN_Delta_circ": [
+        0.0093,
+        [
+          0.003,
+          0.0207
+        ],
+        0.0002
+      ]
+    },
+    "Consensus (m=r=1)": {
+      "n": 60,
+      "HistGB_G3m": 0.0074,
+      "HistGB_G3": 0.0167,
+      "DistMult_G3": 0.0396,
+      "HistGB_vs_DistMult_Delta_circ": [
+        0.0086,
+        [
+          -0.0006,
+          0.0227
+        ],
+        0.0904
+      ],
+      "HistGB_vs_HeteroRGCN_Delta_circ": [
+        0.0097,
+        [
+          0.0027,
+          0.0222
+        ],
+        0.0002
+      ]
+    },
+    "Inclusive (m=1 or r=1)": {
+      "n": 71,
+      "HistGB_G3m": 0.0072,
+      "HistGB_G3": 0.0156,
+      "DistMult_G3": 0.0392,
+      "HistGB_vs_DistMult_Delta_circ": [
+        0.0078,
+        [
+          -0.0001,
+          0.0198
+        ],
+        0.0592
+      ],
+      "HistGB_vs_HeteroRGCN_Delta_circ": [
+        0.009,
+        [
+          0.003,
+          0.0199
+        ],
+        0.0002
+      ]
+    }
+  }
+}

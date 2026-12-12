@@ -1,0 +1,457 @@
+{
+  "W2_summary": {
+    "S_strict": 393,
+    "S_with_NCT": 210,
+    "S_verified_post_2023_02": 109,
+    "S_backfill_pre_2023_03": 101,
+    "S_undated_or_no_NCT": 183,
+    "pct_backfill_among_dated": 48.1
+  },
+  "W2_S_therapeutic_n": 87,
+  "W2_table": {
+    "S_strict": {
+      "2Hop": {
+        "G0": {
+          "MRR": 0.0052,
+          "Hits@10": 0.0153,
+          "Hits@50": 0.0458
+        },
+        "G3_minus_C": {
+          "MRR": 0.0086,
+          "Hits@10": 0.0178,
+          "Hits@50": 0.0611
+        },
+        "G3": {
+          "MRR": 0.0274,
+          "Hits@10": 0.0509,
+          "Hits@50": 0.145
+        }
+      },
+      "ResourceAlloc": {
+        "G0": {
+          "MRR": 0.0092,
+          "Hits@10": 0.0254,
+          "Hits@50": 0.0636
+        },
+        "G3_minus_C": {
+          "MRR": 0.0116,
+          "Hits@10": 0.0204,
+          "Hits@50": 0.0687
+        },
+        "G3": {
+          "MRR": 0.0362,
+          "Hits@10": 0.0712,
+          "Hits@50": 0.1985
+        }
+      },
+      "LogReg_GraphML": {
+        "G0": {
+          "MRR": 0.008,
+          "Hits@10": 0.0178,
+          "Hits@50": 0.056
+        },
+        "G3_minus_C": {
+          "MRR": 0.0123,
+          "Hits@10": 0.028,
+          "Hits@50": 0.084
+        },
+        "G3": {
+          "MRR": 0.0386,
+          "Hits@10": 0.0763,
+          "Hits@50": 0.1628
+        }
+      },
+      "HistGB_GraphML": {
+        "G0": {
+          "MRR": 0.0138,
+          "Hits@10": 0.0254,
+          "Hits@50": 0.0891
+        },
+        "G3_minus_C": {
+          "MRR": 0.01,
+          "Hits@10": 0.0204,
+          "Hits@50": 0.1094
+        },
+        "G3": {
+          "MRR": 0.0511,
+          "Hits@10": 0.1043,
+          "Hits@50": 0.2494
+        }
+      },
+      "DistMult_5seed": {
+        "G0": {
+          "MRR_mean": 0.0279,
+          "MRR_std": 0.0017,
+          "Hits@10_mean": 0.0526
+        },
+        "G3m": {
+          "MRR_mean": 0.0273,
+          "MRR_std": 0.0034,
+          "Hits@10_mean": 0.0517
+        },
+        "G3": {
+          "MRR_mean": 0.0303,
+          "MRR_std": 0.0013,
+          "Hits@10_mean": 0.0577
+        }
+      },
+      "HeteroRGCN_5seed": {
+        "G0": {
+          "MRR_mean": 0.019,
+          "MRR_std": 0.0014,
+          "Hits@10_mean": 0.0339
+        },
+        "G3m": {
+          "MRR_mean": 0.0228,
+          "MRR_std": 0.0038,
+          "Hits@10_mean": 0.0382
+        },
+        "G3": {
+          "MRR_mean": 0.0231,
+          "MRR_std": 0.0036,
+          "Hits@10_mean": 0.039
+        }
+      }
+    },
+    "S_verified": {
+      "2Hop": {
+        "G0": {
+          "MRR": 0.0052,
+          "Hits@10": 0.0183,
+          "Hits@50": 0.0275
+        },
+        "G3_minus_C": {
+          "MRR": 0.0045,
+          "Hits@10": 0.0092,
+          "Hits@50": 0.055
+        },
+        "G3": {
+          "MRR": 0.0249,
+          "Hits@10": 0.0367,
+          "Hits@50": 0.1284
+        }
+      },
+      "ResourceAlloc": {
+        "G0": {
+          "MRR": 0.0103,
+          "Hits@10": 0.055,
+          "Hits@50": 0.0642
+        },
+        "G3_minus_C": {
+          "MRR": 0.0051,
+          "Hits@10": 0.0092,
+          "Hits@50": 0.0734
+        },
+        "G3": {
+          "MRR": 0.0316,
+          "Hits@10": 0.0642,
+          "Hits@50": 0.2018
+        }
+      },
+      "LogReg_GraphML": {
+        "G0": {
+          "MRR": 0.0054,
+          "Hits@10": 0.0092,
+          "Hits@50": 0.0367
+        },
+        "G3_minus_C": {
+          "MRR": 0.0048,
+          "Hits@10": 0.0,
+          "Hits@50": 0.0642
+        },
+        "G3": {
+          "MRR": 0.0304,
+          "Hits@10": 0.055,
+          "Hits@50": 0.1468
+        }
+      },
+      "HistGB_GraphML": {
+        "G0": {
+          "MRR": 0.0068,
+          "Hits@10": 0.0183,
+          "Hits@50": 0.0459
+        },
+        "G3_minus_C": {
+          "MRR": 0.0069,
+          "Hits@10": 0.0092,
+          "Hits@50": 0.1101
+        },
+        "G3": {
+          "MRR": 0.0435,
+          "Hits@10": 0.0826,
+          "Hits@50": 0.2294
+        }
+      },
+      "DistMult_5seed": {
+        "G0": {
+          "MRR_mean": 0.0241,
+          "MRR_std": 0.0069,
+          "Hits@10_mean": 0.0612
+        },
+        "G3m": {
+          "MRR_mean": 0.0307,
+          "MRR_std": 0.0096,
+          "Hits@10_mean": 0.0642
+        },
+        "G3": {
+          "MRR_mean": 0.0302,
+          "MRR_std": 0.008,
+          "Hits@10_mean": 0.0673
+        }
+      },
+      "HeteroRGCN_5seed": {
+        "G0": {
+          "MRR_mean": 0.0263,
+          "MRR_std": 0.0049,
+          "Hits@10_mean": 0.055
+        },
+        "G3m": {
+          "MRR_mean": 0.036,
+          "MRR_std": 0.0086,
+          "Hits@10_mean": 0.0673
+        },
+        "G3": {
+          "MRR_mean": 0.0356,
+          "MRR_std": 0.0085,
+          "Hits@10_mean": 0.0703
+        }
+      }
+    },
+    "S_therapeutic": {
+      "2Hop": {
+        "G0": {
+          "MRR": 0.0063,
+          "Hits@10": 0.023,
+          "Hits@50": 0.0345
+        },
+        "G3_minus_C": {
+          "MRR": 0.0049,
+          "Hits@10": 0.0115,
+          "Hits@50": 0.0575
+        },
+        "G3": {
+          "MRR": 0.028,
+          "Hits@10": 0.0345,
+          "Hits@50": 0.1379
+        }
+      },
+      "ResourceAlloc": {
+        "G0": {
+          "MRR": 0.0105,
+          "Hits@10": 0.0575,
+          "Hits@50": 0.069
+        },
+        "G3_minus_C": {
+          "MRR": 0.0053,
+          "Hits@10": 0.0115,
+          "Hits@50": 0.069
+        },
+        "G3": {
+          "MRR": 0.0351,
+          "Hits@10": 0.069,
+          "Hits@50": 0.2069
+        }
+      },
+      "LogReg_GraphML": {
+        "G0": {
+          "MRR": 0.0065,
+          "Hits@10": 0.0115,
+          "Hits@50": 0.046
+        },
+        "G3_minus_C": {
+          "MRR": 0.0051,
+          "Hits@10": 0.0,
+          "Hits@50": 0.069
+        },
+        "G3": {
+          "MRR": 0.0348,
+          "Hits@10": 0.0575,
+          "Hits@50": 0.1609
+        }
+      },
+      "HistGB_GraphML": {
+        "G0": {
+          "MRR": 0.0064,
+          "Hits@10": 0.0115,
+          "Hits@50": 0.046
+        },
+        "G3_minus_C": {
+          "MRR": 0.0076,
+          "Hits@10": 0.0115,
+          "Hits@50": 0.1149
+        },
+        "G3": {
+          "MRR": 0.0523,
+          "Hits@10": 0.1034,
+          "Hits@50": 0.2644
+        }
+      },
+      "DistMult_5seed": {
+        "G0": {
+          "MRR_mean": 0.0256,
+          "MRR_std": 0.0082,
+          "Hits@10_mean": 0.0613
+        },
+        "G3m": {
+          "MRR_mean": 0.0324,
+          "MRR_std": 0.0101,
+          "Hits@10_mean": 0.0651
+        },
+        "G3": {
+          "MRR_mean": 0.0326,
+          "MRR_std": 0.0079,
+          "Hits@10_mean": 0.0766
+        }
+      },
+      "HeteroRGCN_5seed": {
+        "G0": {
+          "MRR_mean": 0.0303,
+          "MRR_std": 0.0068,
+          "Hits@10_mean": 0.0651
+        },
+        "G3m": {
+          "MRR_mean": 0.0414,
+          "MRR_std": 0.0113,
+          "Hits@10_mean": 0.0805
+        },
+        "G3": {
+          "MRR_mean": 0.0416,
+          "MRR_std": 0.0111,
+          "Hits@10_mean": 0.0843
+        }
+      }
+    }
+  },
+  "W2_stats": {
+    "S_verified": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.037,
+        "Drug_CI": [
+          0.0163,
+          0.0624
+        ],
+        "Drug_p": 0.0002,
+        "Drug_lt": true,
+        "Dis_CI": [
+          0.0129,
+          0.0696
+        ],
+        "Dis_p": 0.0002,
+        "Dis_lt": true,
+        "Trial_CI": [
+          0.0128,
+          0.0693
+        ],
+        "Trial_p": 0.0002,
+        "Trial_lt": true
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0369,
+        "Drug_CI": [
+          0.016,
+          0.0623
+        ],
+        "Drug_p": 0.0002,
+        "Drug_lt": true,
+        "Dis_CI": [
+          0.0126,
+          0.0694
+        ],
+        "Dis_p": 0.0002,
+        "Dis_lt": true,
+        "Trial_CI": [
+          0.0124,
+          0.0693
+        ],
+        "Trial_p": 0.0002,
+        "Trial_lt": true
+      }
+    },
+    "S_therapeutic": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.0445,
+        "Drug_CI": [
+          0.0187,
+          0.0757
+        ],
+        "Drug_p": 0.0002,
+        "Drug_lt": true,
+        "Dis_CI": [
+          0.0147,
+          0.0827
+        ],
+        "Dis_p": 0.0002,
+        "Dis_lt": true,
+        "Trial_CI": [
+          0.0143,
+          0.0846
+        ],
+        "Trial_p": 0.0002,
+        "Trial_lt": true
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0445,
+        "Drug_CI": [
+          0.0184,
+          0.0761
+        ],
+        "Drug_p": 0.0002,
+        "Drug_lt": true,
+        "Dis_CI": [
+          0.0145,
+          0.083
+        ],
+        "Dis_p": 0.0002,
+        "Dis_lt": false,
+        "Trial_CI": [
+          0.014,
+          0.085
+        ],
+        "Trial_p": 0.0002,
+        "Trial_lt": true
+      }
+    }
+  },
+  "W1_trial_clustered_stats": {
+    "S_verified": {
+      "HistGB_vs_DistMult_Trial": {
+        "est": 0.0153,
+        "CI": [
+          0.001,
+          0.0398
+        ],
+        "p": 0.0166,
+        "lt": false
+      },
+      "HistGB_vs_HeteroRGCN_Trial": {
+        "est": 0.0164,
+        "CI": [
+          0.0028,
+          0.041
+        ],
+        "p": 0.0002,
+        "lt": false
+      }
+    },
+    "S_therapeutic": {
+      "HistGB_vs_DistMult_Trial": {
+        "est": 0.0081,
+        "CI": [
+          -0.0004,
+          0.0212
+        ],
+        "p": 0.0734,
+        "lt": false
+      },
+      "HistGB_vs_HeteroRGCN_Trial": {
+        "est": 0.0093,
+        "CI": [
+          0.0028,
+          0.0207
+        ],
+        "p": 0.0002,
+        "lt": true
+      }
+    }
+  }
+}

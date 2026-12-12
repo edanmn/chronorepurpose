@@ -1,0 +1,76 @@
+{
+  "21.04_to_23.02": {
+    "n_strict_pairs": 970,
+    "DistMult": {
+      "G0_clean_hist": {
+        "MRR": 0.023,
+        "Hits@10": 0.0495,
+        "Hits@50": 0.1629
+      },
+      "G3_minus_DirectCirc": {
+        "MRR": 0.0243,
+        "Hits@10": 0.0577,
+        "Hits@50": 0.1588
+      },
+      "G3_unmodified": {
+        "MRR": 0.0254,
+        "Hits@10": 0.0588,
+        "Hits@50": 0.1629
+      }
+    },
+    "RGCN_trained_on_env": {
+      "G0_clean_hist": {
+        "MRR": 0.0176,
+        "Hits@10": 0.0351,
+        "Hits@50": 0.0845
+      },
+      "G3_minus_DirectCirc": {
+        "MRR": 0.0134,
+        "Hits@10": 0.0258,
+        "Hits@50": 0.0856
+      },
+      "G3_unmodified": {
+        "MRR": 0.0151,
+        "Hits@10": 0.0278,
+        "Hits@50": 0.0866
+      }
+    }
+  },
+  "23.02_to_25.03": {
+    "n_strict_pairs": 393,
+    "DistMult": {
+      "G0_clean_hist": {
+        "MRR": 0.028,
+        "Hits@10": 0.056,
+        "Hits@50": 0.1756
+      },
+      "G3_minus_DirectCirc": {
+        "MRR": 0.022,
+        "Hits@10": 0.0509,
+        "Hits@50": 0.145
+      },
+      "G3_unmodified": {
+        "MRR": 0.0248,
+        "Hits@10": 0.0509,
+        "Hits@50": 0.1527
+      }
+    },
+    "RGCN_trained_on_env": {
+      "G0_clean_hist": {
+        "MRR": 0.0238,
+        "Hits@10": 0.0382,
+        "Hits@50": 0.0789
+      },
+      "G3_minus_DirectCirc": {
+        "MRR": 0.0203,
+        "Hits@10": 0.0331,
+        "Hits@50": 0.0814
+      },
+      "G3_unmodified": {
+        "MRR": 0.0204,
+        "Hits@10": 0.0331,
+        "Hits@50": 0.0814
+      }
+    }
+  }
+}

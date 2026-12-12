@@ -1,0 +1,3436 @@
+{
+  "summary": {
+    "S_strict": 393,
+    "S_with_NCT": 210,
+    "S_verified_post_2023_02": 109,
+    "S_backfill_pre_2023_03": 101,
+    "S_undated_or_no_NCT": 183,
+    "pct_backfill_among_dated": 48.1
+  },
+  "verified_pairs": [
+    [
+      "CHEMBL1005",
+      "EFO_0006834",
+      "2023-05",
+      [
+        "NCT05839366"
+      ]
+    ],
+    [
+      "CHEMBL103",
+      "EFO_0001065",
+      "2023-09",
+      [
+        "NCT06145438"
+      ]
+    ],
+    [
+      "CHEMBL1083385",
+      "EFO_0000341",
+      "2023-10",
+      [
+        "NCT06021990"
+      ]
+    ],
+    [
+      "CHEMBL1152",
+      "EFO_0004143",
+      "2023-09",
+      [
+        "NCT06045013"
+      ]
+    ],
+    [
+      "CHEMBL118",
+      "EFO_1001194",
+      "2024-04",
+      [
+        "NCT06285617"
+      ]
+    ],
+    [
+      "CHEMBL12",
+      "HP_0002321",
+      "2024-05",
+      [
+        "NCT06293989"
+      ]
+    ],
+    [
+      "CHEMBL1200490",
+      "MONDO_0100234",
+      "2023-07",
+      [
+        "NCT05972902"
+      ]
+    ],
+    [
+      "CHEMBL1200556",
+      "HP_0002902",
+      "2024-12",
+      [
+        "NCT06020495"
+      ]
+    ],
+    [
+      "CHEMBL1200853",
+      "MONDO_0100234",
+      "2023-07",
+      [
+        "NCT05972902"
+      ]
+    ],
+    [
+      "CHEMBL1201010",
+      "EFO_0000196",
+      "2023-12",
+      [
+        "NCT06136624"
+      ]
+    ],
+    [
+      "CHEMBL1201010",
+      "EFO_0000673",
+      "2023-12",
+      [
+        "NCT06136650"
+      ]
+    ],
+    [
+      "CHEMBL1201081",
+      "EFO_0000768",
+      "2023-10",
+      [
+        "NCT05674994"
+      ]
+    ],
+    [
+      "CHEMBL1201109",
+      "EFO_0000341",
+      "2023-10",
+      [
+        "NCT06067828"
+      ]
+    ],
+    [
+      "CHEMBL1201109",
+      "MONDO_0004979",
+      "2023-12",
+      [
+        "NCT06245551"
+      ]
+    ],
+    [
+      "CHEMBL1201129",
+      "EFO_0004599",
+      "2023-07",
+      [
+        "NCT05669079",
+        "NCT05907499"
+      ]
+    ],
+    [
+      "CHEMBL1201139",
+      "EFO_1000234",
+      "2023-06",
+      [
+        "NCT04897217"
+      ]
+    ],
+    [
+      "CHEMBL1201265",
+      "EFO_0000768",
+      "2023-10",
+      [
+        "NCT05674994"
+      ]
+    ],
+    [
+      "CHEMBL1201302",
+      "MONDO_0008840",
+      "2024-06",
+      [
+        "NCT06193200"
+      ]
+    ],
+    [
+      "CHEMBL1201334",
+      "MONDO_0100234",
+      "2023-07",
+      [
+        "NCT05972902"
+      ]
+    ],
+    [
+      "CHEMBL1201558",
+      "EFO_0006510",
+      "2023-04",
+      [
+        "NCT05806918"
+      ]
+    ],
+    [
+      "CHEMBL1201564",
+      "EFO_1001865",
+      "2023-06",
+      [
+        "NCT05843786"
+      ]
+    ],
+    [
+      "CHEMBL1231",
+      "MONDO_0007254",
+      "2024-10",
+      [
+        "NCT06106529"
+      ]
+    ],
+    [
+      "CHEMBL1237022",
+      "HP_0100806",
+      "2026-07",
+      [
+        "NCT06381661"
+      ]
+    ],
+    [
+      "CHEMBL13",
+      "EFO_0003884",
+      "2024-05",
+      [
+        "NCT05931276"
+      ]
+    ],
+    [
+      "CHEMBL13",
+      "EFO_0009909",
+      "2024-05",
+      [
+        "NCT05931276"
+      ]
+    ],
+    [
+      "CHEMBL13",
+      "EFO_1000637",
+      "2024-07",
+      [
+        "NCT05847517"
+      ]
+    ],
+    [
+      "CHEMBL131",
+      "EFO_0000544",
+      "2024-12",
+      [
+        "NCT06472219"
+      ]
+    ],
+    [
+      "CHEMBL131",
+      "EFO_0004143",
+      "2023-09",
+      [
+        "NCT06045013"
+      ]
+    ],
+    [
+      "CHEMBL131",
+      "EFO_0006862",
+      "2023-10",
+      [
+        "NCT05851508"
+      ]
+    ],
+    [
+      "CHEMBL131",
+      "MONDO_0020547",
+      "2024-01",
+      [
+        "NCT06143891"
+      ]
+    ],
+    [
+      "CHEMBL1389",
+      "EFO_1000234",
+      "2023-06",
+      [
+        "NCT04897217"
+      ]
+    ],
+    [
+      "CHEMBL1399",
+      "EFO_1001006",
+      "2023-03",
+      [
+        "NCT05586802"
+      ]
+    ],
+    [
+      "CHEMBL1429",
+      "HP_0002902",
+      "2024-12",
+      [
+        "NCT06020495"
+      ]
+    ],
+    [
+      "CHEMBL1431",
+      "HP_0100806",
+      "2023-09",
+      [
+        "NCT05979038"
+      ]
+    ],
+    [
+      "CHEMBL14370",
+      "HP_0012378",
+      "2023-05",
+      [
+        "NCT05880342"
+      ]
+    ],
+    [
+      "CHEMBL1444",
+      "EFO_1001329",
+      "2023-12",
+      [
+        "NCT06244745"
+      ]
+    ],
+    [
+      "CHEMBL1471",
+      "HP_0100607",
+      "2024-03",
+      [
+        "NCT06317064"
+      ]
+    ],
+    [
+      "CHEMBL1620",
+      "MONDO_0018170",
+      "2023-03",
+      [
+        "NCT05627557"
+      ]
+    ],
+    [
+      "CHEMBL1626",
+      "MONDO_0008678",
+      "2024-04",
+      [
+        "NCT06087757"
+      ]
+    ],
+    [
+      "CHEMBL1771",
+      "EFO_0000341",
+      "2023-10",
+      [
+        "NCT06021990"
+      ]
+    ],
+    [
+      "CHEMBL1771",
+      "EFO_0001365",
+      "2023-12",
+      [
+        "NCT06165068"
+      ]
+    ],
+    [
+      "CHEMBL1789941",
+      "MONDO_0021739",
+      "2023-03",
+      [
+        "NCT05755438"
+      ]
+    ],
+    [
+      "CHEMBL1789941",
+      "MONDO_0026045",
+      "2023-06",
+      [
+        "NCT05764161"
+      ]
+    ],
+    [
+      "CHEMBL198362",
+      "EFO_0003964",
+      "2024-05",
+      [
+        "NCT05775965"
+      ]
+    ],
+    [
+      "CHEMBL2021430",
+      "MONDO_0008840",
+      "2024-06",
+      [
+        "NCT06193200"
+      ]
+    ],
+    [
+      "CHEMBL2028850",
+      "EFO_0005251",
+      "2023-12",
+      [
+        "NCT05834777"
+      ]
+    ],
+    [
+      "CHEMBL2103735",
+      "MONDO_0100234",
+      "2023-07",
+      [
+        "NCT05972902"
+      ]
+    ],
+    [
+      "CHEMBL2103802",
+      "EFO_0000407",
+      "2023-04",
+      [
+        "NCT05849766"
+      ]
+    ],
+    [
+      "CHEMBL2103873",
+      "EFO_0003827",
+      "2024-05",
+      [
+        "NCT05946811"
+      ]
+    ],
+    [
+      "CHEMBL2105759",
+      "HP_0100806",
+      "2026-07",
+      [
+        "NCT06381661"
+      ]
+    ],
+    [
+      "CHEMBL2107455",
+      "MONDO_0013730",
+      "2024-01",
+      [
+        "NCT06244628"
+      ]
+    ],
+    [
+      "CHEMBL2107830",
+      "EFO_0000195",
+      "2023-05",
+      [
+        "NCT05905965"
+      ]
+    ],
+    [
+      "CHEMBL2107830",
+      "HP_0031273",
+      "2024-12",
+      [
+        "NCT05879276"
+      ]
+    ],
+    [
+      "CHEMBL2108675",
+      "MONDO_0026045",
+      "2024-05",
+      [
+        "NCT06293053"
+      ]
+    ],
+    [
+      "CHEMBL2108724",
+      "EFO_1001006",
+      "2023-03",
+      [
+        "NCT05586802"
+      ]
+    ],
+    [
+      "CHEMBL2108724",
+      "EFO_1001132",
+      "2024-05",
+      [
+        "NCT06361823"
+      ]
+    ],
+    [
+      "CHEMBL2109092",
+      "EFO_0008517",
+      "2024-05",
+      [
+        "NCT06135259"
+      ]
+    ],
+    [
+      "CHEMBL2181927",
+      "EFO_0000400",
+      "2024-01",
+      [
+        "NCT06244758"
+      ]
+    ],
+    [
+      "CHEMBL2356097",
+      "EFO_0003884",
+      "2024-05",
+      [
+        "NCT05931276"
+      ]
+    ],
+    [
+      "CHEMBL2356097",
+      "EFO_0009909",
+      "2024-05",
+      [
+        "NCT05931276"
+      ]
+    ],
+    [
+      "CHEMBL2364653",
+      "EFO_0000398",
+      "2024-06",
+      [
+        "NCT06455449"
+      ]
+    ],
+    [
+      "CHEMBL2364653",
+      "EFO_0003063",
+      "2024-06",
+      [
+        "NCT06455449"
+      ]
+    ],
+    [
+      "CHEMBL2364653",
+      "EFO_0003834",
+      "2024-06",
+      [
+        "NCT06015737"
+      ]
+    ],
+    [
+      "CHEMBL24778",
+      "HP_0011277",
+      "2023-11",
+      [
+        "NCT06114979"
+      ]
+    ],
+    [
+      "CHEMBL3039507",
+      "EFO_0000538",
+      "2024-09",
+      [
+        "NCT06481891"
+      ]
+    ],
+    [
+      "CHEMBL3188993",
+      "EFO_0011023",
+      "2024-07",
+      [
+        "NCT06333990"
+      ]
+    ],
+    [
+      "CHEMBL3545367",
+      "EFO_0000474",
+      "2024-10",
+      [
+        "NCT06262594"
+      ]
+    ],
+    [
+      "CHEMBL3545412",
+      "HP_0003124",
+      "2023-05",
+      [
+        "NCT05923281"
+      ]
+    ],
+    [
+      "CHEMBL3622821",
+      "EFO_0004192",
+      "2023-10",
+      [
+        "NCT06012240"
+      ]
+    ],
+    [
+      "CHEMBL3707276",
+      "MONDO_0007793",
+      "2024-06",
+      [
+        "NCT06455059"
+      ]
+    ],
+    [
+      "CHEMBL3894860",
+      "MONDO_0001187",
+      "2025-10",
+      [
+        "NCT06364904"
+      ]
+    ],
+    [
+      "CHEMBL389621",
+      "EFO_0003843",
+      "2023-06",
+      [
+        "NCT05816226"
+      ]
+    ],
+    [
+      "CHEMBL395091",
+      "EFO_0006834",
+      "2023-05",
+      [
+        "NCT05839366"
+      ]
+    ],
+    [
+      "CHEMBL395429",
+      "MONDO_0003061",
+      "2024-03",
+      [
+        "NCT06325501"
+      ]
+    ],
+    [
+      "CHEMBL3989986",
+      "EFO_0004194",
+      "2024-03",
+      [
+        "NCT06291376"
+      ]
+    ],
+    [
+      "CHEMBL421",
+      "EFO_1001480",
+      "2023-09",
+      [
+        "NCT06134388"
+      ]
+    ],
+    [
+      "CHEMBL428647",
+      "HP_0012227",
+      "2023-05",
+      [
+        "NCT06123520"
+      ]
+    ],
+    [
+      "CHEMBL4296719",
+      "EFO_0008585",
+      "2023-09",
+      [
+        "NCT05881382"
+      ]
+    ],
+    [
+      "CHEMBL4297551",
+      "EFO_0003966",
+      "2024-03",
+      [
+        "NCT06307613",
+        "NCT06307626"
+      ]
+    ],
+    [
+      "CHEMBL4298134",
+      "EFO_1001264",
+      "2023-09",
+      [
+        "NCT05786573"
+      ]
+    ],
+    [
+      "CHEMBL429910",
+      "EFO_0000407",
+      "2023-04",
+      [
+        "NCT05849766"
+      ]
+    ],
+    [
+      "CHEMBL45",
+      "EFO_0000712",
+      "2024-03",
+      [
+        "NCT05857046"
+      ]
+    ],
+    [
+      "CHEMBL45",
+      "MONDO_0100234",
+      "2024-06",
+      [
+        "NCT06405204"
+      ]
+    ],
+    [
+      "CHEMBL4594310",
+      "EFO_1000937",
+      "2023-12",
+      [
+        "NCT05912517"
+      ]
+    ],
+    [
+      "CHEMBL4594310",
+      "HP_0001873",
+      "2024-11",
+      [
+        "NCT06449651"
+      ]
+    ],
+    [
+      "CHEMBL4594331",
+      "EFO_0000699",
+      "2024-01",
+      [
+        "NCT06104124",
+        "NCT06245408"
+      ]
+    ],
+    [
+      "CHEMBL46",
+      "HP_0001279",
+      "2024-12",
+      [
+        "NCT05657925"
+      ]
+    ],
+    [
+      "CHEMBL468",
+      "EFO_1001904",
+      "2023-09",
+      [
+        "NCT06031012"
+      ]
+    ],
+    [
+      "CHEMBL490",
+      "MONDO_0005148",
+      "2024-01",
+      [
+        "NCT06203275"
+      ]
+    ],
+    [
+      "CHEMBL499",
+      "EFO_0007421",
+      "2023-04",
+      [
+        "NCT06140186"
+      ]
+    ],
+    [
+      "CHEMBL527",
+      "EFO_0000546",
+      "2023-07",
+      [
+        "NCT06404177"
+      ]
+    ],
+    [
+      "CHEMBL548",
+      "EFO_0000495",
+      "2023-03",
+      [
+        "NCT05774236"
+      ]
+    ],
+    [
+      "CHEMBL569713",
+      "HP_0100607",
+      "2025-06",
+      [
+        "NCT05640232"
+      ]
+    ],
+    [
+      "CHEMBL628",
+      "HP_0000952",
+      "2024-02",
+      [
+        "NCT06236165"
+      ]
+    ],
+    [
+      "CHEMBL632",
+      "EFO_0004274",
+      "2023-12",
+      [
+        "NCT06169891"
+      ]
+    ],
+    [
+      "CHEMBL650",
+      "EFO_1000694",
+      "2024-05",
+      [
+        "NCT06266221"
+      ]
+    ],
+    [
+      "CHEMBL655",
+      "EFO_0009658",
+      "2023-11",
+      [
+        "NCT06122948"
+      ]
+    ],
+    [
+      "CHEMBL714",
+      "HP_0002027",
+      "2023-07",
+      [
+        "NCT05653024"
+      ]
+    ],
+    [
+      "CHEMBL716",
+      "EFO_0011023",
+      "2024-07",
+      [
+        "NCT06333990"
+      ]
+    ],
+    [
+      "CHEMBL742",
+      "EFO_0007490",
+      "2023-12",
+      [
+        "NCT06140927"
+      ]
+    ],
+    [
+      "CHEMBL75435",
+      "EFO_0000546",
+      "2023-07",
+      [
+        "NCT06404177"
+      ]
+    ],
+    [
+      "CHEMBL786",
+      "HP_0031217",
+      "2024-07",
+      [
+        "NCT06440967"
+      ]
+    ],
+    [
+      "CHEMBL787",
+      "EFO_0003894",
+      "2024-06",
+      [
+        "NCT06340984"
+      ]
+    ],
+    [
+      "CHEMBL803",
+      "MONDO_0000831",
+      "2023-08",
+      [
+        "NCT05907486"
+      ]
+    ],
+    [
+      "CHEMBL83",
+      "HP_0031217",
+      "2024-07",
+      [
+        "NCT06440967"
+      ]
+    ],
+    [
+      "CHEMBL836",
+      "EFO_0003103",
+      "2024-02",
+      [
+        "NCT06257576"
+      ]
+    ],
+    [
+      "CHEMBL877",
+      "EFO_0000756",
+      "2023-08",
+      [
+        "NCT05899465"
+      ]
+    ],
+    [
+      "CHEMBL897",
+      "EFO_0004248",
+      "2024-01",
+      [
+        "NCT05903859"
+      ]
+    ],
+    [
+      "CHEMBL916",
+      "EFO_0003914",
+      "2023-11",
+      [
+        "NCT06037889"
+      ]
+    ]
+  ],
+  "nct_info": {
+    "NCT00017927": {
+      "start": "2001-06",
+      "first_post": "2001-06-21",
+      "title": "A Study of the Effects of Pegvisomant on Growth Hormone Excess in McCune-Albright Syndrome",
+      "conditions": [
+        "McCune Albright Syndrome",
+        "Polyostotic Fibrous Dysplasia"
+      ],
+      "interventions": [
+        "Pegvisomant"
+      ]
+    },
+    "NCT00098280": {
+      "start": "2004-12",
+      "first_post": "2004-12-06",
+      "title": "Eculizumab to Treat Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Hemoglobinuria, Paroxysmal"
+      ],
+      "interventions": [
+        "Eculizumab"
+      ]
+    },
+    "NCT00122304": {
+      "start": "2004-12",
+      "first_post": "2005-07-22",
+      "title": "Study of Safety in Hemolytic Paroxysmal Nocturnal Hemoglobinuria (PNH) Patients Treated With Eculizumab",
+      "conditions": [
+        "Hemoglobinuria, Paroxysmal"
+      ],
+      "interventions": [
+        "eculizumab"
+      ]
+    },
+    "NCT00122317": {
+      "start": "2005-05",
+      "first_post": "2005-07-22",
+      "title": "Extension Study of Eculizumab in Patients With Transfusion Dependent Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "conditions": [
+        "Paroxysmal Hemoglobinuria, Nocturnal"
+      ],
+      "interventions": [
+        "eculizumab"
+      ]
+    },
+    "NCT00122330": {
+      "start": "2004-10",
+      "first_post": "2005-07-22",
+      "title": "Study Using Eculizumab in Transfusion Dependent Paroxysmal Nocturnal Hemoglobinuria (PNH) Patients",
+      "conditions": [
+        "Hemoglobinuria, Paroxysmal"
+      ],
+      "interventions": [
+        "eculizumab"
+      ]
+    },
+    "NCT00130000": {
+      "start": "2005-08-09",
+      "first_post": "2005-08-12",
+      "title": "Eculizumab to Treat Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Paroxysmal Hemoglobinuria, Nocturnal"
+      ],
+      "interventions": [
+        "Eculizumab"
+      ]
+    },
+    "NCT00195273": {
+      "start": "2004-11",
+      "first_post": "2005-09-19",
+      "title": "Study Evaluating Sirolimus in Kidney Transplant Recipients",
+      "conditions": [
+        "Graft vs Host Disease",
+        "Kidney Transplantation"
+      ],
+      "interventions": [
+        "sirolimus",
+        "cyclosporine",
+        "mycophenolate mofetil",
+        "corticosteroids",
+        "daclizumab"
+      ]
+    },
+    "NCT00226356": {
+      "start": "2004-12",
+      "first_post": "2005-09-27",
+      "title": "Natural Supplements for Unipolar Depression",
+      "conditions": [
+        "Unipolar Depression"
+      ],
+      "interventions": [
+        "Supplements of L-methionine, betaine and folate"
+      ]
+    },
+    "NCT00242710": {
+      "start": "2005-09",
+      "first_post": "2005-10-20",
+      "title": "Study Evaluating Bazedoxifene/Conjugated Estrogens Combinations In Postmenopausal Women",
+      "conditions": [
+        "Endometrial Hyperplasia",
+        "Osteoporosis"
+      ],
+      "interventions": [
+        "Bazedoxifene/Conjugated Estrogen",
+        "Bazedoxifene/Conjugated Estrogen",
+        "CE 0.45 mg/MPA 1.5mg",
+        "Placebo"
+      ]
+    },
+    "NCT00262132": {
+      "start": "2003-09",
+      "first_post": "2005-12-06",
+      "title": "Mycophenolate for Pulmonary Sarcoidosis",
+      "conditions": [
+        "Pulmonary Sarcoidosis"
+      ],
+      "interventions": [
+        "Mycophenolate"
+      ]
+    },
+    "NCT00534898": {
+      "start": "",
+      "first_post": "2007-09-26",
+      "title": "Bexarotene and Fenretinide as Addition to Antipsychotic Treatment in Schizophrenia Patients",
+      "conditions": [
+        "Schizophrenia",
+        "Schizoaffective Disorder",
+        "Cognition"
+      ],
+      "interventions": [
+        "Bexarotene",
+        "Fenretinide",
+        "Placebo"
+      ]
+    },
+    "NCT00567762": {
+      "start": "2004-02",
+      "first_post": "2007-12-05",
+      "title": "Phase III Study of 0.1% Tacrolimus(FK506) Ophthalmic Suspension in Patients With Vernal Keratoconjunctivitis",
+      "conditions": [
+        "Keratoconjunctivitis",
+        "Conjunctivitis"
+      ],
+      "interventions": [
+        "FK506",
+        "placebo"
+      ]
+    },
+    "NCT00567918": {
+      "start": "2004-05",
+      "first_post": "2007-12-05",
+      "title": "Phase III, Long-Term, Open-Label, Extension Study of 0.1% Tacrolimus(FK506) Ophthalmic Suspension in Patients With Vernal Keratoconjunctivitis",
+      "conditions": [
+        "Keratoconjunctivitis",
+        "Conjunctivitis"
+      ],
+      "interventions": [
+        "FK506"
+      ]
+    },
+    "NCT00687102": {
+      "start": "2001-10",
+      "first_post": "2008-05-30",
+      "title": "Cognition in the Study of Tamoxifen and Raloxifene",
+      "conditions": [
+        "Cognition",
+        "Aging"
+      ],
+      "interventions": [
+        "tamoxifen",
+        "raloxifene"
+      ]
+    },
+    "NCT00867932": {
+      "start": "2009-10-02",
+      "first_post": "2009-03-24",
+      "title": "Eculizumab Pharmacokinetics/Pharmacodynamics Study in Pediatric/Adolescent Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "conditions": [
+        "Hemoglobinuria, Paroxysmal"
+      ],
+      "interventions": [
+        "Eculizumab"
+      ]
+    },
+    "NCT01655927": {
+      "start": "2012-07",
+      "first_post": "2012-08-02",
+      "title": "Efficacy of Tranexamic Acid in Brain Tumor Resections",
+      "conditions": [
+        "Brain Tumors",
+        "Neoplasms",
+        "Gliomas",
+        "Astrocytomas",
+        "Meningiomas"
+      ],
+      "interventions": [
+        "Tranexamic Acid",
+        "Placebo: Saline"
+      ]
+    },
+    "NCT01784523": {
+      "start": "2013-02",
+      "first_post": "2013-02-06",
+      "title": "Hydroxychloroquine for the First Thrombosis Prevention in Antiphospholipid Antibody Positive Patients",
+      "conditions": [
+        "Antiphospholipid Syndrome"
+      ],
+      "interventions": [
+        "Hydroxychloroquine"
+      ]
+    },
+    "NCT02157272": {
+      "start": "2014-12",
+      "first_post": "2014-06-05",
+      "title": "Rivaroxaban in Thrombotic Antiphospholipid Syndrome",
+      "conditions": [
+        "Antiphospholipid Syndrome"
+      ],
+      "interventions": [
+        "Experimental: Rivaroxaban"
+      ]
+    },
+    "NCT02363075": {
+      "start": "2013-04",
+      "first_post": "2015-02-13",
+      "title": "Dexamfetamine Sulphate in Patients With Glioma Suffering From Severe Asthenia",
+      "conditions": [
+        "Glioma"
+      ],
+      "interventions": [
+        "Dexamfetamine sulphate",
+        "placebo"
+      ]
+    },
+    "NCT02500043": {
+      "start": "2016-02-24",
+      "first_post": "2015-07-16",
+      "title": "Study of TAS-102 or Placebo Plus BSC in Patients With Metastatic Gastric Cancer",
+      "conditions": [
+        "Refractory Metastatic Gastric Cancer"
+      ],
+      "interventions": [
+        "TAS-102",
+        "Placebo"
+      ]
+    },
+    "NCT02606045": {
+      "start": "2019-02-07",
+      "first_post": "2015-11-17",
+      "title": "Minimize Menorrhagia in Women With Von Willebrand Disease",
+      "conditions": [
+        "Von Willebrand Diseases"
+      ],
+      "interventions": [
+        "recombinant von Willebrand factor",
+        "tranexamic acid"
+      ]
+    },
+    "NCT02735707": {
+      "start": "2016-04-11",
+      "first_post": "2016-04-13",
+      "title": "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia",
+      "conditions": [
+        "Respiratory Tract Diseases",
+        "Influenza (Pandemic)",
+        "Influenza",
+        "Community Acquired Pneumonia",
+        "Community Acquired Pneumonia (CAP)",
+        "Community Acquired Pneumonia, Severe",
+        "COVID-19",
+        "Respiratory Tract Infection Acute",
+        "Respiratory Tract Infections (RTI)",
+        "SARS CoV 2 Infection"
+      ],
+      "interventions": [
+        "Ceftriaxone + Macrolide",
+        "Moxifloxacin or Levofloxacin",
+        "Piperacillin-tazobactam + Macrolide",
+        "Ceftaroline + Macrolide",
+        "Amoxicillin-clavulanate + Macrolide",
+        "Standard course macrolide",
+        "Extended course macrolide",
+        "No systemic corticosteroid",
+        "Fixed-duration Hydrocortisone",
+        "Shock-dependent hydrocortisone",
+        "Fixed-duration higher dose Hydrocortisone",
+        "No antiviral agent for influenza",
+        "Five-days oseltamivir",
+        "Ten-days oseltamivir",
+        "No antiviral agent for COVID-19",
+        "Lopinavir / Ritonavir",
+        "Hydroxychloroquine",
+        "Hydroxychloroquine + lopinavir/ritonavir",
+        "Ivermectin",
+        "No immune modulation for COVID-19",
+        "Interferon beta-1a",
+        "Anakinra",
+        "Tocilizumab",
+        "Sarilumab",
+        "Local standard venous thromboprophylaxis",
+        "Therapeutic dose anticoagulation",
+        "Conventional low dose thromboprophylaxis",
+        "Intermediate dose thromboprophylaxis",
+        "Continuation of therapeutic dose anticoagulation",
+        "No immunoglobulin",
+        "Convalescent plasma",
+        "Delayed administration of convalescent plasma",
+        "No vitamin C",
+        "Vitamin C",
+        "No antiplatelet",
+        "Aspirin",
+        "P2Y12 inhibitor",
+        "No simvastatin",
+        "Simvastatin",
+        "Eritoran",
+        "Apremilast",
+        "Clinician-preferred mechanical ventilation strategy",
+        "Protocolised mechanical ventilation strategy",
+        "No renin-angiotensin system inhibitor",
+        "Angiotensin converting enzyme inhibitor",
+        "Angiotensin Receptor Blockers",
+        "ARB + DMX-200",
+        "No cysteamine",
+        "Cysteamine",
+        "Fixed-duration dexamethasone",
+        "Baloxavir Marboxil",
+        "Five-days oseltamivir + baloxavir marboxil",
+        "Ten-days oseltamivir + baloxavir marboxil",
+        "No endothelial modulator",
+        "Imatinib",
+        "No Immune Modulator for Influenza",
+        "Tocilizumab",
+        "Baricitinib",
+        "No antiviral agent for COVID-19",
+        "Nirmatrelvir/ritonavir",
+        "Remdesivir",
+        "Nirmatrelvir/ritonavir + remdesivir",
+        "Amoxicillin-clavulanate + Ceftazidime + Macrolide",
+        "Meropenem + Macrolide"
+      ]
+    },
+    "NCT02926170": {
+      "start": "2013-03-13",
+      "first_post": "2016-10-06",
+      "title": "Rivaroxaban for Patients With Antiphospholipid Syndrome",
+      "conditions": [
+        "Antiphospholipid Syndrome"
+      ],
+      "interventions": [
+        "Rivaroxaban",
+        "acenocumarol"
+      ]
+    },
+    "NCT02946463": {
+      "start": "2016-12-12",
+      "first_post": "2016-10-27",
+      "title": "ALXN1210 (Ravulizumab) Versus Eculizumab in Complement Inhibitor Treatment-Na\u00efve Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      ],
+      "interventions": [
+        "Ravulizumab",
+        "Eculizumab"
+      ]
+    },
+    "NCT03056040": {
+      "start": "2017-05-17",
+      "first_post": "2017-02-16",
+      "title": "ALXN1210 Versus Eculizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      ],
+      "interventions": [
+        "Ravulizumab",
+        "Eculizumab"
+      ]
+    },
+    "NCT03079167": {
+      "start": "2016-05-14",
+      "first_post": "2017-03-14",
+      "title": "PAEAN - Erythropoietin for Hypoxic Ischaemic Encephalopathy in Newborns",
+      "conditions": [
+        "Hypoxic-Ischemic Encephalopathy"
+      ],
+      "interventions": [
+        "Epoetin Alfa",
+        "Normal saline"
+      ]
+    },
+    "NCT03126916": {
+      "start": "2018-05-14",
+      "first_post": "2017-04-25",
+      "title": "Testing the Addition of 131I-MIBG or Lorlatinib to Intensive Therapy in People With High-Risk Neuroblastoma (NBL)",
+      "conditions": [
+        "Ganglioneuroblastoma",
+        "Ganglioneuroblastoma, Nodular",
+        "Neuroblastoma"
+      ],
+      "interventions": [
+        "Autologous Hematopoietic Stem Cell Transplantation",
+        "Biospecimen Collection",
+        "Bone Marrow Aspiration and Biopsy",
+        "Busulfan",
+        "Carboplatin",
+        "Cisplatin",
+        "Computed Tomography",
+        "Cyclophosphamide",
+        "Dexrazoxane Hydrochloride",
+        "Dinutuximab",
+        "Doxorubicin Hydrochloride",
+        "Echocardiography Test",
+        "Etoposide Phosphate",
+        "External Beam Radiation Therapy",
+        "Iobenguane I-123",
+        "Iobenguane I-131",
+        "Isotretinoin",
+        "Lorlatinib",
+        "Magnetic Resonance Imaging",
+        "Melphalan Hydrochloride",
+        "Multigated Acquisition Scan",
+        "Positron Emission Tomography",
+        "Sargramostim",
+        "Therapeutic Conventional Surgery",
+        "Thiotepa",
+        "Topotecan Hydrochloride",
+        "Vincristine Sulfate"
+      ]
+    },
+    "NCT03162653": {
+      "start": "2018-03-25",
+      "first_post": "2017-05-22",
+      "title": "Effect of Allopurinol for Hypoxic-ischemic Brain Injury on Neurocognitive Outcome",
+      "conditions": [
+        "Encephalopathy, Hypoxic-Ischemic",
+        "Infant, Newborn, Diseases"
+      ],
+      "interventions": [
+        "Allopurinol",
+        "Mannitol"
+      ]
+    },
+    "NCT03406507": {
+      "start": "2018-02-22",
+      "first_post": "2018-01-23",
+      "title": "A Study of Ravulizumab (ALXN1210) in Children and Adolescents With Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Ravulizumab"
+      ]
+    },
+    "NCT03500549": {
+      "start": "2018-06-14",
+      "first_post": "2018-04-18",
+      "title": "Study to Evaluate the Efficacy and Safety of APL-2 in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Pegcetacoplan",
+        "Soliris"
+      ]
+    },
+    "NCT03531255": {
+      "start": "2018-08-27",
+      "first_post": "2018-05-21",
+      "title": "Pegcetacoplan Long Term Safety and Efficacy Extension Study",
+      "conditions": [
+        "PNH"
+      ],
+      "interventions": [
+        "Pegcetacoplan"
+      ]
+    },
+    "NCT03675139": {
+      "start": "2019-02-26",
+      "first_post": "2018-09-18",
+      "title": "MPA Versus Dydrogesterone for Management of Endometrial Hyperplasia Without Atypia",
+      "conditions": [
+        "Endometrial Hyperplasia Without Atypia"
+      ],
+      "interventions": [
+        "Medroxyprogesterone Acetate",
+        "Dydrogesterone 10 MG"
+      ]
+    },
+    "NCT03748823": {
+      "start": "2019-02-19",
+      "first_post": "2018-11-21",
+      "title": "Ravulizumab Subcutaneous (SC) Versus Ravulizumab Intravenous (IV) in Adults With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Eculizumab",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Ravulizumab OBDS",
+        "Ravulizumab"
+      ]
+    },
+    "NCT03764267": {
+      "start": "2014-01-01",
+      "first_post": "2018-12-05",
+      "title": "MAC vs TIVA Ambulatory Breast Augmentation",
+      "conditions": [
+        "Breast Diseases"
+      ],
+      "interventions": [
+        "Remifentanil",
+        "general anesthetic"
+      ]
+    },
+    "NCT03817970": {
+      "start": "2019-11-15",
+      "first_post": "2019-01-28",
+      "title": "Cisplatin Disposition and Kidney Injury",
+      "conditions": [
+        "Nephrotoxicity"
+      ],
+      "interventions": [
+        "Granisetron",
+        "Ondansetron",
+        "Palonosetron"
+      ]
+    },
+    "NCT03818607": {
+      "start": "2019-01-22",
+      "first_post": "2019-01-28",
+      "title": "A Study Evaluating the Efficacy and Safety of ABP 959 Compared With Eculizumab in Adult Participants With PNH",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "ABP 959",
+        "Eculizumab"
+      ]
+    },
+    "NCT03829449": {
+      "start": "2017-03-13",
+      "first_post": "2019-02-04",
+      "title": "rVA576 (Coversin) Long Term Safety and Efficacy Surveillance Study",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "rVA576"
+      ]
+    },
+    "NCT03945357": {
+      "start": "2019-05-15",
+      "first_post": "2019-05-10",
+      "title": "Reducing INfection at the Surgical SitE With Antibiotic Irrigation During Ventral Hernia Repair (RINSE Trial)",
+      "conditions": [
+        "Ventral Hernia Repair"
+      ],
+      "interventions": [
+        "Gemcitabine/ clindamycin",
+        "Normal saline"
+      ]
+    },
+    "NCT04058158": {
+      "start": "2019-08-07",
+      "first_post": "2019-08-15",
+      "title": "A Study to Compare SB12 (Proposed Eculizumab Biosimilar) to Soliris in Subjects With Paroxysmal Nocturnal Haemoglobinuria",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "SB12 (proposed eculizumab biosimilar)",
+        "Soliris (eculizumab)"
+      ]
+    },
+    "NCT04060264": {
+      "start": "2019-04-04",
+      "first_post": "2019-08-19",
+      "title": "Clinical Trial of BCD-148 and Soliris\u00ae for the Treatment of Patients With Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "BCD-148",
+        "Soliris"
+      ]
+    },
+    "NCT04085601": {
+      "start": "2019-08-27",
+      "first_post": "2019-09-11",
+      "title": "A Study to Evaluate the Efficacy and Safety of Pegcetacoplan in Patients With PNH",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "APL-2"
+      ]
+    },
+    "NCT04157348": {
+      "start": "2019-10-29",
+      "first_post": "2019-11-08",
+      "title": "Efficacy and Safety of Benralizumab in EGPA Compared to Mepolizumab.",
+      "conditions": [
+        "Eosinophilic Granulomatous Vasculitis"
+      ],
+      "interventions": [
+        "Benralizumab",
+        "Mepolizumab",
+        "Placebo to Mepolizumab",
+        "Placebo to Benralizumab"
+      ]
+    },
+    "NCT04161898": {
+      "start": "2020-02-04",
+      "first_post": "2019-11-13",
+      "title": "A Study to Evaluate the Efficacy and Safety of Upadacitinib in Participants With Takayasu Arteritis (TAK)",
+      "conditions": [
+        "Takayasu Arteritis (TAK)"
+      ],
+      "interventions": [
+        "Upadacitinib",
+        "Placebo for Upadacitinib",
+        "Prednisolone"
+      ]
+    },
+    "NCT04162470": {
+      "start": "2019-12-03",
+      "first_post": "2019-11-14",
+      "title": "REGN3918 in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) to Evaluate Its Long Term Safety, Efficacy and Tolerability.",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "REGN3918"
+      ]
+    },
+    "NCT04164901": {
+      "start": "2020-01-05",
+      "first_post": "2019-11-15",
+      "title": "Study of Vorasidenib (AG-881) in Participants With Residual or Recurrent Grade 2 Glioma With an IDH1 or IDH2 Mutation (INDIGO)",
+      "conditions": [
+        "Grade 2 Glioma",
+        "Residual Glioma",
+        "Recurrent Glioma"
+      ],
+      "interventions": [
+        "Vorasidenib",
+        "Matching Placebo"
+      ]
+    },
+    "NCT04210310": {
+      "start": "2020-01-15",
+      "first_post": "2019-12-24",
+      "title": "High Dose Oxytocin Nasal Spray for Treatment of Tinnitus",
+      "conditions": [
+        "Tinnitus"
+      ],
+      "interventions": [
+        "Oxytocin",
+        "Placebo nasal spray"
+      ]
+    },
+    "NCT04231331": {
+      "start": "2020-11-04",
+      "first_post": "2020-01-18",
+      "title": "Ertugliflozin for Functional Mitral Regurgitation",
+      "conditions": [
+        "Mitral Valve Insufficiency",
+        "Left Ventricular Systolic Dysfunction"
+      ],
+      "interventions": [
+        "Ertugliflozin",
+        "Placebo"
+      ]
+    },
+    "NCT04299438": {
+      "start": "2020-07-14",
+      "first_post": "2020-03-06",
+      "title": "Propranolol Rescue of Prolonged Labor",
+      "conditions": [
+        "Pregnancy, Prolonged"
+      ],
+      "interventions": [
+        "Propranolol Hydrochloride",
+        "Saline"
+      ]
+    },
+    "NCT04320602": {
+      "start": "2021-04-14",
+      "first_post": "2020-03-25",
+      "title": "Ravulizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria Currently Treated With High-Dose Eculizumab",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Eculizumab",
+        "Ravulizumab"
+      ]
+    },
+    "NCT04412876": {
+      "start": "2020-05-31",
+      "first_post": "2020-06-02",
+      "title": "Comparisons of the Impact of Duloxetine Versus Imipramine on Therapeutic Efficacy, Psychological Distress, Sexual Function, Urethral and Bladder Wall Structure and Blood Flow in Women With Stress Urinary Incontinence: a Randomized Controlled Study",
+      "conditions": [
+        "Stress Urinary Incontinence"
+      ],
+      "interventions": [
+        "Duloxetine",
+        "Imipramine"
+      ]
+    },
+    "NCT04414761": {
+      "start": "2020-06-04",
+      "first_post": "2020-06-04",
+      "title": "Live Birth Rate Between PPOS and GnRH Antagonist Protocol in Patients With Anticipated High Ovarian Response",
+      "conditions": [
+        "IVF",
+        "GnRH Antagonist",
+        "PPOS"
+      ],
+      "interventions": [
+        "Progesterone",
+        "GnRH Antagonist"
+      ]
+    },
+    "NCT04432584": {
+      "start": "2020-09-30",
+      "first_post": "2020-06-16",
+      "title": "A Study Evaluating the Safety, Pharmacokinetics, and Efficacy of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Currently Treated With Complement Inhibitors",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Crovalimab",
+        "Eculizumab"
+      ]
+    },
+    "NCT04434092": {
+      "start": "2020-10-08",
+      "first_post": "2020-06-16",
+      "title": "A Study Evaluating the Efficacy and Safety of Crovalimab Versus Eculizumab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibitors",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Crovalimab",
+        "Eculizumab"
+      ]
+    },
+    "NCT04463056": {
+      "start": "2017-11-29",
+      "first_post": "2020-07-09",
+      "title": "Efficacy and Safety of Elizaria\u00ae vs. Soliris\u00ae in Patients With PNH",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria",
+        "Marchiafava-Micheli Syndrome",
+        "Paroxysmal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Elizaria\u00ae",
+        "Soliris\u00ae"
+      ]
+    },
+    "NCT04558918": {
+      "start": "2021-01-25",
+      "first_post": "2020-09-22",
+      "title": "Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      ],
+      "interventions": [
+        "LNP023",
+        "Eculizumab",
+        "Ravulizumab"
+      ]
+    },
+    "NCT04570475": {
+      "start": "2021-09-15",
+      "first_post": "2020-09-30",
+      "title": "High Dose Vitamin D Plus Multivitamin in the Prevention of Cluster Headache",
+      "conditions": [
+        "Cluster Headache"
+      ],
+      "interventions": [
+        "Vitamin D",
+        "multivitamin",
+        "Placebo"
+      ]
+    },
+    "NCT04606563": {
+      "start": "2020-10-09",
+      "first_post": "2020-10-28",
+      "title": "Host Response Mediators in Coronavirus (COVID-19) Infection - Is There a Protective Effect of Losartan and Other ARBs on Outcomes of Coronavirus Infection?",
+      "conditions": [
+        "Covid19",
+        "SARS-CoV Infection"
+      ],
+      "interventions": [
+        "Losartan",
+        "Valsartan",
+        "Azilsartan",
+        "Candesartan",
+        "Eprosartan",
+        "Irbesartan",
+        "Olmesartan",
+        "Telmisartan"
+      ]
+    },
+    "NCT04654468": {
+      "start": "2021-03-17",
+      "first_post": "2020-12-04",
+      "title": "A Study Evaluating the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of Crovalimab in Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) Not Previously Treated With Complement Inhibition",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Crovalimab"
+      ]
+    },
+    "NCT04679103": {
+      "start": "2018-05-03",
+      "first_post": "2020-12-22",
+      "title": "A Safety and Immunogenicity Study in Long-term Treatment of Eculizumab (JSC \"GENERIUM\", Russian Federation)",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Eculizumab (JSC GENERIUM, Russia)"
+      ]
+    },
+    "NCT04747613": {
+      "start": "2021-07-27",
+      "first_post": "2021-02-10",
+      "title": "Long-term Safety and Tolerability of Iptacopan in Patients With Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Iptacopan"
+      ]
+    },
+    "NCT04770610": {
+      "start": "2021-04-01",
+      "first_post": "2021-02-25",
+      "title": "Study of OT-101 in Treating Myopia",
+      "conditions": [
+        "Myopia, Progressive"
+      ],
+      "interventions": [
+        "OT-101 Ophthalmic Solution",
+        "Vehicle"
+      ]
+    },
+    "NCT04786873": {
+      "start": "2021-11-16",
+      "first_post": "2021-03-08",
+      "title": "A Research Study of How Well Macimorelin Works to Find Out if Children Have a Lack of Growth Hormone and How Safe it is",
+      "conditions": [
+        "Growth Hormone Deficiency"
+      ],
+      "interventions": [
+        "Macimorelin",
+        "Arginine",
+        "Clonidine"
+      ]
+    },
+    "NCT04788615": {
+      "start": "2021-07-23",
+      "first_post": "2021-03-09",
+      "title": "Open Label Randomized Multicenter to Assess Efficacy & Tolerability of Ofatumumab 20mg vs. First Line DMT in RMS",
+      "conditions": [
+        "Multiple Sclerosis"
+      ],
+      "interventions": [
+        "Ofatumumab",
+        "First line DMT"
+      ]
+    },
+    "NCT04820530": {
+      "start": "2021-07-19",
+      "first_post": "2021-03-29",
+      "title": "Study of Efficacy and Safety of Twice Daily Oral Iptacopan (LNP023) in Adult PNH Patients Who Are Naive to Complement Inhibitor Therapy",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria (PNH)"
+      ],
+      "interventions": [
+        "Iptacopan (LNP023)"
+      ]
+    },
+    "NCT04873583": {
+      "start": "2021-11-16",
+      "first_post": "2021-05-05",
+      "title": "High Dose Steroids in Children With Stroke",
+      "conditions": [
+        "Paediatric Stroke"
+      ],
+      "interventions": [
+        "Methylprednisolone",
+        "Prednisolone"
+      ]
+    },
+    "NCT04897217": {
+      "start": "2023-06-30",
+      "first_post": "2021-05-21",
+      "title": "Levonorgestrel-Releasing Intrauterine System (LNG-IUS) in the Management of Atypical Endometrial Hyperplasia",
+      "conditions": [
+        "Endometrial Hyperplasia"
+      ],
+      "interventions": [
+        "Megestrol Acetate",
+        "Levonorgestrel Drug Implant"
+      ]
+    },
+    "NCT05131204": {
+      "start": "2022-10-06",
+      "first_post": "2021-11-23",
+      "title": "Efficacy and Safety of the Combination of Pozelimab and Cemdisiran Versus Continued Eculizumab or Ravulizumab Treatment in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Cemdisiran",
+        "Eculizumab",
+        "Pozelimab",
+        "Ravulizumab"
+      ]
+    },
+    "NCT05133531": {
+      "start": "2022-08-01",
+      "first_post": "2021-11-24",
+      "title": "A Study to Evaluate How Safe Pozelimab + Cemdisiran Combination Therapy is and How Well it Works in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) Who Have Not Recently Received or Have Not Received Complement Inhibitor Treatment",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Ravulizumab",
+        "Pozelimab",
+        "Cemdisiran",
+        "Eculizumab"
+      ]
+    },
+    "NCT05263999": {
+      "start": "2022-04-29",
+      "first_post": "2022-03-03",
+      "title": "A Study of Itolizumab in Combination With Corticosteroids for the First-Line Treatment of Acute Graft Versus Host Disease (EQUATOR)",
+      "conditions": [
+        "Graft Versus Host Disease",
+        "GVHD",
+        "Acute-graft-versus-host Disease",
+        "Acute GVHD",
+        "aGVHD"
+      ],
+      "interventions": [
+        "Itolizumab",
+        "EQ001 Placebo"
+      ]
+    },
+    "NCT05505253": {
+      "start": "2020-11-01",
+      "first_post": "2022-08-17",
+      "title": "Alfacalcidol Supplementation on Levator Ani Muscle Strength of Menopausal Pelvic Organ Prolapse Patients",
+      "conditions": [
+        "Pelvic Organ Prolapse"
+      ],
+      "interventions": [
+        "Alfacalcidol 0.0005 MG",
+        "Placebo"
+      ]
+    },
+    "NCT05528172": {
+      "start": "2022-08-04",
+      "first_post": "2022-09-06",
+      "title": "A Study to Investigate the Safety and Efficacy of Ripasudil (K-321) Eye Drops After Cataract Surgery",
+      "conditions": [
+        "Corneal Edema After Cataract Surgery"
+      ],
+      "interventions": [
+        "Ripasudil",
+        "Placebo"
+      ]
+    },
+    "NCT05583227": {
+      "start": "2022-11-10",
+      "first_post": "2022-10-17",
+      "title": "Efficacy and Safety of Tezepelumab in Patients With Eosinophilic Esophagitis",
+      "conditions": [
+        "Eosinophilic Esophagitis"
+      ],
+      "interventions": [
+        "Tezepelumab",
+        "Tezepelumab",
+        "Placebo"
+      ]
+    },
+    "NCT05584657": {
+      "start": "2022-10-18",
+      "first_post": "2022-10-18",
+      "title": "Oral Sulopenem Versus Amoxicillin/Clavulanate for Uncomplicated Urinary Tract Infection in Adult Women",
+      "conditions": [
+        "Urinary Tract Infections",
+        "Cystitis"
+      ],
+      "interventions": [
+        "Sulopenem etzadroxil/probenecid",
+        "Amoxicillin/clavulanate"
+      ]
+    },
+    "NCT05586802": {
+      "start": "2023-03-21",
+      "first_post": "2022-10-19",
+      "title": "Sex Steroids Balance for Metabolic and Reproductive Health in Klinefelter Syndrome",
+      "conditions": [
+        "Klinefelter Syndrome"
+      ],
+      "interventions": [
+        "Anastrozole",
+        "Semaglutide",
+        "human chorionic gonadotropin",
+        "Testosterone gel"
+      ]
+    },
+    "NCT05591235": {
+      "start": "2022-11",
+      "first_post": "2022-10-24",
+      "title": "Effect of Metformin, Dapagliflozin, Combination of Metformin and Pioglitazone in Patients With Type 2 Diabetes",
+      "conditions": [
+        "Type2diabetes",
+        "Insulin Resistance"
+      ],
+      "interventions": [
+        "Metformin",
+        "Dapagliflozin",
+        "Fixed-dose combination of metformin and pioglitazone (500mg metformin plus 15mg pioglitazone)"
+      ]
+    },
+    "NCT05594680": {
+      "start": "2022-10-01",
+      "first_post": "2022-10-26",
+      "title": "Cilostazol and Methotrexate in Rheumatoid Arthritis",
+      "conditions": [
+        "Rheumatoid Arthritis"
+      ],
+      "interventions": [
+        "Cilostazol",
+        "Methotrexate",
+        "Placebo"
+      ]
+    },
+    "NCT05598723": {
+      "start": "2023-02-24",
+      "first_post": "2022-10-28",
+      "title": "BOTOX\u00ae vs. XEOMIN\u00ae for Chronic Migraine",
+      "conditions": [
+        "Chronic Migraine"
+      ],
+      "interventions": [
+        "IncobotulinumtoxinA (XEOMIN\u00ae)",
+        "OnabotulinumtoxinA (BOTOX\u00ae)"
+      ]
+    },
+    "NCT05624138": {
+      "start": "2022-11-09",
+      "first_post": "2022-11-21",
+      "title": "The Possible Protective Role of Ketotifen Against Oxaliplatin Induced Peripheral Neuropathy",
+      "conditions": [
+        "Neuropathy;Peripheral"
+      ],
+      "interventions": [
+        "Placebo tablets",
+        "Ketotifen Oral Tablet"
+      ]
+    },
+    "NCT05626140": {
+      "start": "2021-09-28",
+      "first_post": "2022-11-23",
+      "title": "COMPARISON OF EFFICACY OF DIFFERENT DRUG COMBINATIONS IN ACUTE SCIATICA",
+      "conditions": [
+        "Sciatica Acute",
+        "Sciatica"
+      ],
+      "interventions": [
+        "Lacosamide 50 MG Oral Tablet [Vimpat]",
+        "Codeine Phosphate",
+        "Diclofenac Sodium"
+      ]
+    },
+    "NCT05627557": {
+      "start": "2023-03-29",
+      "first_post": "2022-11-25",
+      "title": "A Study to Evaluate the Efficacy and Safety of Obinutuzumab Versus MMF in Participants With Childhood Onset Idiopathic Nephrotic Syndrome",
+      "conditions": [
+        "Childhood Idiopathic Nephrotic Syndrome"
+      ],
+      "interventions": [
+        "Obinutuzumab",
+        "MMF",
+        "Prednisone",
+        "Methylprednisolone",
+        "Acetaminophen/ Paracetamol",
+        "Diphenhydramine Hydrochloride"
+      ]
+    },
+    "NCT05630001": {
+      "start": "2023-04-24",
+      "first_post": "2022-11-29",
+      "title": "Single Arm, Open Label Trial With Iptacopan Treatment for 24 Weeks, in Patients on Stable Regimen of Anti-C5 Who Switch to Iptacopan.",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Iptacopan"
+      ]
+    },
+    "NCT05640232": {
+      "start": "2025-06-11",
+      "first_post": "2022-12-07",
+      "title": "Efficacy and Safety of CDE100 in the Treatment of Menstrual Cramp Pain Associated With Primary Dysmenorrhea",
+      "conditions": [
+        "Primary Dysmenorrhea"
+      ],
+      "interventions": [
+        "CDE100 association",
+        "Buscopan\u00ae Composto association"
+      ]
+    },
+    "NCT05648968": {
+      "start": "2022-12-30",
+      "first_post": "2022-12-13",
+      "title": "A Study of Efficacy and Safety of Ianalumab in Previously Treated Patients With Warm Autoimmune Hemolytic Anemia",
+      "conditions": [
+        "Warm Autoimmune Hemolytic Anemia (wAIHA)"
+      ],
+      "interventions": [
+        "Ianalumab",
+        "Placebo"
+      ]
+    },
+    "NCT05653024": {
+      "start": "2023-07-01",
+      "first_post": "2022-12-15",
+      "title": "INhaled Salbutamol vs Placebo for the Treatment of Acute IgE-mediated Abdominal Pain From Allergic Food REactions",
+      "conditions": [
+        "IgE-mediated Abdominal Pain"
+      ],
+      "interventions": [
+        "Salbutamol",
+        "Placebo"
+      ]
+    },
+    "NCT05653349": {
+      "start": "2023-02-03",
+      "first_post": "2022-12-16",
+      "title": "Study of Ianalumab Versus Placebo in Addition to First-line Corticosteroids in Primary Immune Thrombocytopenia (ITP)",
+      "conditions": [
+        "Primary Immune Thrombocytopenia (ITP)"
+      ],
+      "interventions": [
+        "Ianalumab",
+        "Placebo",
+        "Corticosteroids"
+      ]
+    },
+    "NCT05657925": {
+      "start": "2024-12-01",
+      "first_post": "2022-12-20",
+      "title": "Study of Ondansetron in the Prevention of Sleep Syncope: The Nineth Prevention of Syncope Trial (POST9)",
+      "conditions": [
+        "Sleep Syncope"
+      ],
+      "interventions": [
+        "ondansetron 8 mg",
+        "Matching placebo"
+      ]
+    },
+    "NCT05658874": {
+      "start": "2022-12-06",
+      "first_post": "2022-12-21",
+      "title": "A Multidisciplinary, Multimodal Bundled Care Approach to Chronic Pelvic Pain",
+      "conditions": [
+        "Interstitial Cystitis",
+        "Levator Spasm",
+        "Bladder Pain Syndrome"
+      ],
+      "interventions": [
+        "Multimodal Bundle Drugs",
+        "Operative Cystoscopy",
+        "Behavioral health consultation/therapy",
+        "Pelvic floor physical therapy",
+        "Usual Urogynecologic care",
+        "Bladder Instillation",
+        "Vaginal estrogen",
+        "Methenamine",
+        "Amitriptyline/Gabapentin"
+      ]
+    },
+    "NCT05662241": {
+      "start": "2023-01-09",
+      "first_post": "2022-12-22",
+      "title": "A Phase 3 Study of Obexelimab in Patients With IgG4-Related Disease",
+      "conditions": [
+        "IgG4 Related Disease"
+      ],
+      "interventions": [
+        "Obexelimab",
+        "Placebo"
+      ]
+    },
+    "NCT05669079": {
+      "start": "2023-08-01",
+      "first_post": "2022-12-30",
+      "title": "Decitabine and Umbilical Cord Blood for Poor Graft Function Post Allo-HSCT",
+      "conditions": [
+        "Poor Graft Function"
+      ],
+      "interventions": [
+        "decitabine",
+        "umbilical cord blood",
+        "Granulocyte-colony stimulating factor",
+        "Recombinant human thrombopoietin / thrombopoietin receptor agonist",
+        "Recombinant human erythropoietin"
+      ]
+    },
+    "NCT05674877": {
+      "start": "2022-12-01",
+      "first_post": "2023-01-09",
+      "title": "Opioid Sparing Anesthesia in Patients With Liver Cirrhosis Undergoing Liver Resection",
+      "conditions": [
+        "Liver Cirrhosis"
+      ],
+      "interventions": [
+        "Opioid-based group (OB) (placebo/saline)",
+        "Opioid sparing group (OS) (dexmedetomidine (PRECEDEX\u2122 \"dexmedetomidine hydrochloride\" - Pfizer) and ketamine)"
+      ]
+    },
+    "NCT05674994": {
+      "start": "2023-10-26",
+      "first_post": "2023-01-09",
+      "title": "Glucocorticoids Versus Placebo for the Treatment of Acute Exacerbation of Idiopathic Pulmonary Fibrosis",
+      "conditions": [
+        "Acute Exacerbation of Idiopathic Pulmonary Fibrosis"
+      ],
+      "interventions": [
+        "Methylprednisone/Prednisone",
+        "Placebo"
+      ]
+    },
+    "NCT05677295": {
+      "start": "2023-04-18",
+      "first_post": "2023-01-10",
+      "title": "Therapeutic Efficacy in Women With Stress Urinary Incontinence",
+      "conditions": [
+        "Women With Stress Urinary Incontinence"
+      ],
+      "interventions": [
+        "duloxetine",
+        "Imipramine"
+      ]
+    },
+    "NCT05680870": {
+      "start": "2023-02-01",
+      "first_post": "2023-01-11",
+      "title": "The Possible Protective Role of Omeprazole Against Oxaliplatin Induced Neuropathy in Cancer Patients",
+      "conditions": [
+        "Chemotherapy Induced Peripheral Neuropathy"
+      ],
+      "interventions": [
+        "Omeprazole"
+      ]
+    },
+    "NCT05682807": {
+      "start": "2022-06-30",
+      "first_post": "2023-01-12",
+      "title": "Effect of Caffeine Versus Probiotic on Preterm Neonates With Bronchopulmonary Dysplasia",
+      "conditions": [
+        "Bronchopulmonary Dysplasia"
+      ],
+      "interventions": [
+        "Caffeine",
+        "Probiotic Formula"
+      ]
+    },
+    "NCT05722951": {
+      "start": "2022-10-18",
+      "first_post": "2023-02-10",
+      "title": "Metformin Efficacy and Safety in Epileptic Patients",
+      "conditions": [
+        "Epilepsy"
+      ],
+      "interventions": [
+        "Levetiracetam &/or sodium valproate",
+        "Metformin"
+      ]
+    },
+    "NCT05734612": {
+      "start": "2022-12-04",
+      "first_post": "2023-02-21",
+      "title": "The Role of Colchicine in Reducing The Rate of Myocardial Reperfusion Injury",
+      "conditions": [
+        "Reperfusion Injury, Myocardial"
+      ],
+      "interventions": [
+        "Colchicine",
+        "Placebo (lactose)"
+      ]
+    },
+    "NCT05737680": {
+      "start": "2023-02",
+      "first_post": "2023-02-21",
+      "title": "Hydroxychloroquine in Colchicine-Resistant Glucocorticoid-Dependent Idiopathic Recurrent Pericarditis",
+      "conditions": [
+        "Pericarditis Idiopathic Recurrent"
+      ],
+      "interventions": [
+        "Hydroxychloroquine",
+        "Colchicine"
+      ]
+    },
+    "NCT05744921": {
+      "start": "2023-03-07",
+      "first_post": "2023-02-27",
+      "title": "A Study in Adult Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH) to Evaluate How Safe Long-term Treatment With Pozelimab + Cemdisiran Combination Therapy is and How Well it Works",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Pozelimab",
+        "Cemdisiran"
+      ]
+    },
+    "NCT05755438": {
+      "start": "2023-03-10",
+      "first_post": "2023-03-06",
+      "title": "A Study to Evaluate the Safety and Efficacy of Ruxolitinib Cream in Participants With Prurigo Nodularis (PN)",
+      "conditions": [
+        "Prurigo"
+      ],
+      "interventions": [
+        "Ruxolitinib Cream",
+        "Vehicle Cream"
+      ]
+    },
+    "NCT05761418": {
+      "start": "2018-03-01",
+      "first_post": "2023-03-09",
+      "title": "Preoperative Vaginal Dinoprostone Versus Misoprostone in Abdominal Myomectomy",
+      "conditions": [
+        "Myoma;Uterus"
+      ],
+      "interventions": [
+        "Dinoprostone",
+        "Misoprostol"
+      ]
+    },
+    "NCT05764161": {
+      "start": "2023-06-12",
+      "first_post": "2023-03-10",
+      "title": "A Study to Evaluate the Efficacy and Safety of Ruxolitinib Cream in Participants With Prurigo Nodularis (PN)",
+      "conditions": [
+        "Prurigo Nodularis"
+      ],
+      "interventions": [
+        "Ruxolitinib Cream",
+        "Vehicle Cream"
+      ]
+    },
+    "NCT05770466": {
+      "start": "2022-04-01",
+      "first_post": "2023-03-15",
+      "title": "Clinical Study for the Efficacy and Safety of Ropeginterferon Alfa-2b in Moderate COVID19.",
+      "conditions": [
+        "COVID-19"
+      ],
+      "interventions": [
+        "P1101 (Ropeginterferon alfa-2b)",
+        "SOC"
+      ]
+    },
+    "NCT05774236": {
+      "start": "2023-03-27",
+      "first_post": "2023-03-17",
+      "title": "Cook\u00b4s Balloon Versus Dinoprostone for Labor Induction of Term Pregnancies With Fetal Growth Restriction",
+      "conditions": [
+        "Fetal Growth Retardation"
+      ],
+      "interventions": [
+        "Cook\u00b4s balloon",
+        "Vaginal dinoprostone"
+      ]
+    },
+    "NCT05775965": {
+      "start": "2024-05-21",
+      "first_post": "2023-03-20",
+      "title": "HIP Fracture Oral thromboPROphylaxis (Hip PRO Pilot)",
+      "conditions": [
+        "Hip Fractures"
+      ],
+      "interventions": [
+        "Rivaroxaban 10mg",
+        "acetylsalicylic acid (ASA) 81mg Oral Tablet"
+      ]
+    },
+    "NCT05786573": {
+      "start": "2023-09-25",
+      "first_post": "2023-03-27",
+      "title": "A Study of Obexelimab in Patients With Warm Autoimmune Hemolytic Anemia (SApHiAre)",
+      "conditions": [
+        "Warm Autoimmune Hemolytic Anemia"
+      ],
+      "interventions": [
+        "Obexelimab",
+        "Obexelimab",
+        "Placebo"
+      ]
+    },
+    "NCT05797597": {
+      "start": "2022-12-07",
+      "first_post": "2023-04-04",
+      "title": "Long-term Aspirin Therapy as a Predictor of Decreased Susceptibility to SARS-CoV-2 Infection in Aspirin-Exacerbated Respiratory Disease",
+      "conditions": [
+        "AERD - Aspirin Exacerbated Respiratory Disease"
+      ],
+      "interventions": [
+        "Aspirin 300 Mg Oral Tablet",
+        "Placebo"
+      ]
+    },
+    "NCT05806918": {
+      "start": "2023-04-01",
+      "first_post": "2023-04-10",
+      "title": "Non-inferiority Study of ZK-A03 in Treatment of Herpes Zoster Before and After the Alteration of the Active Ingredient Manufacturer",
+      "conditions": [
+        "Herpes Zoster"
+      ],
+      "interventions": [
+        "Recombinant Human Interferon \u03b1-2b Gel (After the Alteration)",
+        "Recombinant Human Interferon \u03b1-2b Gel (Before the Alteration)"
+      ]
+    },
+    "NCT05816226": {
+      "start": "2023-06-01",
+      "first_post": "2023-04-18",
+      "title": "Topical Treatment for TMJ Arthralgia",
+      "conditions": [
+        "TMJ Pain"
+      ],
+      "interventions": [
+        "Hydrocortisone 2.5%",
+        "Diclofenac 1% topical"
+      ]
+    },
+    "NCT05834777": {
+      "start": "2023-12-11",
+      "first_post": "2023-04-28",
+      "title": "Prevention of Intradialytic Hypotension by Inhibiting Bradykinin B2 Receptor",
+      "conditions": [
+        "Intradialytic Hypotension"
+      ],
+      "interventions": [
+        "Icatibant",
+        "Placebo"
+      ]
+    },
+    "NCT05837403": {
+      "start": "2020-10-01",
+      "first_post": "2023-05-01",
+      "title": "The Use of Platelet-rich Plasma in the Treatment of Chronic Anal Fissure",
+      "conditions": [
+        "Fissure in Ano"
+      ],
+      "interventions": [
+        "Platelet rich plasma injection",
+        "Nitroglycerin ointment"
+      ]
+    },
+    "NCT05839366": {
+      "start": "2023-05-29",
+      "first_post": "2023-05-03",
+      "title": "Adjunctive Esketamine for Analgesia in Mechanically Ventilated Septic Shock Patients",
+      "conditions": [
+        "Septic Shock",
+        "Mechanical Ventilation Complication"
+      ],
+      "interventions": [
+        "Esketamine",
+        "Saline",
+        "Remifentanil + propofol",
+        "Pain and Sedation Assessment"
+      ]
+    },
+    "NCT05843786": {
+      "start": "2023-06-30",
+      "first_post": "2023-05-06",
+      "title": "Human Recombinant Interferon Gamma in the Treatment of Ventilator-acquired Pneumonia in ICU Patients",
+      "conditions": [
+        "Pneumonia, Ventilator-Associated"
+      ],
+      "interventions": [
+        "Interferon gamma",
+        "Placebo"
+      ]
+    },
+    "NCT05847517": {
+      "start": "2024-07-10",
+      "first_post": "2023-05-06",
+      "title": "Metoprolol in Acute Respiratory Distress Syndrome (MAIDEN)",
+      "conditions": [
+        "Acute Respiratory Distress Syndrome (ARDS)"
+      ],
+      "interventions": [
+        "Metoprolol Injection",
+        "saline 0.9%"
+      ]
+    },
+    "NCT05849766": {
+      "start": "2023-04-27",
+      "first_post": "2023-05-09",
+      "title": "Effect of Dapagliflozin on Cardiac Structure, Function and Secondary Mitral Regurgitation in Patients with Left Ventricle Dysfunction",
+      "conditions": [
+        "Dilated Cardiomyopathy"
+      ],
+      "interventions": [
+        "Dapagliflozin Farxiga\u00ae",
+        "Ramipril Tritace\u00ae, Carvedilol Carvid\u00ae,and Spironolactone Aldactone\u00ae"
+      ]
+    },
+    "NCT05851508": {
+      "start": "2023-10-01",
+      "first_post": "2023-05-09",
+      "title": "The Effecttiveness of Intratympanic Methylprednisolon Injections Compared to Placebo in the Treatment of Vertigo Attacks in Meniere's Disease",
+      "conditions": [
+        "Meniere Disease"
+      ],
+      "interventions": [
+        "Methylprednisolon",
+        "Placebo"
+      ]
+    },
+    "NCT05857046": {
+      "start": "2024-03-01",
+      "first_post": "2023-05-12",
+      "title": "Cerebroprotective Effect of Melatonin in Stroke",
+      "conditions": [
+        "Stroke, Acute Ischemic",
+        "Strokes Thrombotic"
+      ],
+      "interventions": [
+        "Melatonin 10 MG",
+        "Placebo"
+      ]
+    },
+    "NCT05879276": {
+      "start": "2024-12-16",
+      "first_post": "2023-05-30",
+      "title": "Effect at 3 Months of Early Empagliflozin Initiation in Cardiogenic Shock Patients on Mortality, Rehospitalization, Left Ventricular Ejection Fraction and Renal Function.",
+      "conditions": [
+        "Cardiogenic Shock"
+      ],
+      "interventions": [
+        "Empagliflozin 10 MG"
+      ]
+    },
+    "NCT05880342": {
+      "start": "2023-05-03",
+      "first_post": "2023-05-30",
+      "title": "The Role of the Brain in Mental and Physical Fatigue",
+      "conditions": [
+        "Fatigue"
+      ],
+      "interventions": [
+        "Reboxetine Pill",
+        "Methylphenidate Oral Product"
+      ]
+    },
+    "NCT05881382": {
+      "start": "2023-09",
+      "first_post": "2023-05-31",
+      "title": "Dutogliptin in Co-administration With Filgrastim in Early Recovery Post-myocardial Infarction",
+      "conditions": [
+        "ST Elevation Myocardial Infarction"
+      ],
+      "interventions": [
+        "Dutogliptin + Filgrastim",
+        "Placebo"
+      ]
+    },
+    "NCT05886244": {
+      "start": "2023-07-05",
+      "first_post": "2023-06-02",
+      "title": "Eculizumab in Adult Participants With Paroxysmal Nocturnal Hemoglobinuria (PNH) in China",
+      "conditions": [
+        "Paroxysmal Nocturnal Hemoglobinuria"
+      ],
+      "interventions": [
+        "Eculizumab"
+      ]
+    },
+    "NCT05899465": {
+      "start": "2023-08-25",
+      "first_post": "2023-06-12",
+      "title": "Perioperative Treatment With Tranexamic Acid in Melanoma",
+      "conditions": [
+        "Melanoma"
+      ],
+      "interventions": [
+        "Tranexamic acid",
+        "Saline"
+      ]
+    },
+    "NCT05903859": {
+      "start": "2024-01-18",
+      "first_post": "2023-06-15",
+      "title": "Improvement of Reproductive Function in Men With Spinal Cord Injury (SCI)",
+      "conditions": [
+        "Infertility, Male"
+      ],
+      "interventions": [
+        "Probenecid 500 Milligrams (mg)",
+        "probenecid 250 Milligrams (mg)",
+        "Placebo"
+      ]
+    },
+    "NCT05905965": {
+      "start": "2023-05-01",
+      "first_post": "2023-06-15",
+      "title": "Efficacy of Double vs Standard Empapagliflozin Dose for METabolic syndromE tReatment",
+      "conditions": [
+        "Metabolic Syndrome"
+      ],
+      "interventions": [
+        "Empagliflozin 20 mg",
+        "Empagliflozin 10 mg"
+      ]
+    },
+    "NCT05907486": {
+      "start": "2023-08-01",
+      "first_post": "2023-06-18",
+      "title": "The Use of N-acetylcysteine for Thrombotic Events After Allogenic Hematopoietic Stem Cell Transplantation",
+      "conditions": [
+        "Thrombotic Disorder"
+      ],
+      "interventions": [
+        "N-acetyl-cysteine",
+        "Busulfan",
+        "Cytarabine",
+        "Cyclophosphamide"
+      ]
+    },
+    "NCT05907499": {
+      "start": "2023-07-01",
+      "first_post": "2023-06-18",
+      "title": "Decitabine for Poor Graft Function Post Allo-HSCT",
+      "conditions": [
+        "Poor Graft Function"
+      ],
+      "interventions": [
+        "Decitabine",
+        "Granulocyte Colony-Stimulating Factor",
+        "Thrombopoietin Receptor Agonist",
+        "Recombinant human erythropoietin"
+      ]
+    },
+    "NCT05912517": {
+      "start": "2023-12-20",
+      "first_post": "2023-06-22",
+      "title": "A Study of Nipocalimab in Pregnancies at Risk for Severe Hemolytic Disease of the Fetus and Newborn (HDFN)",
+      "conditions": [
+        "Hemolytic Disease of the Fetus and Newborn"
+      ],
+      "interventions": [
+        "Nipocalimab",
+        "Placebo"
+      ]
+    },
+    "NCT05923281": {
+      "start": "2023-05-01",
+      "first_post": "2023-06-28",
+      "title": "A Phase III Confirmatory Study of K-877 (Pemafibrate) in Patients With Hypercholesterolemia and Statin Intolerance",
+      "conditions": [
+        "Hypercholesterolemia"
+      ],
+      "interventions": [
+        "K-877 0.2 mg/day (once daily)",
+        "K-877 0.4 mg/day (once daily)",
+        "Placebo (once daily)"
+      ]
+    },
+    "NCT05931276": {
+      "start": "2024-05-22",
+      "first_post": "2023-07-05",
+      "title": "CSP #2026 - Beta Blocker Dialyzability on Cardiovascular Outcomes",
+      "conditions": [
+        "End-Stage Kidney Disease",
+        "End-Stage Renal Disease"
+      ],
+      "interventions": [
+        "Metoprolol Succinate",
+        "Carvedilol"
+      ]
+    },
+    "NCT05946811": {
+      "start": "2024-05-01",
+      "first_post": "2023-07-14",
+      "title": "Macitentan to Prevent PRVO",
+      "conditions": [
+        "Pulmonary Embolism"
+      ],
+      "interventions": [
+        "Macitentan 10mg"
+      ]
+    },
+    "NCT05972902": {
+      "start": "2023-07-15",
+      "first_post": "2023-08-02",
+      "title": "Dydrogesterone, Cetrorelix Acetate and Triptorelin in Intra Cytoplasmic Sperm Injection Outcomes",
+      "conditions": [
+        "IVF"
+      ],
+      "interventions": [
+        "Dydrogesterone",
+        "Cetrorelix acetate",
+        "Triptorelin"
+      ]
+    },
+    "NCT05979038": {
+      "start": "2023-09-10",
+      "first_post": "2023-08-07",
+      "title": "Clinical Evaluation of the Effect of Metformin in Sepsis",
+      "conditions": [
+        "Sepsis"
+      ],
+      "interventions": [
+        "Metformin"
+      ]
+    },
+    "NCT05983445": {
+      "start": "2023-01-11",
+      "first_post": "2023-08-09",
+      "title": "Safety & Efffficacy of Genakumab in Patients With Frequent Flares",
+      "conditions": [
+        "Acute Gout Arthritis"
+      ],
+      "interventions": [
+        "genakumab",
+        "placebo for Diprospan",
+        "placebo for genakumab",
+        "Diprospan"
+      ]
+    },
+    "NCT06012240": {
+      "start": "2023-10-11",
+      "first_post": "2023-08-25",
+      "title": "A Study to Evaluate the Safety and Effectiveness of Upadacitinib Tablets in Adult and Adolescent Participants With Severe Alopecia Areata",
+      "conditions": [
+        "Alopecia Areata"
+      ],
+      "interventions": [
+        "Upadacitinib",
+        "Placebo"
+      ]
+    },
+    "NCT06013319": {
+      "start": "2023-02-20",
+      "first_post": "2023-08-28",
+      "title": "Effect of Esmolol on Oxygenation Index in Patients With Acute Respiratory Distress Syndrome",
+      "conditions": [
+        "Acute Respiratory Distress Syndrome"
+      ],
+      "interventions": [
+        "Esmolol"
+      ]
+    },
+    "NCT06015737": {
+      "start": "2024-06-29",
+      "first_post": "2023-08-29",
+      "title": "A Phase III Study to Investigate the Efficacy and Safety of Anifrolumab in Adults With Chronic and/or Subacute Cutaneous Lupus Erythematosus",
+      "conditions": [
+        "Cutaneous Lupus Erythematosus"
+      ],
+      "interventions": [
+        "Anifrolumab",
+        "Placebo"
+      ]
+    },
+    "NCT06020495": {
+      "start": "2024-12-17",
+      "first_post": "2023-08-31",
+      "title": "Systematic Use of DDAVP to Prevent Serum Sodium Overcorrection in Severe Hyponatremia",
+      "conditions": [
+        "Hyponatremia"
+      ],
+      "interventions": [
+        "DDAVP",
+        "Standard hyponatremia treatment"
+      ]
+    },
+    "NCT06021990": {
+      "start": "2023-10-01",
+      "first_post": "2023-09-01",
+      "title": "Clopidogrel for the Prevention of Exacerbations in Severe COPD",
+      "conditions": [
+        "COPD",
+        "COPD Exacerbation Acute"
+      ],
+      "interventions": [
+        "Clopidogrel Bisulfate 75Mg Tab"
+      ]
+    },
+    "NCT06025474": {
+      "start": "2023-01-01",
+      "first_post": "2023-09-06",
+      "title": "Comparison of Vortioxetine Versus Other Antidepressants With Pregabalin Augmentation in Burning Mouth Syndrome",
+      "conditions": [
+        "Burning Mouth Syndrome"
+      ],
+      "interventions": [
+        "Vortioxetine 20Mg Tab",
+        "Paroxetine 20 Mg Oral Tablet",
+        "Sertraline 50 MG",
+        "Citalopram 20mg",
+        "Escitalopram 10mg",
+        "Duloxetine 60 MG",
+        "Pregabalin 75mg"
+      ]
+    },
+    "NCT06031012": {
+      "start": "2023-09-15",
+      "first_post": "2023-09-11",
+      "title": "Glutamine Combined With Thalidomide in Preventing Radiation-induced Oral Mucositis",
+      "conditions": [
+        "Mucositis Oral"
+      ],
+      "interventions": [
+        "glutamine combined with thalidomide",
+        "glutamine alone"
+      ]
+    },
+    "NCT06037889": {
+      "start": "2023-11-09",
+      "first_post": "2023-09-14",
+      "title": "Efficacy and Safety of Tirofiban for Patients With BAD (BRANT)",
+      "conditions": [
+        "Branch Atheromatous Disease"
+      ],
+      "interventions": [
+        "Tirofiban",
+        "Aspirin tablet",
+        "Clopidogrel tablet"
+      ]
+    },
+    "NCT06045013": {
+      "start": "2023-09-13",
+      "first_post": "2023-09-21",
+      "title": "Ultrasound-guided Dextrose Injection Versus Dextrose With Methylprednisolone in Carpal Tunnel Syndrome",
+      "conditions": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "interventions": [
+        "5% dextrose injection",
+        "5% dextrose injections with methylprednisolone acetate 40 mg/ml"
+      ]
+    },
+    "NCT06067828": {
+      "start": "2023-10-24",
+      "first_post": "2023-10-05",
+      "title": "A Study to Evaluate the Effect of Budesonide, Glycopyrronium, Formoterol Fumarate (BGF) Metered Dose Inhaler (MDI), Budesonide and Formoterol Fumarate (BFF) MDI and Placebo MDI on Exercise Parameters in Participants With Chronic Obstructive Pulmonary Disease (COPD).",
+      "conditions": [
+        "Chronic Obstructive Pulmonary Disease"
+      ],
+      "interventions": [
+        "Treatment A : Budesonide, Glycopyrronium, and Formoterol Fumarate",
+        "Treatment B: Budesonide and Formoterol Fumarate",
+        "Treatment C : Placebo"
+      ]
+    },
+    "NCT06087757": {
+      "start": "2024-04-01",
+      "first_post": "2023-10-18",
+      "title": "Clemastine Treatment in Individuals With Williams Syndrome",
+      "conditions": [
+        "Williams Syndrome"
+      ],
+      "interventions": [
+        "Open Label Clemastine with a blinded randomize withdrawal"
+      ]
+    },
+    "NCT06104124": {
+      "start": "2024-01-24",
+      "first_post": "2023-10-27",
+      "title": "A Study to Evaluate the Efficacy and Safety of Dazodalibep in Participants With Sj\u00f6gren's Syndrome (SS) With Moderate-to-severe Systemic Disease Activity",
+      "conditions": [
+        "Sjogren's Syndrome"
+      ],
+      "interventions": [
+        "Dazodalibep",
+        "Placebo"
+      ]
+    },
+    "NCT06106529": {
+      "start": "2024-10-03",
+      "first_post": "2023-10-30",
+      "title": "REDucing Hot FLASHes in Women Using Endocrine Therapy.",
+      "conditions": [
+        "Breast Cancer",
+        "Hot Flash Due to Medication"
+      ],
+      "interventions": [
+        "Oxybutynin",
+        "Venlafaxine"
+      ]
+    },
+    "NCT06114979": {
+      "start": "2023-11-01",
+      "first_post": "2023-11-02",
+      "title": "Silodosin vs Placebo in the Treatment of Female LUTS",
+      "conditions": [
+        "Lower Urinary Tract Symptoms"
+      ],
+      "interventions": [
+        "Silodosin",
+        "Placebo"
+      ]
+    },
+    "NCT06122948": {
+      "start": "2023-11-04",
+      "first_post": "2023-11-08",
+      "title": "Effect of Intranasal Midazolam Versus Ketamine Midazolam Combination as a Premedication on the Occurrence of Postoperative Respiratory Adverse Events",
+      "conditions": [
+        "Tonsillectomy",
+        "Adenoidectomy",
+        "Drug-Related Side Effects and Adverse Reaction"
+      ],
+      "interventions": [
+        "The midazolam group",
+        "The midazolam ketamine group"
+      ]
+    },
+    "NCT06123520": {
+      "start": "2023-05-01",
+      "first_post": "2023-11-08",
+      "title": "Laser Visual Internal Urethrotomy With Versus Without Paclitaxel Injection",
+      "conditions": [
+        "Urethral Stricture, Male"
+      ],
+      "interventions": [
+        "Ho-YAG Laser Visual internal urethrotomy",
+        "Ho-YAG Laser Visual internal urethrotomy combined with intralesional submucosal injection of Paclitaxel"
+      ]
+    },
+    "NCT06134388": {
+      "start": "2023-09-01",
+      "first_post": "2023-11-18",
+      "title": "Sulfasalazine in Patients With Metastatic Colorectal Cancer",
+      "conditions": [
+        "Metastatic Colorectal Cancer"
+      ],
+      "interventions": [
+        "Sulfasalazine"
+      ]
+    },
+    "NCT06135259": {
+      "start": "2024-05-20",
+      "first_post": "2023-11-18",
+      "title": "Topical Erythropoietin Hydrogel in Management of Oral Lichen Planus",
+      "conditions": [
+        "Oral Lichen Planus"
+      ],
+      "interventions": [
+        "erythropoietin",
+        "Triamcinolone acetonide"
+      ]
+    },
+    "NCT06136624": {
+      "start": "2023-12-31",
+      "first_post": "2023-11-18",
+      "title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)",
+      "conditions": [
+        "Prostate Cancer Metastatic"
+      ],
+      "interventions": [
+        "Opevesostat",
+        "Abiraterone acetate",
+        "Enzalutamide",
+        "Hydrocortisone",
+        "Fludrocortisone acetate",
+        "Prednisone",
+        "Dexamethasone"
+      ]
+    },
+    "NCT06136650": {
+      "start": "2023-12-18",
+      "first_post": "2023-11-18",
+      "title": "A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Post One NHA (MK-5684-004)",
+      "conditions": [
+        "Metastatic Castration-resistant Prostate Cancer (mCRPC)",
+        "Prostatic Neoplasms"
+      ],
+      "interventions": [
+        "Opevesostat",
+        "Dexamethasone",
+        "Fludrocortisone acetate",
+        "Hydrocortisone",
+        "Abiraterone acetate",
+        "Prednisone acetate",
+        "Enzalutamide"
+      ]
+    },
+    "NCT06140186": {
+      "start": "2023-04-01",
+      "first_post": "2023-11-18",
+      "title": "Efficacy and Safety of Timolol for TKI Induced Paronychia",
+      "conditions": [
+        "Paronychia"
+      ],
+      "interventions": [
+        "Topical Timolol",
+        "Betamethasone Valerate"
+      ]
+    },
+    "NCT06140927": {
+      "start": "2023-12-01",
+      "first_post": "2023-11-21",
+      "title": "Effect of Ketamine on Intraoperative Motor Evoked Potentials",
+      "conditions": [
+        "Spine Fusion",
+        "Spine Tumor",
+        "Spinal Stenosis"
+      ],
+      "interventions": [
+        "Ketamine"
+      ]
+    },
+    "NCT06143891": {
+      "start": "2024-01-23",
+      "first_post": "2023-11-22",
+      "title": "A Study to Test an Oral Medicine, Belumosudil, in Combination With Corticosteroids in Participants at Least 12 Years of Age With Newly Diagnosed Chronic Graft Versus Host Disease.",
+      "conditions": [
+        "Chronic Graft Versus Host Disease"
+      ],
+      "interventions": [
+        "Belumosudil",
+        "Placebo",
+        "Prednisone",
+        "Prednisolone"
+      ]
+    },
+    "NCT06145438": {
+      "start": "2023-09-04",
+      "first_post": "2023-11-24",
+      "title": "Comparing the Safety and Efficacy in the Use of Hormonal Therapy on Endometriosis Patients After Conservative Surgery",
+      "conditions": [
+        "Endometriosis Ovary"
+      ],
+      "interventions": [
+        "Dienogest",
+        "Depo Medroxyprogesterone acetate",
+        "Leuprolide (as Leuprolide Acetate)",
+        "Levonogestrel + etinilestradiol (30 mcg, brand name Mycrogynon)"
+      ]
+    },
+    "NCT06165068": {
+      "start": "2023-12",
+      "first_post": "2023-12-11",
+      "title": "Effects of Antiplatelet and Antioxidant Agents on Drusen Progression: A Pilot, Prospective Cohort Study",
+      "conditions": [
+        "Dry Age-related Macular Degeneration"
+      ],
+      "interventions": [
+        "Aspirin 81Mg Ec Tab",
+        "Clopidogrel",
+        "N-acetylcysteine"
+      ]
+    },
+    "NCT06169891": {
+      "start": "2023-12",
+      "first_post": "2023-12-14",
+      "title": "A Study of Recombinant Anti-IL-1\u03b2 Humanized Monoclonal Antibody Injection in Chinese Participants With Acute Gout",
+      "conditions": [
+        "Acute Gout"
+      ],
+      "interventions": [
+        "Recombinant Anti-IL-1\u03b2 Humanized Monoclonal Antibody Injection 200 mg",
+        "Placebo",
+        "Compound Betamethasone Injection",
+        "Placebo"
+      ]
+    },
+    "NCT06193200": {
+      "start": "2024-06-24",
+      "first_post": "2024-01-05",
+      "title": "Evaluate the Neurological Effects of EryDex on Subjects With A-T",
+      "conditions": [
+        "Ataxia Telangiectasia"
+      ],
+      "interventions": [
+        "Dexamethasone sodium phosphate",
+        "Placebo"
+      ]
+    },
+    "NCT06203275": {
+      "start": "2024-01",
+      "first_post": "2024-01-12",
+      "title": "The G Protein-Coupled Receptor Kinase Type 2 Inhibitor Paroxetine as Adjunctive Therapy to Improve Insulin Sensitivity in Patients With Type 2 Diabetes Mellitus",
+      "conditions": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "interventions": [
+        "Paroxetine",
+        "Placebo"
+      ]
+    },
+    "NCT06236165": {
+      "start": "2024-02-14",
+      "first_post": "2024-02-01",
+      "title": "Clinical Study Evaluating Efficacy, Safety and Molecular Mechanism of N-acetylcysteine Supplementation in Patients With Hepatic and Post Hepatic Jaundice",
+      "conditions": [
+        "Hepatic and Post Hepatic Jaundice"
+      ],
+      "interventions": [
+        "N-acetylcysteine"
+      ]
+    },
+    "NCT06244628": {
+      "start": "2024-01-10",
+      "first_post": "2024-02-06",
+      "title": "Safety and Efficacy of Iguratimod in the Treatment of Chronic GVHD",
+      "conditions": [
+        "cGVHD"
+      ],
+      "interventions": [
+        "Iguratimod"
+      ]
+    },
+    "NCT06244745": {
+      "start": "2023-12-15",
+      "first_post": "2024-02-06",
+      "title": "Effects of Letrozole During the Luteal Phase After Controlled Ovarian Stimulation in Oocyte Donors.",
+      "conditions": [
+        "Luteinised Follicular Cyst"
+      ],
+      "interventions": [
+        "Administration of letrozole"
+      ]
+    },
+    "NCT06244758": {
+      "start": "2024-01-18",
+      "first_post": "2024-02-06",
+      "title": "Finerenone and Renal Oxidative Stress",
+      "conditions": [
+        "Type2diabetes"
+      ],
+      "interventions": [
+        "Finerenone 20 MG Oral Tablet",
+        "Placebo"
+      ]
+    },
+    "NCT06245408": {
+      "start": "2024-04-08",
+      "first_post": "2024-02-07",
+      "title": "A Safety and Efficacy Study of Dazodalibep in Participants With Sj\u00f6gren's Syndrome (SS) With Moderate-to-Severe Symptom State",
+      "conditions": [
+        "Sj\u00f6gren's Syndrome (SS)"
+      ],
+      "interventions": [
+        "Dazodalibep",
+        "Placebo"
+      ]
+    },
+    "NCT06245551": {
+      "start": "2023-12-22",
+      "first_post": "2024-02-07",
+      "title": "A Study to Investigate the Effects of PT027 (Budesonide/Albuterol Sulfate) Metered-dose Inhaler Compared With Placebo on Exercise-Induced Bronchoconstriction in Adult Patients With Asthma",
+      "conditions": [
+        "Asthma, Exercise-Induced"
+      ],
+      "interventions": [
+        "Budesonide/albuterol metered-dose inhaler 160/180 \u03bcg",
+        "Placebo metered-dose inhaler"
+      ]
+    },
+    "NCT06253429": {
+      "start": "2023-01-01",
+      "first_post": "2024-02-12",
+      "title": "Alpha-lipoic Acid in Diabetic Nephropathy",
+      "conditions": [
+        "Type 1 Diabetes"
+      ],
+      "interventions": [
+        "Thioctic Acid 333 MG Oral Capsule",
+        "Captopril 25Mg Tab"
+      ]
+    },
+    "NCT06257576": {
+      "start": "2024-02-26",
+      "first_post": "2024-02-14",
+      "title": "Function of Tamsulosin in Older Males Undergoing Surgery With Indwelling Catheter",
+      "conditions": [
+        "Postoperative Urinary Tract Infection"
+      ],
+      "interventions": [
+        "Tamsulosin",
+        "Control Group"
+      ]
+    },
+    "NCT06262594": {
+      "start": "2024-10-29",
+      "first_post": "2024-02-16",
+      "title": "Lemborexant Treatment of Insomnia Linked to Epilepsy",
+      "conditions": [
+        "Epilepsy",
+        "Sleep"
+      ],
+      "interventions": [
+        "Lemborexant",
+        "Placebo"
+      ]
+    },
+    "NCT06266221": {
+      "start": "2024-05-01",
+      "first_post": "2024-02-20",
+      "title": "Severe Erythema Multiforme - CORTICO",
+      "conditions": [
+        "Erythema Multiforme"
+      ],
+      "interventions": [
+        "Prednisone 20 Mg",
+        "Oral Placebo",
+        "Methylprednisolone 120 Mg",
+        "IV Placebo"
+      ]
+    },
+    "NCT06285617": {
+      "start": "2024-04-01",
+      "first_post": "2024-02-29",
+      "title": "Short-Term Versus 6-Week Prednisone in The Treatment of Subacute Thyroiditis",
+      "conditions": [
+        "Subacute Thyroiditis"
+      ],
+      "interventions": [
+        "1-week predisone+1-week celecoxib",
+        "6-weeks predisone"
+      ]
+    },
+    "NCT06291376": {
+      "start": "2024-03-29",
+      "first_post": "2024-03-04",
+      "title": "Study of Ravulizumab in Immunoglobulin A Nephropathy (IgAN)",
+      "conditions": [
+        "Immunoglobulin A Nephropathy",
+        "IgAN"
+      ],
+      "interventions": [
+        "Ravulizumab",
+        "Placebo"
+      ]
+    },
+    "NCT06293053": {
+      "start": "2024-05-15",
+      "first_post": "2024-03-05",
+      "title": "A Study to Investigate the Pharmacokinetics and Safety of Dupilumab in Participants \u22656 Months to <18 Years of Age With Prurigo Nodularis",
+      "conditions": [
+        "Prurigo Nodularis"
+      ],
+      "interventions": [
+        "Dupilumab"
+      ]
+    },
+    "NCT06293989": {
+      "start": "2024-05-01",
+      "first_post": "2024-03-05",
+      "title": "Efficacy and Safety of Intravenous Diazepam Given at 2 Different Doses Compared to Placebo in Acute Peripheral Vertigo",
+      "conditions": [
+        "Vertigo, Peripheral"
+      ],
+      "interventions": [
+        "Diazepam 5mg",
+        "Diazepam 10 mg",
+        "Placebo"
+      ]
+    },
+    "NCT06307613": {
+      "start": "2024-03-27",
+      "first_post": "2024-03-13",
+      "title": "A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease",
+      "conditions": [
+        "Thyroid Eye Disease"
+      ],
+      "interventions": [
+        "Efgartigimod PH20 SC",
+        "Placebo PH20 SC"
+      ]
+    },
+    "NCT06307626": {
+      "start": "2024-03-28",
+      "first_post": "2024-03-13",
+      "title": "A Study of Efgartigimod PH20 SC Given by Prefilled Syringe in Adults With Thyroid Eye Disease.",
+      "conditions": [
+        "Thyroid Eye Disease"
+      ],
+      "interventions": [
+        "Efgartigimod PH20 SC",
+        "Placebo PH20 SC"
+      ]
+    },
+    "NCT06317064": {
+      "start": "2024-03-15",
+      "first_post": "2024-03-19",
+      "title": "Diagnostic and Therapeutic Potential of Substance P/ NK1R Receptor in Primary Dysmenorrhea",
+      "conditions": [
+        "Primary Dysmenorrhea"
+      ],
+      "interventions": [
+        "Ibuprofen and Aprepitant"
+      ]
+    },
+    "NCT06325501": {
+      "start": "2024-03-01",
+      "first_post": "2024-03-22",
+      "title": "Misoprostol Versus Oxytocin Infusion On Reducing Blood Loss During Abdominal Myomectomy",
+      "conditions": [
+        "Myoma;Uterus"
+      ],
+      "interventions": [
+        "Misoprostol 200mcg Tab",
+        "Oxytocin"
+      ]
+    },
+    "NCT06333990": {
+      "start": "2024-07-09",
+      "first_post": "2024-03-27",
+      "title": "Quetiapine to Reduce Post Concussive Syndrome After Mild Traumatic Brain Injury (mTBI)",
+      "conditions": [
+        "Mild Traumatic Brain Injury"
+      ],
+      "interventions": [
+        "Quetiapine Fumarate",
+        "TAU"
+      ]
+    },
+    "NCT06340984": {
+      "start": "2024-06",
+      "first_post": "2024-04-02",
+      "title": "Serum Intercellular Adhesion Molecule -1 in Acne Vulgaris Patients : Effect of Montelukast",
+      "conditions": [
+        "Acne Vulgaris"
+      ],
+      "interventions": [
+        "Montelukast 10 Mg Oral Tablet"
+      ]
+    },
+    "NCT06354127": {
+      "start": "2020-08-12",
+      "first_post": "2024-04-09",
+      "title": "DWP450 for Treating Moderate to Severe Glabellar Lines",
+      "conditions": [
+        "Moderate to Severe Glabellar Lines"
+      ],
+      "interventions": [
+        "DWP450",
+        "Botox\u00ae"
+      ]
+    },
+    "NCT06361823": {
+      "start": "2024-05-01",
+      "first_post": "2024-04-12",
+      "title": "Exploratory Study on the Efficacy and Safety of Semaglutide for Idiopathic Intracranial Hypertension Treatment",
+      "conditions": [
+        "Idiopathic Intracranial Hypertension"
+      ],
+      "interventions": [
+        "Semaglutide",
+        "Low calorie diet"
+      ]
+    },
+    "NCT06364904": {
+      "start": "2025-10",
+      "first_post": "2024-04-15",
+      "title": "A Clinical Trail to Determine the Safety and Efficacy of the Combination of Tislelizumab With Cisplatin and Gemcitabine, With or Without Trilaciclib for Patients With Untreated Unresectable and Metastatic Urothelial Carcinoma.",
+      "conditions": [
+        "Bladder Cancer"
+      ],
+      "interventions": [
+        "Tislelizumab, Cisplatin, Gemcitabine and Trilaciclib",
+        "Tislelizumab, Cisplatin, Gemcitabine"
+      ]
+    },
+    "NCT06381661": {
+      "start": "2026-07-09",
+      "first_post": "2024-04-24",
+      "title": "Adaptive Platform Trial for Personnalisation of Sepsis Treatment in Children and Adults: a Multi-national, Treatable Traits-guided, Adaptive, Exploratory, Bayesian Basket Trial",
+      "conditions": [
+        "Sepsis"
+      ],
+      "interventions": [
+        "Tocilizumab",
+        "Baricitinib",
+        "Anakinra",
+        "Hydrocortisone",
+        "Hydrocortisone and fludrocortisone",
+        "Heparin",
+        "Low molecular weight heparin",
+        "Recombinant humanThrombomodulin( rhTM)",
+        "Sivelestat",
+        "Usual care",
+        "blood purification with MTx.100 Plasma Adsorption Column",
+        "G-CSF filgrastim",
+        "Interferon gamma-1b",
+        "Fludrocortisone",
+        "Prophylactic unfractionated heparin (UFH)",
+        "Octaplas LG",
+        "Plasminogen"
+      ]
+    },
+    "NCT06404177": {
+      "start": "2023-07-15",
+      "first_post": "2024-05-08",
+      "title": "Enantyum\u00ae IV Versus Piroxen\u00ae IM in Emergency Pain Management",
+      "conditions": [
+        "Traumatic Injury"
+      ],
+      "interventions": [
+        "Dexketoprofen",
+        "Piroxicam"
+      ]
+    },
+    "NCT06405204": {
+      "start": "2024-06-30",
+      "first_post": "2024-05-08",
+      "title": "of Myo-inositol, Melatonin and Co-enzyme q10 on Ovarian Reserve",
+      "conditions": [
+        "IVF"
+      ],
+      "interventions": [
+        "Myoinositol",
+        "Co-Enzyme Q10",
+        "Melatonin",
+        "Folic acid"
+      ]
+    },
+    "NCT06406153": {
+      "start": "2022-09-10",
+      "first_post": "2024-05-09",
+      "title": "Efficacy and Safety of YW17 (Laronidase-CinnaGen) Compared to Aldurazyme\u00ae in MPS I Patients",
+      "conditions": [
+        "Mucopolysaccharidosis Type 1"
+      ],
+      "interventions": [
+        "Laronidase",
+        "Antihistamine",
+        "Antipyretic"
+      ]
+    },
+    "NCT06411067": {
+      "start": "2020-02-26",
+      "first_post": "2024-05-13",
+      "title": "Investigational Use of Erenumab for the Treatment of Fibromyalgia Pain",
+      "conditions": [
+        "Fibromyalgia"
+      ],
+      "interventions": [
+        "Erenumab",
+        "Saline"
+      ]
+    },
+    "NCT06440967": {
+      "start": "2024-07-31",
+      "first_post": "2024-06-04",
+      "title": "A Study to Confirm if Fezolinetant Helps Reduce Hot Flashes in Women With Breast Cancer Who Are Having Hormone Therapy",
+      "conditions": [
+        "Hot Flashes"
+      ],
+      "interventions": [
+        "Fezolinetant",
+        "Placebo",
+        "Tamoxifen",
+        "Aromatase inhibitor"
+      ]
+    },
+    "NCT06449651": {
+      "start": "2024-11-11",
+      "first_post": "2024-06-10",
+      "title": "A Study of Nipocalimab in Reducing the Risk of Fetal and Neonatal Alloimmune Thrombocytopenia (FNAIT)",
+      "conditions": [
+        "Thrombocytopenia, Neonatal Alloimmune"
+      ],
+      "interventions": [
+        "Nipocalimab",
+        "Placebo"
+      ]
+    },
+    "NCT06455059": {
+      "start": "2024-06-17",
+      "first_post": "2024-06-12",
+      "title": "Interventional Study of Vosoritide for the Treatment of Children With Hypochondroplasia",
+      "conditions": [
+        "Hypochondroplasia"
+      ],
+      "interventions": [
+        "Vosoritide",
+        "Placebo"
+      ]
+    },
+    "NCT06455449": {
+      "start": "2024-06-20",
+      "first_post": "2024-06-12",
+      "title": "A Study to Investigate the Efficacy and Safety of Anifrolumab Administered as Subcutaneous Injection and Added to Standard of Care Compared With Placebo Added to Standard of Care in Adult Participants With Idiopathic Inflammatory Myopathies (Polymyositis and Dermatomyositis)",
+      "conditions": [
+        "Polymyositis, Dermatomyositis"
+      ],
+      "interventions": [
+        "Anifrolumab (blinded)",
+        "Placebo",
+        "Anifrolumab (unblinded, open label)"
+      ]
+    },
+    "NCT06461975": {
+      "start": "2023-01-01",
+      "first_post": "2024-06-17",
+      "title": "Effect of Benoxinate Hydrochloride Eye Drops on The Premature Infant Pain Profile Score During Retinopathy of Prematurity Screening",
+      "conditions": [
+        "Retinopathy of Prematurity"
+      ],
+      "interventions": [
+        "Benoxinate Hydrochloride",
+        "artificial tear (Sodium Hyaluronate 2 mg/ml) eye drops."
+      ]
+    },
+    "NCT06472219": {
+      "start": "2024-12-23",
+      "first_post": "2024-06-25",
+      "title": "PREDICATE Trial For Respiratory Tract Infections",
+      "conditions": [
+        "Respiratory Tract Infections"
+      ],
+      "interventions": [
+        "Prednisolone 30 mg",
+        "Placebo"
+      ]
+    },
+    "NCT06481891": {
+      "start": "2024-09-24",
+      "first_post": "2024-07-01",
+      "title": "A Study to Evaluate the Efficacy and Safety of Sotagliflozin in Symptomatic Obstructive and Non-obstructive Hypertrophic Cardiomyopathy",
+      "conditions": [
+        "Obstructive Cardiomyopathy, Hypertrophic",
+        "Non-obstructive Hypertrophic Cardiomyopathy"
+      ],
+      "interventions": [
+        "Sotagliflozin",
+        "Placebo"
+      ]
+    }
+  }
+}

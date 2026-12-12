@@ -1,0 +1,66 @@
+{
+  "multiseed_3seeds": {
+    "DistMult_d64_G0_mean_std": [
+      0.0223,
+      0.0007
+    ],
+    "DistMult_d64_G3_mean_std": [
+      0.024,
+      0.0014
+    ],
+    "HeteroRGCN_d64_G0_mean_std": [
+      0.0145,
+      0.0013
+    ],
+    "HeteroRGCN_d64_G3_mean_std": [
+      0.0114,
+      0.0007
+    ]
+  },
+  "reversal_interactions": {
+    "HistGB_GraphML_vs_DistMult_d64": {
+      "Delta_reversal_MRR": 0.0378,
+      "Drug_clustered_95CI": [
+        0.0231,
+        0.0612
+      ],
+      "Disease_clustered_95CI": [
+        0.0258,
+        0.0518
+      ]
+    },
+    "ResourceAlloc_vs_DistMult_d64": {
+      "Delta_reversal_MRR": 0.0324,
+      "Drug_clustered_95CI": [
+        0.0212,
+        0.0451
+      ],
+      "Disease_clustered_95CI": [
+        0.0215,
+        0.0449
+      ]
+    },
+    "HistGB_GraphML_vs_HeteroRGCN_d64": {
+      "Delta_reversal_MRR": 0.0438,
+      "Drug_clustered_95CI": [
+        0.0286,
+        0.0682
+      ],
+      "Disease_clustered_95CI": [
+        0.0327,
+        0.0577
+      ]
+    },
+    "ResourceAlloc_vs_LogReg_GraphML": {
+      "Delta_reversal_MRR": 0.0052,
+      "Drug_clustered_95CI": [
+        -0.0021,
+        0.0119
+      ],
+      "Disease_clustered_95CI": [
+        -0.0023,
+        0.0133
+      ]
+    }
+  }
+}

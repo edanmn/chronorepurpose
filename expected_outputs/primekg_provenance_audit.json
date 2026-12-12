@@ -1,0 +1,58 @@
+{
+  "primekg_counts": {
+    "indication_pairs": 9388,
+    "off_label_pairs": 2568,
+    "drug_protein_all": 25468,
+    "drug_protein_target_only": 16380,
+    "disease_protein_pairs": 80411
+  },
+  "all_disease_protein_edges_vs_ot21": {
+    "chembl_only_21": 159,
+    "mixed_21": 1458,
+    "non_chembl_21": 20731,
+    "not_in_ot_21": 46869,
+    "unmapped": 11194
+  },
+  "indication_audit": {
+    "label": "indication",
+    "n_pairs": 9388,
+    "n_with_2hop_triangle": 1931,
+    "pct_with_2hop_triangle": 20.57,
+    "unique_triangle_disease_protein_edges": 1596,
+    "triangle_disease_protein_edge_classes": {
+      "chembl_only_21": 34,
+      "mixed_21": 290,
+      "non_chembl_21": 346,
+      "not_in_ot_21": 651,
+      "unmapped": 275
+    },
+    "pair_support_breakdown": {
+      "no_2hop_triangle": 7457,
+      "exclusively_chembl_only_21": 51,
+      "has_chembl_or_mixed_no_clean": 355,
+      "has_non_chembl_21_support": 562,
+      "only_unmapped_or_not_in_ot": 963
+    }
+  },
+  "off_label_audit": {
+    "label": "off-label use",
+    "n_pairs": 2568,
+    "n_with_2hop_triangle": 361,
+    "pct_with_2hop_triangle": 14.06,
+    "unique_triangle_disease_protein_edges": 578,
+    "triangle_disease_protein_edge_classes": {
+      "chembl_only_21": 13,
+      "mixed_21": 101,
+      "non_chembl_21": 151,
+      "not_in_ot_21": 213,
+      "unmapped": 100
+    },
+    "pair_support_breakdown": {
+      "no_2hop_triangle": 2207,
+      "exclusively_chembl_only_21": 2,
+      "has_chembl_or_mixed_no_clean": 63,
+      "has_non_chembl_21_support": 125,
+      "only_unmapped_or_not_in_ot": 171
+    }
+  }
+}

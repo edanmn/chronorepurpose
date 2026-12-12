@@ -1,0 +1,150 @@
+{
+  "ct_dates": {
+    "strict_pairs_with_nct": 392,
+    "strict_pairs_total": 970,
+    "random_sample_n": 150,
+    "post_2021_04_truly_new_trials": 98,
+    "pre_2021_04_residual_backfill": 52,
+    "unknown_date": 0,
+    "pct_residual_backfill_among_dated": 34.7,
+    "case_studies_earliest_dates": [
+      {
+        "pair": [
+          "CHEMBL4297711",
+          "EFO_0008496"
+        ],
+        "ncts": [
+          "NCT03852719"
+        ],
+        "earliest_trial_date": "2019-04"
+      },
+      {
+        "pair": [
+          "CHEMBL1743087",
+          "EFO_0003921"
+        ],
+        "ncts": [
+          "NCT02790138"
+        ],
+        "earliest_trial_date": "2016-10"
+      },
+      {
+        "pair": [
+          "CHEMBL2108709",
+          "EFO_1000466"
+        ],
+        "ncts": [],
+        "earliest_trial_date": null
+      },
+      {
+        "pair": [
+          "CHEMBL1201564",
+          "EFO_0007147"
+        ],
+        "ncts": [
+          "NCT05156541"
+        ],
+        "earliest_trial_date": "2009-05"
+      },
+      {
+        "pair": [
+          "CHEMBL2367706",
+          "EFO_0004607"
+        ],
+        "ncts": [],
+        "earliest_trial_date": null
+      },
+      {
+        "pair": [
+          "CHEMBL95889",
+          "EFO_0009869"
+        ],
+        "ncts": [
+          "NCT05342272"
+        ],
+        "earliest_trial_date": "2017-09"
+      }
+    ]
+  },
+  "chem_fairness": {
+    "smiles_only_catalog": {
+      "ECFP4_MaxSim": {
+        "n": 901,
+        "MRR": 0.0463,
+        "Hits@10": 0.111
+      },
+      "RA_G0": {
+        "n": 901,
+        "MRR": 0.0052,
+        "Hits@10": 0.0044
+      },
+      "RA_G3": {
+        "n": 901,
+        "MRR": 0.0425,
+        "Hits@10": 0.0799
+      }
+    },
+    "full_catalog_has_smiles_pairs": {
+      "ECFP4_MaxSim": {
+        "n": 901,
+        "MRR": 0.0463,
+        "Hits@10": 0.111
+      },
+      "RA_G0": {
+        "n": 901,
+        "MRR": 0.0047,
+        "Hits@10": 0.0044
+      }
+    },
+    "full_catalog_no_smiles_pairs_biologics": {
+      "ECFP4_MaxSim": {
+        "n": 69,
+        "MRR": 0.0004,
+        "Hits@10": 0.0
+      },
+      "RA_G0": {
+        "n": 69,
+        "MRR": 0.01,
+        "Hits@10": 0.0145
+      },
+      "RA_G3": {
+        "n": 69,
+        "MRR": 0.0344,
+        "Hits@10": 0.0725
+      }
+    },
+    "ecfp4_stratified_sim_bins": {
+      "ge_0.7": {
+        "n": 127,
+        "hits10": 83,
+        "rate": 0.6535
+      },
+      "0.4_to_0.7": {
+        "n": 136,
+        "hits10": 14,
+        "rate": 0.1029
+      },
+      "lt_0.4": {
+        "n": 638,
+        "hits10": 0,
+        "rate": 0.0
+      }
+    },
+    "ecfp4_stratified_scaffold": {
+      "same_scaffold": {
+        "n": 221,
+        "hits10": 89,
+        "rate": 0.4027
+      },
+      "novel_scaffold": {
+        "n": 680,
+        "hits10": 8,
+        "rate": 0.0118
+      }
+    }
+  },
+  "top10_replacement": {
+    "mean_top10_replacement_frac": 0.1496,
+    "pct_top10_replaced": 14.96
+  }
+}

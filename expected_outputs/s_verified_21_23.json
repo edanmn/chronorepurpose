@@ -1,0 +1,3520 @@
+{
+  "summary": {
+    "S_strict": 970,
+    "S_with_NCT": 392,
+    "S_verified_post_2021_04": 105,
+    "S_backfill_pre_2021_05": 150,
+    "S_undated_or_no_NCT": 715,
+    "pct_backfill_among_dated": 58.8
+  },
+  "verified_pairs": [
+    [
+      "CHEMBL1000",
+      "MONDO_0100096",
+      "2021-08",
+      [
+        "NCT04836806"
+      ]
+    ],
+    [
+      "CHEMBL1002",
+      "EFO_0000341",
+      "2021-09",
+      [
+        "NCT04446637"
+      ]
+    ],
+    [
+      "CHEMBL1009",
+      "EFO_0004329",
+      "2023-02",
+      [
+        "NCT04742348"
+      ]
+    ],
+    [
+      "CHEMBL1034",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1064",
+      "EFO_0001065",
+      "2023-12",
+      [
+        "NCT05059626"
+      ]
+    ],
+    [
+      "CHEMBL1082407",
+      "MONDO_0100096",
+      "2022-04",
+      [
+        "NCT04986176"
+      ]
+    ],
+    [
+      "CHEMBL1098",
+      "EFO_0009867",
+      "2021-11",
+      [
+        "NCT04979338"
+      ]
+    ],
+    [
+      "CHEMBL112",
+      "MONDO_0000468",
+      "2021-12",
+      [
+        "NCT04931693"
+      ]
+    ],
+    [
+      "CHEMBL1144",
+      "EFO_0003854",
+      "2021-11",
+      [
+        "NCT04719481"
+      ]
+    ],
+    [
+      "CHEMBL1200396",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1200396",
+      "HP_0000175",
+      "2021-06",
+      [
+        "NCT04928352"
+      ]
+    ],
+    [
+      "CHEMBL1200409",
+      "EFO_0004888",
+      "2022-10",
+      [
+        "NCT04810494"
+      ]
+    ],
+    [
+      "CHEMBL1200490",
+      "HP_0000138",
+      "2021-05",
+      [
+        "NCT04993924"
+      ]
+    ],
+    [
+      "CHEMBL1200748",
+      "EFO_0004329",
+      "2023-02",
+      [
+        "NCT04742348"
+      ]
+    ],
+    [
+      "CHEMBL1200791",
+      "MONDO_0000728",
+      "2021-06",
+      [
+        "NCT04831047"
+      ]
+    ],
+    [
+      "CHEMBL1200940",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1201124",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1201129",
+      "MONDO_0013730",
+      "2021-07",
+      [
+        "NCT04945096"
+      ]
+    ],
+    [
+      "CHEMBL1201132",
+      "HP_0000175",
+      "2021-06",
+      [
+        "NCT04928391"
+      ]
+    ],
+    [
+      "CHEMBL1201236",
+      "EFO_0004329",
+      "2023-02",
+      [
+        "NCT04742348"
+      ]
+    ],
+    [
+      "CHEMBL1201576",
+      "EFO_0000769",
+      "2021-12",
+      [
+        "NCT04989491"
+      ]
+    ],
+    [
+      "CHEMBL1201580",
+      "MONDO_0100096",
+      "2021-09",
+      [
+        "NCT04705844"
+      ]
+    ],
+    [
+      "CHEMBL1201593",
+      "EFO_0009637",
+      "2021-06",
+      [
+        "NCT04806373"
+      ]
+    ],
+    [
+      "CHEMBL1201835",
+      "EFO_1001857",
+      "2021-09",
+      [
+        "NCT04882072"
+      ]
+    ],
+    [
+      "CHEMBL1208155",
+      "EFO_0003099",
+      "2021-07",
+      [
+        "NCT05038878"
+      ]
+    ],
+    [
+      "CHEMBL122",
+      "HP_0003040",
+      "2021-06",
+      [
+        "NCT04684511"
+      ]
+    ],
+    [
+      "CHEMBL1237044",
+      "MONDO_0002258",
+      "2021-09",
+      [
+        "NCT04991493"
+      ]
+    ],
+    [
+      "CHEMBL1237065",
+      "MONDO_0002258",
+      "2021-09",
+      [
+        "NCT04991493"
+      ]
+    ],
+    [
+      "CHEMBL134",
+      "EFO_0001358",
+      "2023-06",
+      [
+        "NCT04877093"
+      ]
+    ],
+    [
+      "CHEMBL135",
+      "EFO_0000546",
+      "2021-09",
+      [
+        "NCT04899778"
+      ]
+    ],
+    [
+      "CHEMBL135",
+      "EFO_1001249",
+      "2021-12",
+      [
+        "NCT04833140"
+      ]
+    ],
+    [
+      "CHEMBL135",
+      "MP_0001914",
+      "2022-05",
+      [
+        "NCT04933240"
+      ]
+    ],
+    [
+      "CHEMBL139",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1451",
+      "EFO_1001077",
+      "2022-01",
+      [
+        "NCT03958344"
+      ]
+    ],
+    [
+      "CHEMBL1456",
+      "EFO_0000274",
+      "2021-11",
+      [
+        "NCT04895423"
+      ]
+    ],
+    [
+      "CHEMBL1473",
+      "MONDO_0100096",
+      "2021-06",
+      [
+        "NCT04885530"
+      ]
+    ],
+    [
+      "CHEMBL1487",
+      "EFO_1001466",
+      "2024-01",
+      [
+        "NCT05049603"
+      ]
+    ],
+    [
+      "CHEMBL1503",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL1504",
+      "EFO_1001998",
+      "2024-05",
+      [
+        "NCT04744675"
+      ]
+    ],
+    [
+      "CHEMBL1536",
+      "HP_0002901",
+      "2021-06",
+      [
+        "NCT04775381"
+      ]
+    ],
+    [
+      "CHEMBL1690",
+      "EFO_0000699",
+      "2022-01",
+      [
+        "NCT04981145"
+      ]
+    ],
+    [
+      "CHEMBL1714",
+      "EFO_0004321",
+      "2022-06",
+      [
+        "NCT04763343"
+      ]
+    ],
+    [
+      "CHEMBL1742466",
+      "EFO_0006834",
+      "2022-07",
+      [
+        "NCT04931225"
+      ]
+    ],
+    [
+      "CHEMBL1742991",
+      "HP_0002110",
+      "2021-07",
+      [
+        "NCT05006573"
+      ]
+    ],
+    [
+      "CHEMBL185",
+      "EFO_0004208",
+      "2022-09",
+      [
+        "NCT05008887"
+      ]
+    ],
+    [
+      "CHEMBL19019",
+      "EFO_0003877",
+      "2021-08",
+      [
+        "NCT05037032"
+      ]
+    ],
+    [
+      "CHEMBL190461",
+      "EFO_0003944",
+      "2021-10",
+      [
+        "NCT04768478"
+      ]
+    ],
+    [
+      "CHEMBL190461",
+      "EFO_0009854",
+      "2021-07",
+      [
+        "NCT04732169"
+      ]
+    ],
+    [
+      "CHEMBL2028019",
+      "EFO_0003888",
+      "2021-12",
+      [
+        "NCT04843423"
+      ]
+    ],
+    [
+      "CHEMBL2103735",
+      "HP_0000138",
+      "2021-05",
+      [
+        "NCT04993924"
+      ]
+    ],
+    [
+      "CHEMBL2107830",
+      "HP_0001943",
+      "2022-03",
+      [
+        "NCT05036317"
+      ]
+    ],
+    [
+      "CHEMBL2108027",
+      "EFO_0000660",
+      "2021-05",
+      [
+        "NCT04876027"
+      ]
+    ],
+    [
+      "CHEMBL2108675",
+      "EFO_0004212",
+      "2021-05",
+      [
+        "NCT04988022"
+      ]
+    ],
+    [
+      "CHEMBL2108724",
+      "EFO_0001645",
+      "2021-11",
+      [
+        "NCT05071417"
+      ]
+    ],
+    [
+      "CHEMBL2108811",
+      "EFO_0000222",
+      "2021-05",
+      [
+        "NCT04722952"
+      ]
+    ],
+    [
+      "CHEMBL2219418",
+      "MONDO_0043510",
+      "2022-03",
+      [
+        "NCT05008926"
+      ]
+    ],
+    [
+      "CHEMBL2356097",
+      "EFO_0005251",
+      "2025-12",
+      [
+        "NCT04914234"
+      ]
+    ],
+    [
+      "CHEMBL2364655",
+      "MONDO_0100096",
+      "2021-06",
+      [
+        "NCT04941105"
+      ]
+    ],
+    [
+      "CHEMBL2387408",
+      "HP_0000989",
+      "2021-08",
+      [
+        "NCT04950127"
+      ]
+    ],
+    [
+      "CHEMBL25",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL3137301",
+      "EFO_0005529",
+      "2021-05",
+      [
+        "NCT04853758"
+      ]
+    ],
+    [
+      "CHEMBL3186492",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL33986",
+      "HP_0002093",
+      "2022-01",
+      [
+        "NCT05024799"
+      ]
+    ],
+    [
+      "CHEMBL3833307",
+      "EFO_0004991",
+      "2021-10",
+      [
+        "NCT04963270"
+      ]
+    ],
+    [
+      "CHEMBL393220",
+      "EFO_1001466",
+      "2024-01",
+      [
+        "NCT05049603"
+      ]
+    ],
+    [
+      "CHEMBL3989977",
+      "EFO_0007135",
+      "2021-12",
+      [
+        "NCT05001737"
+      ]
+    ],
+    [
+      "CHEMBL408403",
+      "HP_0031273",
+      "2022-06",
+      [
+        "NCT04904562"
+      ]
+    ],
+    [
+      "CHEMBL413",
+      "EFO_0007328",
+      "2023-05",
+      [
+        "NCT03901001"
+      ]
+    ],
+    [
+      "CHEMBL4297526",
+      "EFO_0001645",
+      "2021-11",
+      [
+        "NCT05041725"
+      ]
+    ],
+    [
+      "CHEMBL4297526",
+      "EFO_0003843",
+      "2021-09",
+      [
+        "NCT04947345"
+      ]
+    ],
+    [
+      "CHEMBL4297526",
+      "EFO_0004888",
+      "2021-05",
+      [
+        "NCT04861337"
+      ]
+    ],
+    [
+      "CHEMBL4297526",
+      "EFO_0005251",
+      "2021-07",
+      [
+        "NCT04908553",
+        "NCT05436522"
+      ]
+    ],
+    [
+      "CHEMBL429910",
+      "EFO_0000275",
+      "2021-07",
+      [
+        "NCT04792190",
+        "NCT05174052"
+      ]
+    ],
+    [
+      "CHEMBL434394",
+      "EFO_0000341",
+      "2021-10",
+      [
+        "NCT04845061"
+      ]
+    ],
+    [
+      "CHEMBL434394",
+      "EFO_0009658",
+      "2030-01",
+      [
+        "NCT04432610"
+      ]
+    ],
+    [
+      "CHEMBL45",
+      "EFO_0003854",
+      "2021-05",
+      [
+        "NCT04864509"
+      ]
+    ],
+    [
+      "CHEMBL45",
+      "HP_0000713",
+      "2021-06",
+      [
+        "NCT04908605",
+        "NCT05223010"
+      ]
+    ],
+    [
+      "CHEMBL4594446",
+      "EFO_0004274",
+      "2021-12",
+      [
+        "NCT05007392"
+      ]
+    ],
+    [
+      "CHEMBL46740",
+      "EFO_0001065",
+      "2023-12",
+      [
+        "NCT05059626"
+      ]
+    ],
+    [
+      "CHEMBL469",
+      "EFO_0003959",
+      "2021-09",
+      [
+        "NCT04771156"
+      ]
+    ],
+    [
+      "CHEMBL516",
+      "MONDO_0100096",
+      "2021-07",
+      [
+        "NCT04979221"
+      ]
+    ],
+    [
+      "CHEMBL517712",
+      "EFO_1000644",
+      "2022-04",
+      [
+        "NCT05065424"
+      ]
+    ],
+    [
+      "CHEMBL534",
+      "MONDO_0100096",
+      "2022-05",
+      [
+        "NCT05007522"
+      ]
+    ],
+    [
+      "CHEMBL569713",
+      "HP_0002013",
+      "2021-10",
+      [
+        "NCT04785118"
+      ]
+    ],
+    [
+      "CHEMBL596",
+      "EFO_0003884",
+      "2021-05",
+      [
+        "NCT04908345"
+      ]
+    ],
+    [
+      "CHEMBL599",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL632",
+      "EFO_1001077",
+      "2022-01",
+      [
+        "NCT03958344"
+      ]
+    ],
+    [
+      "CHEMBL632",
+      "EFO_1001466",
+      "2021-12",
+      [
+        "NCT04976816"
+      ]
+    ],
+    [
+      "CHEMBL635",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL645",
+      "EFO_0009658",
+      "2030-01",
+      [
+        "NCT04432610"
+      ]
+    ],
+    [
+      "CHEMBL651",
+      "EFO_0003884",
+      "2021-05",
+      [
+        "NCT04908345"
+      ]
+    ],
+    [
+      "CHEMBL654",
+      "HP_0000713",
+      "2021-06",
+      [
+        "NCT04908605"
+      ]
+    ],
+    [
+      "CHEMBL690",
+      "EFO_0003854",
+      "2021-11",
+      [
+        "NCT04719481"
+      ]
+    ],
+    [
+      "CHEMBL762",
+      "MONDO_0000728",
+      "2021-06",
+      [
+        "NCT04831047"
+      ]
+    ],
+    [
+      "CHEMBL778",
+      "HP_0002093",
+      "2022-01",
+      [
+        "NCT04878510",
+        "NCT05024799"
+      ]
+    ],
+    [
+      "CHEMBL778",
+      "HP_0002140",
+      "2024-03",
+      [
+        "NCT04916197"
+      ]
+    ],
+    [
+      "CHEMBL778",
+      "MONDO_0002258",
+      "2021-08",
+      [
+        "NCT04955158"
+      ]
+    ],
+    [
+      "CHEMBL79",
+      "EFO_0004888",
+      "2022-10",
+      [
+        "NCT04810494"
+      ]
+    ],
+    [
+      "CHEMBL803",
+      "MONDO_0013730",
+      "2021-07",
+      [
+        "NCT04945096"
+      ]
+    ],
+    [
+      "CHEMBL877",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL877",
+      "EFO_0009373",
+      "2021-08",
+      [
+        "NCT04951128"
+      ]
+    ],
+    [
+      "CHEMBL877",
+      "HP_0100806",
+      "2021-06",
+      [
+        "NCT04910464"
+      ]
+    ],
+    [
+      "CHEMBL895",
+      "HP_0000175",
+      "2021-06",
+      [
+        "NCT04928391"
+      ]
+    ],
+    [
+      "CHEMBL902",
+      "EFO_0005611",
+      "2021-05",
+      [
+        "NCT04766996"
+      ]
+    ],
+    [
+      "CHEMBL940",
+      "MONDO_0002959",
+      "2022-02",
+      [
+        "NCT04865042"
+      ]
+    ]
+  ],
+  "nct_info": {
+    "NCT00009646": {
+      "start": "1993-11",
+      "first_post": "2001-02-05",
+      "title": "Trial of Indomethacin Prophylaxis in Preterm Infants (TIPP)",
+      "conditions": [
+        "Infant, Very Low Birth Weight",
+        "Infant, Premature",
+        "Ductus Arteriosus, Patent"
+      ],
+      "interventions": [
+        "indomethacin",
+        "Indomethacin",
+        "Placebo"
+      ]
+    },
+    "NCT00065273": {
+      "start": "1998-07",
+      "first_post": "2003-07-22",
+      "title": "Atypical Neuroleptic Drugs in People With Mental Retardation/Developmental Delay",
+      "conditions": [
+        "Mental Retardation",
+        "Developmental Delay Disorder"
+      ],
+      "interventions": [
+        "risperidone",
+        "clozapine",
+        "olanzapine"
+      ]
+    },
+    "NCT00476385": {
+      "start": "2003-06",
+      "first_post": "2007-05-22",
+      "title": "Practicability and Acceptability of Stylomax\u00ae in Children",
+      "conditions": [
+        "Growth Hormone Deficiency"
+      ],
+      "interventions": [
+        "somatropine"
+      ]
+    },
+    "NCT00963781": {
+      "start": "2009-08",
+      "first_post": "2009-08-24",
+      "title": "Scripps Evaluation of Antiplatelet Therapies for Intermediate Duration With the Endeavor Stent (Seaside)",
+      "conditions": [
+        "Coronary Artery Disease",
+        "Coronary Thrombosis"
+      ],
+      "interventions": [
+        "Medtronic Endeavor Stent",
+        "Reduced duration (6 months) DAPT"
+      ]
+    },
+    "NCT01085851": {
+      "start": "",
+      "first_post": "2010-03-12",
+      "title": "Non-inferiority Clinical Trial of Dexchlorpheniramine (Cream Versus Lotion) in the Relief of Sunburn Related Symptoms",
+      "conditions": [
+        "Sunburn"
+      ],
+      "interventions": [
+        "Dexchlorpheniramine 1% lotion",
+        "Dexchlorpheniramine 1% cream"
+      ]
+    },
+    "NCT01237925": {
+      "start": "",
+      "first_post": "2010-11-10",
+      "title": "Non-inferiority Clinical Trial of Dexchlorpheniramine (Cream Versus Gel) in the Relief of Sunburn Related Symptoms",
+      "conditions": [
+        "Sunburn"
+      ],
+      "interventions": [
+        "Dexchlorpheniramine 1% gel",
+        "Dexchlorpheniramine 1% cream"
+      ]
+    },
+    "NCT01280734": {
+      "start": "2011-01",
+      "first_post": "2011-01-21",
+      "title": "Investigation of Melatonin and Zolpidem Effect on Postural Instability in Healthy Adult Subjects",
+      "conditions": [
+        "Postural Instability"
+      ],
+      "interventions": [
+        "Circadin (R) 2 mg",
+        "Stilnox (R) 10 mg",
+        "Placebo"
+      ]
+    },
+    "NCT01308593": {
+      "start": "2011-03",
+      "first_post": "2011-03-04",
+      "title": "Brow Enhancement Study",
+      "conditions": [
+        "Brow Ptosis"
+      ],
+      "interventions": [
+        "Juvederm XC",
+        "Botox"
+      ]
+    },
+    "NCT01357772": {
+      "start": "2008-11-12",
+      "first_post": "2011-05-23",
+      "title": "Trial of Low Dose Tamoxifen in Women With Breast Intraepithelial Neoplasia - Long Term Follow-up",
+      "conditions": [
+        "Carcinoma, Intraductal, Noninfiltrating",
+        "Recurrence, Local Neoplasm",
+        "Breast Neoplasms",
+        "Atypical Hyperplasia"
+      ],
+      "interventions": [
+        "Tamoxifen",
+        "placebo"
+      ]
+    },
+    "NCT01401803": {
+      "start": "2011-09",
+      "first_post": "2011-07-25",
+      "title": "Brow Lifting With Dysport",
+      "conditions": [
+        "Brow Ptosis",
+        "Lid Ptosis"
+      ],
+      "interventions": [
+        "Dysport"
+      ]
+    },
+    "NCT01442272": {
+      "start": "2012-01",
+      "first_post": "2011-09-28",
+      "title": "Value Antiproteinuric Effects From Vitamin D Derivatives in Patient With Chronic Kidney Illness and the Lack of Vitamin D",
+      "conditions": [
+        "Kidney Failure, Chronic",
+        "Disorder of Vitamin D"
+      ],
+      "interventions": [
+        "Hidroferol\u00ae",
+        "Paricalcitol: Zemplar\u00ae",
+        "Habitual medication"
+      ]
+    },
+    "NCT01586091": {
+      "start": "2011-02",
+      "first_post": "2012-04-26",
+      "title": "Safety Study of Levocetirizine and Fexofenadine",
+      "conditions": [
+        "Pruritus",
+        "Chronic Urticaria",
+        "Allergic Rhinitis"
+      ],
+      "interventions": [
+        "Levocetirizine Oral Tablet",
+        "Fexofenadine 60 Mg Oral Tablet",
+        "Placebo Oral Tablet"
+      ]
+    },
+    "NCT01589978": {
+      "start": "2012-05",
+      "first_post": "2012-05-02",
+      "title": "PROMUS Element Plus US Post-Approval Study",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "interventions": [
+        "PROMUS Element Plus Coronary Stent System",
+        "Aspirin",
+        "P2Y12 antagonist"
+      ]
+    },
+    "NCT01649713": {
+      "start": "2012-08",
+      "first_post": "2012-07-25",
+      "title": "Yearly Licence Tolerability and Immunogenicity Study of Fluval AB Seasonal Influenza Vaccine to be Used in the 2012/2013 Vaccination Season",
+      "conditions": [
+        "Influenza"
+      ],
+      "interventions": [
+        "Fluval AB vaccination"
+      ]
+    },
+    "NCT01740453": {
+      "start": "2012-01",
+      "first_post": "2012-12-04",
+      "title": "Effect of Interscalene Block on Ventilatory Function",
+      "conditions": [
+        "Respiratory Depression",
+        "Anesthesia Morbidity",
+        "Block"
+      ],
+      "interventions": [
+        "ropivacaine 2 mg/ml"
+      ]
+    },
+    "NCT01863849": {
+      "start": "2013-08-22",
+      "first_post": "2013-05-29",
+      "title": "Tolerability and Immunogenicity Study of Fluval AB Suspension for Injection",
+      "conditions": [
+        "Influenza Prophylaxis"
+      ],
+      "interventions": [
+        "Vaccination with Fluval AB suspension for injection"
+      ]
+    },
+    "NCT01976728": {
+      "start": "2014-04-01",
+      "first_post": "2013-11-06",
+      "title": "LutrePulse Hypogonadotropic Hypogonadism",
+      "conditions": [
+        "Primary Amenorrhea With Hypogonadotropic Hypogonadism"
+      ],
+      "interventions": [
+        "Gonadorelin acetate subcutaneous (SC) 10 \u03bcg/pulse as a fixed dose, administered via. OmniPod pump",
+        "Gonadorelin acetate SC 15 \u03bcg/pulse as a fixed dose, administered via. OmniPod pump",
+        "Gonadorelin acetate SC 20 \u03bcg/pulse as a fixed dose, administered via. OmniPod pump",
+        "Placebo (SC 10, 15, or 20 \u03bcg/pulse as a fixed dose, administered via. OmniPod pump)"
+      ]
+    },
+    "NCT02277587": {
+      "start": "2014-03",
+      "first_post": "2014-10-29",
+      "title": "Dual RElease Hydrocortisone Versus conventionAl Glucocorticoid replaceMent Therapy in Hypocortisolism (DREAM)",
+      "conditions": [
+        "Primary Adrenal Insufficiency",
+        "Secondary Adrenal Insufficiency"
+      ],
+      "interventions": [
+        "Plenadren",
+        "Conventional glucocorticoid therapy"
+      ]
+    },
+    "NCT02363075": {
+      "start": "2013-04",
+      "first_post": "2015-02-13",
+      "title": "Dexamfetamine Sulphate in Patients With Glioma Suffering From Severe Asthenia",
+      "conditions": [
+        "Glioma"
+      ],
+      "interventions": [
+        "Dexamfetamine sulphate",
+        "placebo"
+      ]
+    },
+    "NCT02387294": {
+      "start": "2014-10",
+      "first_post": "2015-03-13",
+      "title": "Immunogenicity and Tolerability Study of Fluval AB Novo Suspension for Injection for Children and Adolescents",
+      "conditions": [
+        "Human Influenza"
+      ],
+      "interventions": [
+        "Vaccination with Fluval AB Novo suspension for injection, half dose of a single intramuscular dose (0.25 ml)",
+        "Vaccination with Fluval AB Novo suspension for injection, single intramuscular dose (0.5 ml)"
+      ]
+    },
+    "NCT02402049": {
+      "start": "2015-03",
+      "first_post": "2015-03-30",
+      "title": "Homeopathic Treatment of Premenstrual Syndrome",
+      "conditions": [
+        "Premenstrual Syndrome-PMS"
+      ],
+      "interventions": [
+        "Natrum muriaticum 30C",
+        "Lachesis 30C",
+        "Sepia 30C",
+        "Nux vomica 30C",
+        "Pulsatilla 30C",
+        "Folliculinum 30C",
+        "Placebo Natrum muriaticum",
+        "Placebo Lachesis",
+        "Placebo Sepia",
+        "Placebo Nux vomica",
+        "Placebo pulsatilla",
+        "Placebo Folliculinum"
+      ]
+    },
+    "NCT02441894": {
+      "start": "2015-04",
+      "first_post": "2015-05-12",
+      "title": "Combination of Cabazitaxel With Prednisolone With Primary Prophylaxis With PEG-G-CSF in Treatment of Patients With Prostate Cancer",
+      "conditions": [
+        "Prostate Cancer"
+      ],
+      "interventions": [
+        "CABAZITAXEL XRP6258",
+        "PEG-G-CSF",
+        "Prednisolone",
+        "Dexchlorpheniramine or Diphenhydramine",
+        "Ranitidine",
+        "Metoclopramide, Granisetron, or Ondansetron",
+        "Dexamethasone"
+      ]
+    },
+    "NCT02464813": {
+      "start": "2015-08-01",
+      "first_post": "2015-06-08",
+      "title": "Effect of Pregabalin on Immediate Post-operative and Longterm Pain",
+      "conditions": [
+        "Scoliosis",
+        "Spondylolisthesis"
+      ],
+      "interventions": [
+        "Pregabalin",
+        "Sugar pill",
+        "Oxycodone"
+      ]
+    },
+    "NCT02500043": {
+      "start": "2016-02-24",
+      "first_post": "2015-07-16",
+      "title": "Study of TAS-102 or Placebo Plus BSC in Patients With Metastatic Gastric Cancer",
+      "conditions": [
+        "Refractory Metastatic Gastric Cancer"
+      ],
+      "interventions": [
+        "TAS-102",
+        "Placebo"
+      ]
+    },
+    "NCT02735707": {
+      "start": "2016-04-11",
+      "first_post": "2016-04-13",
+      "title": "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia",
+      "conditions": [
+        "Respiratory Tract Diseases",
+        "Influenza (Pandemic)",
+        "Influenza",
+        "Community Acquired Pneumonia",
+        "Community Acquired Pneumonia (CAP)",
+        "Community Acquired Pneumonia, Severe",
+        "COVID-19",
+        "Respiratory Tract Infection Acute",
+        "Respiratory Tract Infections (RTI)",
+        "SARS CoV 2 Infection"
+      ],
+      "interventions": [
+        "Ceftriaxone + Macrolide",
+        "Moxifloxacin or Levofloxacin",
+        "Piperacillin-tazobactam + Macrolide",
+        "Ceftaroline + Macrolide",
+        "Amoxicillin-clavulanate + Macrolide",
+        "Standard course macrolide",
+        "Extended course macrolide",
+        "No systemic corticosteroid",
+        "Fixed-duration Hydrocortisone",
+        "Shock-dependent hydrocortisone",
+        "Fixed-duration higher dose Hydrocortisone",
+        "No antiviral agent for influenza",
+        "Five-days oseltamivir",
+        "Ten-days oseltamivir",
+        "No antiviral agent for COVID-19",
+        "Lopinavir / Ritonavir",
+        "Hydroxychloroquine",
+        "Hydroxychloroquine + lopinavir/ritonavir",
+        "Ivermectin",
+        "No immune modulation for COVID-19",
+        "Interferon beta-1a",
+        "Anakinra",
+        "Tocilizumab",
+        "Sarilumab",
+        "Local standard venous thromboprophylaxis",
+        "Therapeutic dose anticoagulation",
+        "Conventional low dose thromboprophylaxis",
+        "Intermediate dose thromboprophylaxis",
+        "Continuation of therapeutic dose anticoagulation",
+        "No immunoglobulin",
+        "Convalescent plasma",
+        "Delayed administration of convalescent plasma",
+        "No vitamin C",
+        "Vitamin C",
+        "No antiplatelet",
+        "Aspirin",
+        "P2Y12 inhibitor",
+        "No simvastatin",
+        "Simvastatin",
+        "Eritoran",
+        "Apremilast",
+        "Clinician-preferred mechanical ventilation strategy",
+        "Protocolised mechanical ventilation strategy",
+        "No renin-angiotensin system inhibitor",
+        "Angiotensin converting enzyme inhibitor",
+        "Angiotensin Receptor Blockers",
+        "ARB + DMX-200",
+        "No cysteamine",
+        "Cysteamine",
+        "Fixed-duration dexamethasone",
+        "Baloxavir Marboxil",
+        "Five-days oseltamivir + baloxavir marboxil",
+        "Ten-days oseltamivir + baloxavir marboxil",
+        "No endothelial modulator",
+        "Imatinib",
+        "No Immune Modulator for Influenza",
+        "Tocilizumab",
+        "Baricitinib",
+        "No antiviral agent for COVID-19",
+        "Nirmatrelvir/ritonavir",
+        "Remdesivir",
+        "Nirmatrelvir/ritonavir + remdesivir",
+        "Amoxicillin-clavulanate + Ceftazidime + Macrolide",
+        "Meropenem + Macrolide"
+      ]
+    },
+    "NCT02740114": {
+      "start": "2016-08-31",
+      "first_post": "2016-04-15",
+      "title": "Wound Infiltration With Liposomal Bupivacaine vs. Standard Wound Infiltration With Bupivacaine in Patient's Undergoing Open Gynecologic Surgery on an Enhanced Recovery Pathway",
+      "conditions": [
+        "Malignant Neoplasms of Female Genital Organs",
+        "Gynecologic Cancer"
+      ],
+      "interventions": [
+        "Bupivacaine",
+        "Liposomal Bupivacaine",
+        "Oxycodone",
+        "Pill Diary",
+        "Symptom Questionnaire"
+      ]
+    },
+    "NCT02790138": {
+      "start": "2016-10-12",
+      "first_post": "2016-06-03",
+      "title": "A Study to Evaluate the Efficacy and Safety of Vedolizumab in the Treatment of Chronic Pouchitis",
+      "conditions": [
+        "Pouchitis"
+      ],
+      "interventions": [
+        "Vedolizumab Placebo",
+        "Ciprofloxacin",
+        "Vedolizumab"
+      ]
+    },
+    "NCT03053050": {
+      "start": "2017-02-13",
+      "first_post": "2017-02-14",
+      "title": "Safety and Efficacy of Selonsertib in Adults With Nonalcoholic Steatohepatitis (NASH) and Bridging (F3) Fibrosis",
+      "conditions": [
+        "Nonalcoholic Steatohepatitis"
+      ],
+      "interventions": [
+        "SEL",
+        "Placebo to match SEL 6 mg",
+        "Placebo to match SEL 18 mg"
+      ]
+    },
+    "NCT03053063": {
+      "start": "2017-01-30",
+      "first_post": "2017-02-14",
+      "title": "Safety and Efficacy of Selonsertib in Adults With Compensated Cirrhosis Due to Nonalcoholic Steatohepatitis (NASH)",
+      "conditions": [
+        "Nonalcoholic Steatohepatitis"
+      ],
+      "interventions": [
+        "SEL",
+        "Placebo to match SEL 6 mg",
+        "Placebo to match SEL 18 mg"
+      ]
+    },
+    "NCT03318276": {
+      "start": "2017-02-20",
+      "first_post": "2017-10-23",
+      "title": "Clinical Trial to Evaluate Efficacy and Safety of SID142 in Patients With Chronic Artery Occlusive Disease",
+      "conditions": [
+        "Peripheral Arterial Disease"
+      ],
+      "interventions": [
+        "SID142",
+        "Rinexin\u00ae Tab"
+      ]
+    },
+    "NCT03482544": {
+      "start": "2018-10-10",
+      "first_post": "2018-03-29",
+      "title": "The Effect of Pregabalin Given Preoperatively on the Tourniquet Induced Ischemia-reperfusion",
+      "conditions": [
+        "Ischemia Reperfusion Injury"
+      ],
+      "interventions": [
+        "Pragabalin",
+        "Placebo"
+      ]
+    },
+    "NCT03614741": {
+      "start": "2018-12-03",
+      "first_post": "2018-08-03",
+      "title": "Efficacy, Safety and Pharmacokinetics of Tinzaparin During Slow Low Efficient Daily Dialysis in Intensive Care Patients",
+      "conditions": [
+        "Acute Kidney Injury",
+        "Renal Replacement Therapy",
+        "Anticoagulants"
+      ],
+      "interventions": [
+        "Tinzaparin continuous infusion",
+        "Tinzaparin bolus"
+      ]
+    },
+    "NCT03634852": {
+      "start": "2016-10-01",
+      "first_post": "2018-08-17",
+      "title": "A Two Chemoprophylaxis Approaches After Phacoemulsification Surgery",
+      "conditions": [
+        "Endophthalmitis Postoperative"
+      ],
+      "interventions": [
+        "Moxifloxacin hydrochloride 0.5% eye drops",
+        "Dexamethasone 0.1% eye drops",
+        "Intracameral Moxifloxacin 0.1%",
+        "Subconjunctival Triamcinolone acetonide 4 mg /0.4 ml"
+      ]
+    },
+    "NCT03681093": {
+      "start": "2019-03-26",
+      "first_post": "2018-09-21",
+      "title": "Study of Efficacy of Fevipiprant in Patients With Nasal Polyposis and Asthma",
+      "conditions": [
+        "Nasal Polyps"
+      ],
+      "interventions": [
+        "Fevipiprant 150 mg",
+        "Fevipiprant 450 mg",
+        "Placebo"
+      ]
+    },
+    "NCT03852719": {
+      "start": "2019-04-17",
+      "first_post": "2019-02-25",
+      "title": "Study to Assess Efficacy and Safety of Bulevirtide in Participants With Chronic Hepatitis Delta (CHD)",
+      "conditions": [
+        "Chronic Hepatitis Delta"
+      ],
+      "interventions": [
+        "Bulevirtide"
+      ]
+    },
+    "NCT03893526": {
+      "start": "2019-01-25",
+      "first_post": "2019-03-28",
+      "title": "Effect of Neprilysin on Glucagon-Like Peptide-1 in Patients With Type 2 Diabetes",
+      "conditions": [
+        "Type2 Diabetes"
+      ],
+      "interventions": [
+        "Entresto",
+        "Sitagliptin",
+        "Valsartan",
+        "Placebo"
+      ]
+    },
+    "NCT03896659": {
+      "start": "2019-10-01",
+      "first_post": "2019-04-01",
+      "title": "Exploring the Effects of Corticosteroids on the Human Hippocampus",
+      "conditions": [
+        "Hydrocortisone",
+        "Depression",
+        "Healthy Volunteers"
+      ],
+      "interventions": [
+        "Hydrocortisone Oral",
+        "Placebo Oral Tablet"
+      ]
+    },
+    "NCT03901001": {
+      "start": "2023-05-08",
+      "first_post": "2019-04-03",
+      "title": "Adjunctive Sirolimus and Oseltamivir Versus Oseltamivir Alone for Treatment of Influenza",
+      "conditions": [
+        "Influenza"
+      ],
+      "interventions": [
+        "sirolimus and oseltamivir",
+        "Oseltamivir"
+      ]
+    },
+    "NCT03911505": {
+      "start": "2020-02-13",
+      "first_post": "2019-04-11",
+      "title": "ZIP Study-OL Study of Safety, PK, Efficacy, PD, Immunogenicity of ATB200/AT2221 in Pediatrics Aged 0 to < 18 y.o. w/LOPD",
+      "conditions": [
+        "Pompe Disease (Late-onset)"
+      ],
+      "interventions": [
+        "Cipaglucosidase Alfa",
+        "Miglustat"
+      ]
+    },
+    "NCT03918447": {
+      "start": "2019-05-29",
+      "first_post": "2019-04-17",
+      "title": "A Trial of Bardoxolone Methyl in Patients With ADPKD - FALCON",
+      "conditions": [
+        "Autosomal Dominant Polycystic Kidney",
+        "ADPKD"
+      ],
+      "interventions": [
+        "Bardoxolone methyl oral capsule",
+        "Placebo oral capsule"
+      ]
+    },
+    "NCT03925025": {
+      "start": "2020-06-11",
+      "first_post": "2019-04-23",
+      "title": "Effectiveness of Calcium Channel Blockade for OP and Carbamate Pesticide Poisoning",
+      "conditions": [
+        "Anticholinesterase Insecticide Poisoning",
+        "Pesticide Poisoning"
+      ],
+      "interventions": [
+        "Magnesium Sulfate",
+        "Nimodipine"
+      ]
+    },
+    "NCT03946722": {
+      "start": "2020-08-17",
+      "first_post": "2019-05-13",
+      "title": "Modified Downregulation for Women With Adenomyosis of the Uterus Prior to Frozen-thawed Embryo Transfer.",
+      "conditions": [
+        "Adenomyosis"
+      ],
+      "interventions": [
+        "GnRH analogue downregulation",
+        "Participant questionnaire"
+      ]
+    },
+    "NCT03958344": {
+      "start": "2022-01-01",
+      "first_post": "2019-05-22",
+      "title": "Intraorbital Injection Versus Oral Steroid in Anterior Idiopathic Orbital Inflammation",
+      "conditions": [
+        "Orbital Pseudotumor"
+      ],
+      "interventions": [
+        "Prednisolone",
+        "Triamcinolone + Betamethason"
+      ]
+    },
+    "NCT03982862": {
+      "start": "2018-07-30",
+      "first_post": "2019-06-12",
+      "title": "Botulinum Toxins Intralesional Injection for Scar Pain",
+      "conditions": [
+        "Scar Keloid",
+        "Hypertrophic Scar"
+      ],
+      "interventions": [
+        "Triamcinolone",
+        "Lidocaine",
+        "Botulinum toxin A"
+      ]
+    },
+    "NCT03991936": {
+      "start": "2020-03-11",
+      "first_post": "2019-06-19",
+      "title": "Benefit of Placebo and Different Concentrations of Triamcinolone Acetonide in Nail Psoriasis",
+      "conditions": [
+        "Nail Psoriasis",
+        "Nail Diseases"
+      ],
+      "interventions": [
+        "Placebos",
+        "Triamcinolone Acetonide 2.5 mg/mL",
+        "Triamcinolone Acetonide 5.0 mg/mL",
+        "Triamcinolone Acetonide 7.5 mg/mL",
+        "Triamcinolone Acetonide 10 mg/mL"
+      ]
+    },
+    "NCT03994731": {
+      "start": "2019-06-13",
+      "first_post": "2019-06-21",
+      "title": "Study of KRYSTEXXA\u00ae (Pegloticase) Plus Methotrexate in Participants With Uncontrolled Gout",
+      "conditions": [
+        "Gout"
+      ],
+      "interventions": [
+        "Pegloticase",
+        "methotrexate",
+        "placebo",
+        "folic acid",
+        "gout flare prophylaxis regimen",
+        "fexofenadine",
+        "acetaminophen",
+        "methylprednisolone"
+      ]
+    },
+    "NCT04017442": {
+      "start": "2019-10-19",
+      "first_post": "2019-07-12",
+      "title": "Neuraxial Preservative Free Morphine for Normal Spontaneous Vaginal Delivery",
+      "conditions": [
+        "Postpartum Pain",
+        "Postpartum Depression",
+        "Opioid Consumption"
+      ],
+      "interventions": [
+        "Preservative Free Morphine",
+        "Saline"
+      ]
+    },
+    "NCT04036292": {
+      "start": "2019-07-23",
+      "first_post": "2019-07-29",
+      "title": "Evaluation of the Efficacy and Safety of OC-01 Nasal Spray on Signs and Symptoms of Dry Eye Disease",
+      "conditions": [
+        "Dry Eye Disease (DED)"
+      ],
+      "interventions": [
+        "OC-01 (varenicline) nasal spray",
+        "Placebo (vehicle) nasal spray"
+      ]
+    },
+    "NCT04039854": {
+      "start": "2019-11-20",
+      "first_post": "2019-07-31",
+      "title": "Comparison Between Propofol and Inhalational Anaesthetic Agents on Cardiovascular Outcomes Following Cardiac Surgery",
+      "conditions": [
+        "Coronary Heart Disease",
+        "Cardiovascular Diseases"
+      ],
+      "interventions": [
+        "Isoflurane, Sevoflurane or Desflurane",
+        "Propofol"
+      ]
+    },
+    "NCT04077853": {
+      "start": "2019-12-15",
+      "first_post": "2019-09-04",
+      "title": "Progesterone in Expectantly Managed Early-onset Preeclampsia",
+      "conditions": [
+        "Preeclampsia"
+      ],
+      "interventions": [
+        "17 Hydroxyprogesterone Capronate"
+      ]
+    },
+    "NCT04119180": {
+      "start": "2020-01-30",
+      "first_post": "2019-10-08",
+      "title": "Sedation Versus Protective Stabilization for Pediatric Dental Treatment",
+      "conditions": [
+        "Child Behavior",
+        "Dental Caries in Children"
+      ],
+      "interventions": [
+        "Ketamine 50 MG/ML",
+        "Midazolam Hcl 2Mg/Ml Syrup",
+        "Protective stabilization"
+      ]
+    },
+    "NCT04136366": {
+      "start": "2019-11-15",
+      "first_post": "2019-10-23",
+      "title": "The GUARD Trial - Part 1: A Phase 3 Clinical Trial for Prevention of Proliferative Vitreoretinopathy",
+      "conditions": [
+        "Proliferative Vitreoretinopathy"
+      ],
+      "interventions": [
+        "ADX-2191 (intravitreal methotrexate 0.8%)",
+        "Standard surgical care procedure"
+      ]
+    },
+    "NCT04240626": {
+      "start": "2021-01-20",
+      "first_post": "2020-01-27",
+      "title": "Multimodal Analgesia Effect on Post Surgical Patient",
+      "conditions": [
+        "Obesity, Morbid",
+        "Surgery",
+        "Bariatric Surgery Candidate"
+      ],
+      "interventions": [
+        "Neurontin",
+        "Dilaudid Injectable Product",
+        "Marcaine Injectable Product",
+        "Oxycodone Hydrochloride",
+        "Hycet 7.5Mg-325Mg/15Ml Solution",
+        "Zofran Injection",
+        "Scopolamine patch",
+        "Ativan",
+        "Flexeril Oral Product",
+        "Tylenol Suspension"
+      ]
+    },
+    "NCT04285515": {
+      "start": "2020-02-27",
+      "first_post": "2020-02-26",
+      "title": "Clinical Trial Evaluating Lumateperone Monotherapy in the Treatment of Bipolar Depression or Major Depressive Disorder",
+      "conditions": [
+        "Bipolar Depression",
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        "Lumateperone",
+        "Placebos"
+      ]
+    },
+    "NCT04335786": {
+      "start": "2020-04-17",
+      "first_post": "2020-04-06",
+      "title": "Valsartan for Prevention of Acute Respiratory Distress Syndrome in Hospitalized Patients With SARS-COV-2 (COVID-19) Infection Disease",
+      "conditions": [
+        "Acute Respiratory Distress Syndrome",
+        "SARS-CoV-2",
+        "COVID",
+        "COVID-19",
+        "Severe Acute Respiratory Syndrome"
+      ],
+      "interventions": [
+        "Valsartan (Diovan)",
+        "Placebo oral tablet"
+      ]
+    },
+    "NCT04362813": {
+      "start": "2020-04-30",
+      "first_post": "2020-04-27",
+      "title": "Study of Efficacy and Safety of Canakinumab Treatment for CRS in Participants With COVID-19-induced Pneumonia",
+      "conditions": [
+        "Cytokine Release Syndrome (CRS) in Patients With COVID-19-induced Pneumonia"
+      ],
+      "interventions": [
+        "Canakinumab",
+        "Placebo"
+      ]
+    },
+    "NCT04388319": {
+      "start": "2020-05-27",
+      "first_post": "2020-05-14",
+      "title": "Zonisamide/Bupropion Effects on Switching to Electronic Cigarettes",
+      "conditions": [
+        "Smoking Cessation"
+      ],
+      "interventions": [
+        "Zonisamide",
+        "Bupropion",
+        "Halo G6 e-cigarette"
+      ]
+    },
+    "NCT04401345": {
+      "start": "2020-06-01",
+      "first_post": "2020-05-26",
+      "title": "Effect of Glycopyrrolate on Vasopressors Requirement for Non-elective Caesarean Section Under Spinal Anaesthesia",
+      "conditions": [
+        "Glycopyrrolate",
+        "Post-spinal Hypotension",
+        "Effect of Drug",
+        "Hemodynamic Instability"
+      ],
+      "interventions": [
+        "Glycopyrrolate 0.2 MG/ML",
+        "Normal saline"
+      ]
+    },
+    "NCT04404439": {
+      "start": "2019-09-26",
+      "first_post": "2020-05-27",
+      "title": "Treatment of Tinnitus With Migraine Medications",
+      "conditions": [
+        "Tinnitus, Subjective",
+        "Tinnitus"
+      ],
+      "interventions": [
+        "Nortriptyline + Topiramate",
+        "Verapamil + Paroxetine",
+        "Placebo"
+      ]
+    },
+    "NCT04409834": {
+      "start": "2020-08-05",
+      "first_post": "2020-06-01",
+      "title": "Prevention of Arteriovenous Thrombotic Events in Critically-Ill COVID-19 Patients Trial",
+      "conditions": [
+        "COVID-19",
+        "Venous Thromboembolism",
+        "Arterial Thrombosis"
+      ],
+      "interventions": [
+        "Unfractionated Heparin IV",
+        "Enoxaparin 1 mg/kg",
+        "Clopidogrel",
+        "Unfractionated heparin SC",
+        "Enoxaparin 40 mg SC"
+      ]
+    },
+    "NCT04415060": {
+      "start": "2020-06-15",
+      "first_post": "2020-06-04",
+      "title": "SedAting With Volatile Anesthetics Critically Ill COVID-19 Patients in ICU: Effects On Ventilatory Parameters And Survival",
+      "conditions": [
+        "Covid19",
+        "Hypoxic Respiratory Failure"
+      ],
+      "interventions": [
+        "Isoflurane Inhalant Product",
+        "Sevoflurane inhalant product"
+      ]
+    },
+    "NCT04432610": {
+      "start": "2030-01",
+      "first_post": "2020-06-16",
+      "title": "Echocardiographic Study of a Single Dose Bisoprolol Versus Nebivolol in Healthy Subjects",
+      "conditions": [
+        "Bisoprolol Adverse Reaction",
+        "Nebivolol Adverse Reaction"
+      ],
+      "interventions": [
+        "Bisoprolol versus Nebivolol"
+      ]
+    },
+    "NCT04442919": {
+      "start": "2020-06-01",
+      "first_post": "2020-06-23",
+      "title": "Influence of METHoxyflurane on ANtiplatelet Effect of Ticagrelor in Patients With Unstable Angina Pectoris",
+      "conditions": [
+        "Unstable Angina"
+      ],
+      "interventions": [
+        "Ticagrelor followed with Methoxyflurane",
+        "Ticagrelor followed with Morphine",
+        "Ticagrelor alone"
+      ]
+    },
+    "NCT04446637": {
+      "start": "2021-09-03",
+      "first_post": "2020-06-25",
+      "title": "Acute Bronchodilator Effects of Ipratropium/Levosalbutamol 20/50 mcg Fixed Dose Combination vs Salbutamol 100 mcg Inhaler Plus Ipratropium 20 mcg Inhalation Aerosol Free Combination in Patients With Stable COPD",
+      "conditions": [
+        "Chronic Obstructive Pulmonary Disease"
+      ],
+      "interventions": [
+        "Ipratropium/Levosalbutamol 20/50 mcg Fixed Dose Combination (2 inhalations) via pMDI",
+        "Salbutamol 100 mcg Inhaler (2 inhalations) + Ipratropium 20 mcg Inhalation Aerosol (2 inhalations) Free Combination via MDI"
+      ]
+    },
+    "NCT04468542": {
+      "start": "2021-01-12",
+      "first_post": "2020-07-13",
+      "title": "Randomized Placebo-controlled Analysis of Superior Laryngeal Nerve Block for Neurogenic Cough",
+      "conditions": [
+        "Cough",
+        "Nerve Block"
+      ],
+      "interventions": [
+        "Superior laryngeal nerve block - Intervention (Bupivacaine and triamcinolone acetonide suspension)",
+        "Superior laryngeal nerve block - Placebo (saline)"
+      ]
+    },
+    "NCT04470401": {
+      "start": "2019-06-05",
+      "first_post": "2020-07-14",
+      "title": "The Treatment of Shoulder Pain in Hemiplegic Spastic Patients With Botulinum Toxin A",
+      "conditions": [
+        "Shoulder Pain"
+      ],
+      "interventions": [
+        "AbobotulinumtoxinA",
+        "Saline"
+      ]
+    },
+    "NCT04482959": {
+      "start": "2020-07-15",
+      "first_post": "2020-07-23",
+      "title": "Intraoperative Carbetocin to Decrease Blood Loss During Hysteroscopic Myomectomy",
+      "conditions": [
+        "Myoma;Uterus"
+      ],
+      "interventions": [
+        "Carbetocin",
+        "Sodium chloride 0.9%"
+      ]
+    },
+    "NCT04483960": {
+      "start": "2020-07-28",
+      "first_post": "2020-07-23",
+      "title": "Australasian COVID-19 Trial (ASCOT) ADAptive Platform Trial",
+      "conditions": [
+        "SARS-CoV-2 Infection (COVID-19)"
+      ],
+      "interventions": [
+        "(Arm Closed) Nafamostat Mesilate",
+        "(Arm Closed) Enoxaparin",
+        "(Arm Closed) Dalteparin",
+        "(Arm Closed) Tinzaparin",
+        "(Arm Never Opened) Hyperimmune globulin",
+        "Nirmatrelvir-Ritonavir",
+        "Remdesivir"
+      ]
+    },
+    "NCT04510194": {
+      "start": "2021-01-01",
+      "first_post": "2020-08-12",
+      "title": "COVID-OUT: Early Outpatient Treatment for SARS-CoV-2 Infection (COVID-19)",
+      "conditions": [
+        "Covid19",
+        "SARS-CoV Infection"
+      ],
+      "interventions": [
+        "Metformin",
+        "Placebo",
+        "Fluvoxamine",
+        "Ivermectin"
+      ]
+    },
+    "NCT04515966": {
+      "start": "2020-12-01",
+      "first_post": "2020-08-17",
+      "title": "A Comparison of Ultrasound-guided Steroid Injection With Wrist Splint in Carpal Tunnel Syndrome",
+      "conditions": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "interventions": [
+        "Methylprednisolone Injection [Solu-Medrol]",
+        "wrist splint"
+      ]
+    },
+    "NCT04523935": {
+      "start": "2005-12-07",
+      "first_post": "2020-08-24",
+      "title": "Excessive Crying in Children With Cerebral Palsy and Communication Deficits",
+      "conditions": [
+        "Cerebral Palsy",
+        "Excessive Crying",
+        "Pain"
+      ],
+      "interventions": [
+        "Placebo",
+        "Baclofen, Diazepam, Clonazepam, Trihexyphenidyl, Tetrabenazine, Gabapentin, Topiramate, Lamotrigine, Amitriptyline."
+      ]
+    },
+    "NCT04597190": {
+      "start": "2020-06-01",
+      "first_post": "2020-10-22",
+      "title": "Sequenced Treatment Effectiveness for Posttraumatic Stress",
+      "conditions": [
+        "PTSD"
+      ],
+      "interventions": [
+        "Selective serotonin reuptake inhibitor",
+        "Serotonin-norepinephrine reuptake inhibitor",
+        "Written Exposure Therapy"
+      ]
+    },
+    "NCT04631536": {
+      "start": "2021-01-10",
+      "first_post": "2020-11-17",
+      "title": "Managing Endothelial Dysfunction in COVID-19 : A Randomized Controlled Trial at LAUMC",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        "Atorvastatin + L-arginine + Folic acid + Nicorandil + Nebivolol",
+        "Placebo"
+      ]
+    },
+    "NCT04676139": {
+      "start": "2020-07-01",
+      "first_post": "2020-12-19",
+      "title": "The Safety and Efficacy of Fluoxetine for Refractory Primary Mono-symptomatic Nocturnal Enuresis in Children",
+      "conditions": [
+        "Nocturnal Enuresis"
+      ],
+      "interventions": [
+        "Fluoxetine",
+        "Placebo"
+      ]
+    },
+    "NCT04682782": {
+      "start": "2020-07-14",
+      "first_post": "2020-12-24",
+      "title": "Intraoperative Small-dose Esketamine Infusion for Pain Control in Burn Patients",
+      "conditions": [
+        "Burns"
+      ],
+      "interventions": [
+        "Esketamine",
+        "Saline"
+      ]
+    },
+    "NCT04684511": {
+      "start": "2021-06-02",
+      "first_post": "2020-12-24",
+      "title": "Rofecoxib Efficacy and Safety Evaluation Trial in Hemophilic Arthropathy",
+      "conditions": [
+        "Hemophilic Arthropathy"
+      ],
+      "interventions": [
+        "TRM-201 (Rofecoxib)",
+        "Placebo"
+      ]
+    },
+    "NCT04685642": {
+      "start": "2020-08-24",
+      "first_post": "2020-12-28",
+      "title": "Anti-inflmmation Treatment in Mood Disorder and Deep Learning Prediction Model",
+      "conditions": [
+        "Mood Disorder"
+      ],
+      "interventions": [
+        "Aspirin",
+        "Atorvastatin"
+      ]
+    },
+    "NCT04688775": {
+      "start": "2020-12-23",
+      "first_post": "2020-12-30",
+      "title": "Eptinezumab in Participants With Episodic Cluster Headache",
+      "conditions": [
+        "Cluster Headache, Episodic"
+      ],
+      "interventions": [
+        "Eptinezumab",
+        "Placebo"
+      ]
+    },
+    "NCT04693026": {
+      "start": "2020-09-10",
+      "first_post": "2021-01-05",
+      "title": "Efficacy of Ramdicivir and Baricitinib for the Treatment of Severe COVID 19 Patients",
+      "conditions": [
+        "Covid19",
+        "Covid-19 ARDS"
+      ],
+      "interventions": [
+        "Remdesivir",
+        "Baricitinib",
+        "Tocilizumab"
+      ]
+    },
+    "NCT04696185": {
+      "start": "2021-01-27",
+      "first_post": "2021-01-06",
+      "title": "Dapagliflozin After Transcatheter Aortic Valve Implantation",
+      "conditions": [
+        "Aortic Stenosis",
+        "Transcatether Aortic Valve Implantation"
+      ],
+      "interventions": [
+        "Dapagliflozin 10 MG"
+      ]
+    },
+    "NCT04699604": {
+      "start": "2021-04-28",
+      "first_post": "2021-01-07",
+      "title": "A Histamine Pharmacodynamic Biomarker to Guide Treatment in Pediatric Asthma (HAS3)",
+      "conditions": [
+        "Allergic Asthma"
+      ],
+      "interventions": [
+        "Levocetirizine Dihydrochloride",
+        "Placebo"
+      ]
+    },
+    "NCT04701593": {
+      "start": "2020-01-03",
+      "first_post": "2021-01-08",
+      "title": "Using Triamcinolone Acetonide to Reduce Pain After Scleral Buckle Surgery",
+      "conditions": [
+        "Retinal Detachment"
+      ],
+      "interventions": [
+        "Triamcinolone Acetonide 40mg/mL"
+      ]
+    },
+    "NCT04705844": {
+      "start": "2021-09",
+      "first_post": "2021-01-12",
+      "title": "Study of Adalimumab or Placebo in Patients With Mild to Moderate COVID-19 (COMBAAT)",
+      "conditions": [
+        "Mild to Moderate COVID-19"
+      ],
+      "interventions": [
+        "Adalimumab",
+        "Placebo"
+      ]
+    },
+    "NCT04708782": {
+      "start": "2021-04-21",
+      "first_post": "2021-01-14",
+      "title": "Study of Efficacy and Safety of Inhaled Treprostinil in Subjects With Idiopathic Pulmonary Fibrosis",
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis",
+        "Interstitial Lung Disease"
+      ],
+      "interventions": [
+        "Placebo",
+        "Inhaled Treprostinil",
+        "Treprostinil Ultrasonic Nebulizer"
+      ]
+    },
+    "NCT04710914": {
+      "start": "2020-12-15",
+      "first_post": "2021-01-15",
+      "title": "Comparison of Extubation Delay After Prolonged Sedation",
+      "conditions": [
+        "Septic Shock"
+      ],
+      "interventions": [
+        "Prolonged sedation with isoflurane",
+        "Prolonged sedation with midazolam"
+      ]
+    },
+    "NCT04719481": {
+      "start": "2021-11",
+      "first_post": "2021-01-22",
+      "title": "Pravastatin Reduces Acute Phase Response of Zoledronic Acid",
+      "conditions": [
+        "Postmenopausal Osteoporosis"
+      ],
+      "interventions": [
+        "Pravastatin Sodium 80 MG",
+        "Placebo"
+      ]
+    },
+    "NCT04720963": {
+      "start": "2021-02-07",
+      "first_post": "2021-01-22",
+      "title": "Intranasal Remimazolam for Premedication in Pediatric Patient",
+      "conditions": [
+        "Sedative; Anxiety Disorder"
+      ],
+      "interventions": [
+        "Remimazolam",
+        "Distilled water for injection",
+        "Dexmedetomidine"
+      ]
+    },
+    "NCT04722952": {
+      "start": "2021-05-01",
+      "first_post": "2021-01-25",
+      "title": "PD-1 Inhibitor Combined With Azacytidine and Homoharringtonine\uff0cCytarabine, G-CSF for Refractory or Relapsed AML",
+      "conditions": [
+        "Immunotherapy",
+        "Refractory Leukemia",
+        "Relapsed Adult AML",
+        "Acute Myeloid Leukemia"
+      ],
+      "interventions": [
+        "Visilizumab"
+      ]
+    },
+    "NCT04724629": {
+      "start": "2021-01-05",
+      "first_post": "2021-01-26",
+      "title": "Survival TRial Using CytoKines in COVID-19 (STRUCK Trial)",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        "Ixekizumab",
+        "Aldesleukin",
+        "Colchicine",
+        "Standard of care (SOC)"
+      ]
+    },
+    "NCT04724772": {
+      "start": "2020-02-20",
+      "first_post": "2021-01-26",
+      "title": "Use of Tranexamic Acid in Blepharoplasties",
+      "conditions": [
+        "Pain, Postoperative",
+        "Bruising"
+      ],
+      "interventions": [
+        "Tranexamic acid injection"
+      ]
+    },
+    "NCT04727424": {
+      "start": "2021-01-19",
+      "first_post": "2021-01-27",
+      "title": "Repurposed Approved and Under Development Therapies for Patients With Early-Onset COVID-19 and Mild Symptoms",
+      "conditions": [
+        "Covid19",
+        "SARS-Associated Coronavirus"
+      ],
+      "interventions": [
+        "Spirulin Platensis",
+        "Budesonide Powder",
+        "Fluoxetine 20 MG",
+        "Placebo"
+      ]
+    },
+    "NCT04729179": {
+      "start": "2021-03-01",
+      "first_post": "2021-01-28",
+      "title": "Cannabidiol for Fibromyalgia (The CANNFIB Trial)",
+      "conditions": [
+        "Fibromyalgia"
+      ],
+      "interventions": [
+        "Cannabidiol",
+        "Placebo"
+      ]
+    },
+    "NCT04732169": {
+      "start": "2021-07-01",
+      "first_post": "2021-02-01",
+      "title": "Cannabidiol for Treatment Resistant Depression",
+      "conditions": [
+        "Treatment Resistant Depression"
+      ],
+      "interventions": [
+        "Active study drug ( oral CBD)",
+        "matching placebo"
+      ]
+    },
+    "NCT04742348": {
+      "start": "2023-02",
+      "first_post": "2021-02-08",
+      "title": "Research on Translational Outcomes of Alcohol (Project RETRO)",
+      "conditions": [
+        "Alcohol Drinking"
+      ],
+      "interventions": [
+        "Carbidopa Levodopa",
+        "Placebo"
+      ]
+    },
+    "NCT04744675": {
+      "start": "2024-05-30",
+      "first_post": "2021-02-09",
+      "title": "Peripheral Nerve Injections for CRPS",
+      "conditions": [
+        "Complex Regional Pain Syndromes"
+      ],
+      "interventions": [
+        "Triamcinolone Acetonide 40mg/mL",
+        "Saline Injection",
+        "Bupivacaine"
+      ]
+    },
+    "NCT04755946": {
+      "start": "2021-03-10",
+      "first_post": "2021-02-16",
+      "title": "Possible Role of Roflumilast in Diabetic Nephropathy",
+      "conditions": [
+        "Diabetic Nephropathies"
+      ],
+      "interventions": [
+        "Roflumilast",
+        "Placebo"
+      ]
+    },
+    "NCT04763343": {
+      "start": "2022-06-27",
+      "first_post": "2021-02-21",
+      "title": "Ketamine Treatment of Youth Suicide Attempters",
+      "conditions": [
+        "Suicide, Attempted"
+      ],
+      "interventions": [
+        "Ketamine Hydrochloride",
+        "Saline",
+        "CAMS Therapy"
+      ]
+    },
+    "NCT04765371": {
+      "start": "2021-03-03",
+      "first_post": "2021-02-21",
+      "title": "Comparison Between Prednisolone and Dexamethasone on Mortality in Patients on Oxygen Therapy, with CoViD-19",
+      "conditions": [
+        "Coronavirus Infection"
+      ],
+      "interventions": [
+        "DEXAMETHASONE",
+        "PREDNISOLONE"
+      ]
+    },
+    "NCT04766996": {
+      "start": "2021-05-17",
+      "first_post": "2021-02-23",
+      "title": "PROUD Study - Preventing Opioid Use Disorders",
+      "conditions": [
+        "Anesthesia",
+        "Opioid Use"
+      ],
+      "interventions": [
+        "Guided mindfulness exercises",
+        "Self-administered aromatherapy",
+        "Baby aspirin",
+        "Tylenol/Acetaminophen",
+        "Pregabalin",
+        "Prednisone",
+        "Meloxicam",
+        "Prilosec",
+        "Tramadol",
+        "Voltaren",
+        "Zofran",
+        "Pepcid",
+        "Reglan",
+        "Versed",
+        "Lidocaine",
+        "Propofol",
+        "Ancef",
+        "Tranexamic Acid (TXA)",
+        "Decadron",
+        "Bupivacaine hydrochloride",
+        "Toradol"
+      ]
+    },
+    "NCT04768478": {
+      "start": "2021-10-01",
+      "first_post": "2021-02-24",
+      "title": "CBD for Pain Reduction and Opioid Use After Ankle and Tibia Fracture ORIF",
+      "conditions": [
+        "Ankle Fractures",
+        "Tibia Fracture"
+      ],
+      "interventions": [
+        "CBD",
+        "Placebo"
+      ]
+    },
+    "NCT04769778": {
+      "start": "2020-02-19",
+      "first_post": "2021-02-25",
+      "title": "Renin Angiotensin System Blockade in Renal Transplant Patients With Presence of PECs in Urine",
+      "conditions": [
+        "Chronic Kidney Allograft Nephropathy"
+      ],
+      "interventions": [
+        "Valsartan 80Mg Oral Tablet"
+      ]
+    },
+    "NCT04771156": {
+      "start": "2021-09-17",
+      "first_post": "2021-02-25",
+      "title": "Ketorolac in Palatoplasty",
+      "conditions": [
+        "Cleft Lip and Palate"
+      ],
+      "interventions": [
+        "Ketorolac",
+        "Placebo"
+      ]
+    },
+    "NCT04775381": {
+      "start": "2021-06-30",
+      "first_post": "2021-03-01",
+      "title": "Total Post-thyroidectomy Hypocalcemia After Preoperative Cholecalciferol Supplementation",
+      "conditions": [
+        "Hypocalcemia"
+      ],
+      "interventions": [
+        "Vitamin D"
+      ]
+    },
+    "NCT04775979": {
+      "start": "2021-01-17",
+      "first_post": "2021-03-01",
+      "title": "Diphenylcyclopropenone (DPCP) as a Depigmenting Therapy in Extensive Vitiligo",
+      "conditions": [
+        "Vitiligo"
+      ],
+      "interventions": [
+        "diphenylcyclopropenone (DPCP)"
+      ]
+    },
+    "NCT04778917": {
+      "start": "2014-12",
+      "first_post": "2021-03-03",
+      "title": "Observation and Treatment of Pulmonary Microthrombosis in Childhood Pneumonia With Elevated D-dimer",
+      "conditions": [
+        "Pneumonia"
+      ],
+      "interventions": [
+        "Low-Molecular-Weight Heparins Calcium Injection"
+      ]
+    },
+    "NCT04783870": {
+      "start": "2021-03-03",
+      "first_post": "2021-03-05",
+      "title": "Effect of Dapagliflozin on LV Remodeling Post AMI",
+      "conditions": [
+        "Myocardial Infarction"
+      ],
+      "interventions": [
+        "Dapagliflozin",
+        "Placebo"
+      ]
+    },
+    "NCT04785118": {
+      "start": "2021-10-01",
+      "first_post": "2021-03-05",
+      "title": "Hyoscine Butyl-bromide Versus Ondansetron for Nausea and Vomiting During Cesarean Section Under Spinal Anesthesia",
+      "conditions": [
+        "Vomiting"
+      ],
+      "interventions": [
+        "Hyoscine N Butylbromide",
+        "Ondansetron",
+        "Saline"
+      ]
+    },
+    "NCT04792190": {
+      "start": "2021-07-27",
+      "first_post": "2021-03-10",
+      "title": "Use of Dapagliflozin to Reduce Burden of Atrial Fibrillation in Patients Undergoing Catheter Ablation of Symptomatic Atrial Fibrillation",
+      "conditions": [
+        "Atrial Fibrillation"
+      ],
+      "interventions": [
+        "dapagliflozin",
+        "Placebo"
+      ]
+    },
+    "NCT04798391": {
+      "start": "2021-03-01",
+      "first_post": "2021-03-15",
+      "title": "Effectiveness of Intratympanic Dexamethasone With Ligmocaine for Alleviation of Tinnitus",
+      "conditions": [
+        "Tinnitus"
+      ],
+      "interventions": [
+        "Dexamethasone"
+      ]
+    },
+    "NCT04806373": {
+      "start": "2021-06-15",
+      "first_post": "2021-03-19",
+      "title": "Intrapleural Fibrinolytic Therapy to Enhance Chemical Pleurodesis Enhance Chemical Pleurodesis",
+      "conditions": [
+        "Pleural Effusion"
+      ],
+      "interventions": [
+        "Cathflo Activase",
+        "Talc Slurry Pleurodesis"
+      ]
+    },
+    "NCT04810494": {
+      "start": "2022-10-01",
+      "first_post": "2021-03-23",
+      "title": "Intranasal Lidocaine for Prevention of Postoperative Nausea and Vomiting.",
+      "conditions": [
+        "Postoperative Nausea and Vomiting"
+      ],
+      "interventions": [
+        "2% Lidocaine HCl topical solution",
+        "0.9% Sodium chloride"
+      ]
+    },
+    "NCT04814433": {
+      "start": "2021-03-24",
+      "first_post": "2021-03-24",
+      "title": "Evaluating Postoperative Non-Opioid Pain Management Utilizing Local Anesthetics Coupled With Modulated Coagulation",
+      "conditions": [
+        "Opioid Pain Medication"
+      ],
+      "interventions": [
+        "Tranexamic acid",
+        "Aminocaproic acid",
+        "Recombinant Human Thrombin",
+        "Lidocaine Hydrochloride with Epinephrine",
+        "Bupivacaine Hydrochloride with Epinephrine"
+      ]
+    },
+    "NCT04814927": {
+      "start": "2021-03-01",
+      "first_post": "2021-03-24",
+      "title": "Impact of Contraceptives on Cervico-Vaginal Mucosa",
+      "conditions": [
+        "Mucosal Inflammation",
+        "Contraceptive; Complications, Intrauterine"
+      ],
+      "interventions": [
+        "Copper IUD",
+        "Etonogestrel implant",
+        "Levonorgestrel IUS",
+        "DMPA Sub-cutaneous"
+      ]
+    },
+    "NCT04822909": {
+      "start": "2019-09-15",
+      "first_post": "2021-03-30",
+      "title": "A Study to Evaluate the Efficacy and Safety of Apremilast in Patients of Chronic and Recurrent Erythema Nodosum Leprosum",
+      "conditions": [
+        "Erythema Nodosum Leprosum"
+      ],
+      "interventions": [
+        "Apremilast;Apremilast;Apremilast 10 MG; 20 MG; 30 MG Oral Tablet"
+      ]
+    },
+    "NCT04828525": {
+      "start": "2021-04-01",
+      "first_post": "2021-04-02",
+      "title": "Corticosteroids as an Additional Treatment for Mastoiditis In Children",
+      "conditions": [
+        "Mastoiditis; Acute"
+      ],
+      "interventions": [
+        "Dexamethasone",
+        "normal saline"
+      ]
+    },
+    "NCT04831047": {
+      "start": "2021-06-08",
+      "first_post": "2021-04-05",
+      "title": "The Effect of Upneeq (Oxymetazoline Hydrochloride 0.1%) on Eyelid Position, Eye Redness, and Eye Appearance",
+      "conditions": [
+        "Ptosis, Eyelid",
+        "Conjunctiva Inflamed",
+        "Eye Manifestations"
+      ],
+      "interventions": [
+        "Oxymetazoline hydrochloride 0.1% ophthalmic solution",
+        "Placebo"
+      ]
+    },
+    "NCT04833140": {
+      "start": "2021-12-02",
+      "first_post": "2021-04-06",
+      "title": "Estrogen Administration for the Treatment of NASH in Postmenopausal Women",
+      "conditions": [
+        "NASH - Nonalcoholic Steatohepatitis"
+      ],
+      "interventions": [
+        "Estradiol patch",
+        "Placebo"
+      ]
+    },
+    "NCT04835116": {
+      "start": "2019-04-11",
+      "first_post": "2021-04-08",
+      "title": "Comparison of Post-Operative Analgesia After Percutaneous Nephrolithotomy.",
+      "conditions": [
+        "Pain",
+        "Postoperative Pain"
+      ],
+      "interventions": [
+        "Bupivacaine Hydrochloride 0.25% Injection. Paracetamol 650mg. Orphenadrine 50mg.",
+        "paracetamol 1000mg. Tramadol 50mg. Dimenhydrinate 50mg."
+      ]
+    },
+    "NCT04836806": {
+      "start": "2021-08",
+      "first_post": "2021-04-08",
+      "title": "Cetirizine and Famotidine for COVID-19",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        "Cetirizine and Famotidine",
+        "Placebo"
+      ]
+    },
+    "NCT04839549": {
+      "start": "2020-06-06",
+      "first_post": "2021-04-09",
+      "title": "Efficacy and Safety of Dextenza Compared to Topical Fluorometholone in Patients With Ocular Rosacea",
+      "conditions": [
+        "Ocular Rosacea"
+      ],
+      "interventions": [
+        "Dextenza 0.4Mg Ophthalmic Insert",
+        "Fluoromethalone .01%"
+      ]
+    },
+    "NCT04843423": {
+      "start": "2021-12-01",
+      "first_post": "2021-04-13",
+      "title": "Adjunct Treatment With Cariprazine for Adults With Attention-deficit/Hyperactivity Disorder",
+      "conditions": [
+        "Attention Deficit Hyperactivity Disorder"
+      ],
+      "interventions": [
+        "Cariprazine"
+      ]
+    },
+    "NCT04845061": {
+      "start": "2021-10-01",
+      "first_post": "2021-04-14",
+      "title": "Evaluating the Outcome of Cardio Selective beta1- Blockers Use in Patients With Copd",
+      "conditions": [
+        "Copd"
+      ],
+      "interventions": [
+        "Nebivolol Tablets"
+      ]
+    },
+    "NCT04851964": {
+      "start": "2021-04-22",
+      "first_post": "2021-04-21",
+      "title": "Efficacy and Safety of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis",
+      "conditions": [
+        "Chronic Rhinosinusitis With Nasal Polyps"
+      ],
+      "interventions": [
+        "Experimental: Tezepelumab",
+        "Placebo",
+        "Mometasone furoate or equivalent intranasal corticosteroid"
+      ]
+    },
+    "NCT04853758": {
+      "start": "2021-05-06",
+      "first_post": "2021-04-21",
+      "title": "Angiotensin Receptor-Neprilysin Inhibition in Chagas Cardiomyopathy With Reduced Ejection Fraction: ANSWER-HF.",
+      "conditions": [
+        "Chagas Cardiomyopathy"
+      ],
+      "interventions": [
+        "Sacubitril / Valsartan Oral Tablet [Entresto]",
+        "Enalapril"
+      ]
+    },
+    "NCT04854759": {
+      "start": "2021-03-15",
+      "first_post": "2021-04-22",
+      "title": "The Use of Amantadine in the Prevention of Progression and Treatment of COVID-19 Symptoms",
+      "conditions": [
+        "COVID-19",
+        "SARS-CoV-2"
+      ],
+      "interventions": [
+        "Amantadine Hydrochloride",
+        "Placebo"
+      ]
+    },
+    "NCT04860713": {
+      "start": "2021-04-22",
+      "first_post": "2021-04-27",
+      "title": "An Efficacy and Safety of Proprietary Formulations of Oral Ketamine + Aspirin in Treatment of Acute Headache",
+      "conditions": [
+        "Pain"
+      ],
+      "interventions": [
+        "aspirin and ketamine",
+        "Nurtec (Rimegepant)"
+      ]
+    },
+    "NCT04861103": {
+      "start": "2020-10-01",
+      "first_post": "2021-04-27",
+      "title": "Anticoagulation Profile in Pregnant Women Treated With Three Times a Day of Low Molecular Weight Heparin (LMWH)",
+      "conditions": [
+        "Pregnancy, High Risk",
+        "Anticoagulants"
+      ],
+      "interventions": [
+        "Lovenox"
+      ]
+    },
+    "NCT04861337": {
+      "start": "2021-05-19",
+      "first_post": "2021-04-27",
+      "title": "Remimazolam and Postoperative Nausea and Vomiting in High-risk Patients",
+      "conditions": [
+        "Postoperative Nausea and Vomiting",
+        "Benzodiazepine",
+        "High-risk Patients"
+      ],
+      "interventions": [
+        "Remimazolam",
+        "Placebo"
+      ]
+    },
+    "NCT04864509": {
+      "start": "2021-05-01",
+      "first_post": "2021-04-29",
+      "title": "The Effects of Melatonin Treatment on Bone, Marrow, Sleep and Blood Pressure",
+      "conditions": [
+        "Osteoporosis, Postmenopausal"
+      ],
+      "interventions": [
+        "Melatonin 10 MG",
+        "Placebo"
+      ]
+    },
+    "NCT04865042": {
+      "start": "2022-02-02",
+      "first_post": "2021-04-29",
+      "title": "Short-term Effectiveness of Gabapentin Versus Placebo in Acute Lumbosacral Radiculalgia by Herniation Disc (GRADE)",
+      "conditions": [
+        "Radiculopathy of Lumbosacral Spine Due to Disc Disorder"
+      ],
+      "interventions": [
+        "Gabapentin 300mg",
+        "PLACEBO"
+      ]
+    },
+    "NCT04876027": {
+      "start": "2021-05-15",
+      "first_post": "2021-05-06",
+      "title": "GLP-1 RAs in Patients With Polycystic Ovary Syndrome (PCOS)",
+      "conditions": [
+        "Polycystic Ovary Syndrome"
+      ],
+      "interventions": [
+        "GLP-1 RAs",
+        "calorie restricted diet"
+      ]
+    },
+    "NCT04877093": {
+      "start": "2023-06-01",
+      "first_post": "2021-05-07",
+      "title": "Repurposing Low-Dose Clonidine for PTSD in Veterans",
+      "conditions": [
+        "PTSD",
+        "Posttraumatic Stress Disorder",
+        "Sleep"
+      ],
+      "interventions": [
+        "Clonidine Pill",
+        "Placebo"
+      ]
+    },
+    "NCT04878055": {
+      "start": "2021-02-14",
+      "first_post": "2021-05-07",
+      "title": "Study on Efficacy and Safety of Reparixin in the Treatment of Hospitalized Patients With Severe COVID-19 Pneumonia.",
+      "conditions": [
+        "Pneumonia, Viral"
+      ],
+      "interventions": [
+        "Reparixin",
+        "Placebo"
+      ]
+    },
+    "NCT04878510": {
+      "start": "2022-03-07",
+      "first_post": "2021-05-07",
+      "title": "Non-invasive Ventilation and Dex in Critically Ill Adults",
+      "conditions": [
+        "Respiratory Insufficiency"
+      ],
+      "interventions": [
+        "Dexmedetomidine",
+        "Placebo"
+      ]
+    },
+    "NCT04882072": {
+      "start": "2021-09-15",
+      "first_post": "2021-05-11",
+      "title": "A Study of Ustekinumab in Participants With Takayasu Arteritis (TAK)",
+      "conditions": [
+        "Takayasu Arteritis"
+      ],
+      "interventions": [
+        "Ustekinumab",
+        "Placebo",
+        "Glucorticoid Taper Regimen"
+      ]
+    },
+    "NCT04885530": {
+      "start": "2021-06-08",
+      "first_post": "2021-05-13",
+      "title": "ACTIV-6: COVID-19 Study of Repurposed Medications",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        "Ivermectin",
+        "Fluvoxamine",
+        "Fluticasone",
+        "Placebo",
+        "Montelukast",
+        "Metformin"
+      ]
+    },
+    "NCT04894617": {
+      "start": "2021-06-01",
+      "first_post": "2021-05-20",
+      "title": "Amantadine for COVID-19",
+      "conditions": [
+        "Covid19"
+      ],
+      "interventions": [
+        "Amantadine",
+        "Lactose monohydrate"
+      ]
+    },
+    "NCT04895423": {
+      "start": "2021-11-25",
+      "first_post": "2021-05-20",
+      "title": "Evaluation of the Effectiveness and Safety of Immunosuppressive and Biological Therapy of Atopic Dermatitis in Childhood",
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "interventions": [
+        "Methotrexate therapy",
+        "Mycophenolate mofetil therapy",
+        "Cyclosporine therapy",
+        "Dupilumab therapy"
+      ]
+    },
+    "NCT04899778": {
+      "start": "2021-09-29",
+      "first_post": "2021-05-24",
+      "title": "Do Oral Contraceptives Protect Against ACL Injuries in Female Athletes",
+      "conditions": [
+        "Ligament Injury"
+      ],
+      "interventions": [
+        "Oral Contraceptive Pill, norethindrn a-e estradiol-iron"
+      ]
+    },
+    "NCT04904562": {
+      "start": "2022-06-01",
+      "first_post": "2021-05-27",
+      "title": "Angiotensin II for Distributive Shock",
+      "conditions": [
+        "Distributive Shock"
+      ],
+      "interventions": [
+        "Angiotensin II",
+        "Placebo"
+      ]
+    },
+    "NCT04905693": {
+      "start": "2022-09-06",
+      "first_post": "2021-05-28",
+      "title": "Extension Study of Inhaled Treprostinil in Subjects With Fibrotic Lung Disease",
+      "conditions": [
+        "Idiopathic Pulmonary Fibrosis",
+        "Interstitial Lung Disease",
+        "Progressive Pulmonary Fibrosis"
+      ],
+      "interventions": [
+        "Inhaled Treprostinil",
+        "Treprostinil Ultrasonic Nebulizer"
+      ]
+    },
+    "NCT04908345": {
+      "start": "2021-05-17",
+      "first_post": "2021-06-01",
+      "title": "Methadone Anesthesia For Kidney Transplant Receptors",
+      "conditions": [
+        "Renal Failure Chronic",
+        "Surgery"
+      ],
+      "interventions": [
+        "Methadone",
+        "Fentanyl"
+      ]
+    },
+    "NCT04908553": {
+      "start": "2021-07-01",
+      "first_post": "2021-06-01",
+      "title": "Study on the Safety and Effectiveness of Remimazolam Tosilate for Injection for Short-term Elective Surgery in Adults",
+      "conditions": [
+        "Hypotension During Surgery"
+      ],
+      "interventions": [
+        "Remimazolam Tosilate for Injection 0.1mg/kg",
+        "Remimazolam Tosilate for Injection 0.15mg/kg",
+        "Remimazolam Tosilate for Injection 0.2mg/kg"
+      ]
+    },
+    "NCT04908605": {
+      "start": "2021-06-15",
+      "first_post": "2021-06-01",
+      "title": "Emergence Agitation After Nasal Surgery: a Randomized Controlled Comparison Between Melatonin and Mirtazapine",
+      "conditions": [
+        "Agitation"
+      ],
+      "interventions": [
+        "Mirtazapine",
+        "Melatonin",
+        "Placebo"
+      ]
+    },
+    "NCT04910464": {
+      "start": "2021-06-05",
+      "first_post": "2021-06-02",
+      "title": "Early Tranexamic Acid and Modulating the Inflammatory Response in Sepsis",
+      "conditions": [
+        "Sepsis"
+      ],
+      "interventions": [
+        "Tranexamic acid",
+        "0.9% saline"
+      ]
+    },
+    "NCT04912011": {
+      "start": "2021-01-01",
+      "first_post": "2021-06-03",
+      "title": "Mineralocorticoid Receptor Antagonist and Pulmonary Fibrosis in COVID-19.",
+      "conditions": [
+        "COVID-19 Pneumonia"
+      ],
+      "interventions": [
+        "Canrenoate Potassium",
+        "Normal Saline"
+      ]
+    },
+    "NCT04914234": {
+      "start": "2025-12-01",
+      "first_post": "2021-06-04",
+      "title": "Premedication With Atenolol Versus Metoprolol for Controlled Hypotensive Anesthesia During Nasal Surgeries",
+      "conditions": [
+        "Hypotension Drug-Induced"
+      ],
+      "interventions": [
+        "Atenolol Succinate Oral Tablet",
+        "Metoprolol Succinate Oral Tablet"
+      ]
+    },
+    "NCT04915456": {
+      "start": "2005-01-18",
+      "first_post": "2021-06-07",
+      "title": "Effect of Postoperative Additive Systemic Steroids in CRSwNP",
+      "conditions": [
+        "Sinusitis, Chronic"
+      ],
+      "interventions": [
+        "Systemic Steroid (Prednisolone)",
+        "Placebo"
+      ]
+    },
+    "NCT04916197": {
+      "start": "2024-03-01",
+      "first_post": "2021-06-07",
+      "title": "Effect of Postoperative Prolonged Sedation With Dexmedetomidine After Successful Reperfusion With EVT on Long-term Prognosis in Patients With AIS (PPDET)",
+      "conditions": [
+        "Acute Ischemic Stroke"
+      ],
+      "interventions": [
+        "Dexmedetomidine prolonged sedation",
+        "0.9% saline"
+      ]
+    },
+    "NCT04928352": {
+      "start": "2021-06-14",
+      "first_post": "2021-06-16",
+      "title": "Nebulized Bupivacaine Analgesia for Cleft Palate Repair",
+      "conditions": [
+        "Cleft Palate"
+      ],
+      "interventions": [
+        "Bupivacaine Hydrochloride",
+        "0.9% saline"
+      ]
+    },
+    "NCT04928391": {
+      "start": "2021-06-20",
+      "first_post": "2021-06-16",
+      "title": "A Single Bolus of Dexmedetomidine Versus Normal Saline in Postoperative Agitation",
+      "conditions": [
+        "Cleft Palate"
+      ],
+      "interventions": [
+        "Dexmedetomidine",
+        "0.9% saline"
+      ]
+    },
+    "NCT04931225": {
+      "start": "2022-07-18",
+      "first_post": "2021-06-18",
+      "title": "LANdiolol MIcrocirculatory Effects During Septic chOc (MILANOS)",
+      "conditions": [
+        "Septic Shock"
+      ],
+      "interventions": [
+        "Landiolol"
+      ]
+    },
+    "NCT04931693": {
+      "start": "2021-12-20",
+      "first_post": "2021-06-18",
+      "title": "PECs Block for Pacemaker Insertion in Children",
+      "conditions": [
+        "Complete Heart Block"
+      ],
+      "interventions": [
+        "paracetamol",
+        "modifiedPECs block"
+      ]
+    },
+    "NCT04933240": {
+      "start": "2022-05",
+      "first_post": "2021-06-21",
+      "title": "Tamoxifen Versus Estradiol for Unscheduled Bleeding in Etonogestrel Implant Users, a Randomized Pilot Trial",
+      "conditions": [
+        "Vaginal Bleeding"
+      ],
+      "interventions": [
+        "Tamoxifen Citrate 10Mg Tab",
+        "Estradiol",
+        "Placebo"
+      ]
+    },
+    "NCT04941105": {
+      "start": "2021-06-01",
+      "first_post": "2021-06-28",
+      "title": "Impact of PCSK9 Inhibition on Clinical Outcome in Patients During the Inflammatory Stage of the COVID-19",
+      "conditions": [
+        "Sars-CoV-2 Infection"
+      ],
+      "interventions": [
+        "Evolocumab",
+        "Saline solution"
+      ]
+    },
+    "NCT04945096": {
+      "start": "2021-07-01",
+      "first_post": "2021-06-30",
+      "title": "Outcomes of Patients After Allo-HSCT With Decitabine and NAC",
+      "conditions": [
+        "Engraft Failure",
+        "Relapse",
+        "GVHD"
+      ],
+      "interventions": [
+        "decitabine",
+        "Acetylcysteine",
+        "Semustine",
+        "Cytarabine",
+        "Busulfan",
+        "Cyclophosphamide",
+        "Cyclosporin A",
+        "Anti-thymocyte globulin",
+        "Mycophenolate"
+      ]
+    },
+    "NCT04946162": {
+      "start": "2020-04-20",
+      "first_post": "2021-06-30",
+      "title": "The Use of Tadalafil in Confirmed COVID-19 Pneumonia.",
+      "conditions": [
+        "COVID",
+        "Sars-CoV2",
+        "ARDS, Human"
+      ],
+      "interventions": [
+        "Tadalafil Pill"
+      ]
+    },
+    "NCT04947345": {
+      "start": "2021-09-01",
+      "first_post": "2021-07-01",
+      "title": "The Availability and Safety Study of Remimazolam Besylate for Injection on Sedation of ERAS Patients",
+      "conditions": [
+        "Analgesia",
+        "Postoperative Pain"
+      ],
+      "interventions": [
+        "Remimazolam Besylate",
+        "Propofol"
+      ]
+    },
+    "NCT04950127": {
+      "start": "2021-08-27",
+      "first_post": "2021-07-06",
+      "title": "Global Linerixibat Itch Study of Efficacy and Safety in Primary Biliary Cholangitis (PBC) (GLISTEN)",
+      "conditions": [
+        "Pruritus"
+      ],
+      "interventions": [
+        "Linerixibat",
+        "Placebo"
+      ]
+    },
+    "NCT04950660": {
+      "start": "2019-12-11",
+      "first_post": "2021-07-06",
+      "title": "Oral Caffeine Use for Pain Management in AIS Patients After Spinal Fusion",
+      "conditions": [
+        "Adolescent Idiopathic Scoliosis"
+      ],
+      "interventions": [
+        "Caffeine Tablet",
+        "Placebo"
+      ]
+    },
+    "NCT04951128": {
+      "start": "2021-08-01",
+      "first_post": "2021-07-06",
+      "title": "The Effect of Local Tranexamic Acid on Post-operative Edema and Ecchymosis in Eyelid Surgery",
+      "conditions": [
+        "Edema",
+        "Ecchymosis; Eyelid"
+      ],
+      "interventions": [
+        "Tranexamic acid injection",
+        "Local anesthetic control"
+      ]
+    },
+    "NCT04952519": {
+      "start": "2021-03-30",
+      "first_post": "2021-07-07",
+      "title": "Efficacy of Amantadine Treatment in COVID-19 Patients",
+      "conditions": [
+        "Patients With Moderate or Severe COVID-19"
+      ],
+      "interventions": [
+        "Amantadine"
+      ]
+    },
+    "NCT04955158": {
+      "start": "2021-08-19",
+      "first_post": "2021-07-08",
+      "title": "Dexmedetpmidine Versus Ketamine for Postoperative Sore Throat in Sinus Surgery",
+      "conditions": [
+        "Sore Throat"
+      ],
+      "interventions": [
+        "Dexmedetomidine",
+        "Ketamine",
+        "saline 0.9%"
+      ]
+    },
+    "NCT04955171": {
+      "start": "2021-01-12",
+      "first_post": "2021-07-08",
+      "title": "BEOVU Versus Eylea in the Treatment of Diabetic Macular Edema",
+      "conditions": [
+        "Macular Edema"
+      ],
+      "interventions": [
+        "BEOVU intravitreal injection"
+      ]
+    },
+    "NCT04963270": {
+      "start": "2021-10-19",
+      "first_post": "2021-07-15",
+      "title": "A Study To Evaluate Efficacy, Safety, Pharmacokinetics, And Pharmacodynamics Of Satralizumab In Patients With Generalized Myasthenia Gravis",
+      "conditions": [
+        "Generalized Myasthenia Gravis"
+      ],
+      "interventions": [
+        "Satralizumab",
+        "Placebo"
+      ]
+    },
+    "NCT04976816": {
+      "start": "2021-12-01",
+      "first_post": "2021-07-26",
+      "title": "Local Betamethasone Versus Triamcinolone Injection in Management of Thyroid Eye Disease",
+      "conditions": [
+        "Thyroid Eye Disease"
+      ],
+      "interventions": [
+        "peri-levator betamethasone injection",
+        "peri-levator triamcinolone injection",
+        "peri-levator and retrobulbar betamethasone injection",
+        "peri-levator and retrobulbar triamcinolone injection"
+      ]
+    },
+    "NCT04979221": {
+      "start": "2021-07-26",
+      "first_post": "2021-07-28",
+      "title": "Effect of Cyproheptadine on Ventilatory Support-free Days in Critically Ill Patients With COVID-19",
+      "conditions": [
+        "COVID-19 Pneumonia"
+      ],
+      "interventions": [
+        "Cyproheptadine"
+      ]
+    },
+    "NCT04979338": {
+      "start": "2021-11-11",
+      "first_post": "2021-07-28",
+      "title": "Development of Effective, Opioid Sparing Techniques for Peri-operative Pain Management of Transgender Patients Undergoing Gender Affirming Surgeries",
+      "conditions": [
+        "Gender Dysphoria"
+      ],
+      "interventions": [
+        "Ultrasound guided Continuous Infraclavicular Brachial Plexus Block",
+        "Ultrasound guided Continuous Femoral Nerve Block",
+        "Ultrasound guided Pudendal Nerve Block",
+        "Bupivacaine",
+        "Bilateral ultrasound guided Transversus Abdominis Plane Block",
+        "Bilateral spermatic cord block",
+        "Pecs I & II Block",
+        "Local anesthetic"
+      ]
+    },
+    "NCT04981145": {
+      "start": "2022-01-14",
+      "first_post": "2021-07-28",
+      "title": "The Efficacy and Safety of Iguratimod (IGU) in the Treatment of Primary Sj\u00f6gren's Syndrome",
+      "conditions": [
+        "Primary Sj\u00f6gren's Syndrome"
+      ],
+      "interventions": [
+        "Iguratimod Tablets",
+        "Hydroxychloroquine Sulfate Tablets"
+      ]
+    },
+    "NCT04985942": {
+      "start": "2021-07-30",
+      "first_post": "2021-08-02",
+      "title": "Clinical Trial of Lumateperone as Adjunctive Therapy in the Treatment of Patients With Major Depressive Disorder",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        "Lumateperone",
+        "Placebo"
+      ]
+    },
+    "NCT04986176": {
+      "start": "2022-04-15",
+      "first_post": "2021-08-02",
+      "title": "HC-1119 Adjuvant Treatment for Hospitalized COVID-19 Patients",
+      "conditions": [
+        "COVID-19 Respiratory Infection"
+      ],
+      "interventions": [
+        "HC-1119",
+        "Placebo"
+      ]
+    },
+    "NCT04988022": {
+      "start": "2021-05-25",
+      "first_post": "2021-08-03",
+      "title": "Dupilumab in the Treatment of Keloids",
+      "conditions": [
+        "Keloid"
+      ],
+      "interventions": [
+        "Dupilumab",
+        "Placebo"
+      ]
+    },
+    "NCT04989491": {
+      "start": "2021-12-01",
+      "first_post": "2021-08-04",
+      "title": "Evaluation of the Efficacy of a Treatment by One Single Dose of Rituximab (375mg/m2 ) in the Prevention of the Epstein Barr Virus (EBV) Primary Infection and Post-transplant Lymphoproliferative Disorder in Adult EBV Seronegative Patients Who Received an EBV Seropositive Kidney Allograft",
+      "conditions": [
+        "Epstein-Barr Virus Infections"
+      ],
+      "interventions": [
+        "Rituximab",
+        "control group"
+      ]
+    },
+    "NCT04991493": {
+      "start": "2021-09-10",
+      "first_post": "2021-08-05",
+      "title": "Effect of Tramadol on Postoperative Sore Throat After General Anesthesia",
+      "conditions": [
+        "Post-operative Sore Throat",
+        "Intubation Intratracheal",
+        "Thyroid Surgery"
+      ],
+      "interventions": [
+        "Tramadol hydrochloride",
+        "Normal Saline"
+      ]
+    },
+    "NCT04993924": {
+      "start": "2021-05-01",
+      "first_post": "2021-08-06",
+      "title": "GnRH Antagonist Pre-treatment in the Early Follicular Phase for Resolution of a Baseline Functional Ovarian Cyst",
+      "conditions": [
+        "IVF",
+        "Ovarian Cysts"
+      ],
+      "interventions": [
+        "Cetrorelix Acetate, Ganerelix Acetate"
+      ]
+    },
+    "NCT04996485": {
+      "start": "2021-03-01",
+      "first_post": "2021-08-09",
+      "title": "Scientific Substantiation and Assessment of the Effectiveness of Pathogenetic Methods of Therapy for Congenital Ichthyosis in Children",
+      "conditions": [
+        "Congenital Ichthyosis"
+      ],
+      "interventions": [
+        "Secukinumab Injection",
+        "Ustekinumab Injection",
+        "Dupilumab Injection",
+        "Symptomatic therapy"
+      ]
+    },
+    "NCT05001737": {
+      "start": "2021-12-15",
+      "first_post": "2021-08-12",
+      "title": "Evaluate Efficacy, Safety and Tolerability, PK and PD of Emapalumab in Children and Adults With MAS in Still's or SLE",
+      "conditions": [
+        "Macrophage Activation Syndrome",
+        "Secondary Hemophagocytic Lymphohistiocytosis",
+        "Still Disease",
+        "Systemic Lupus Erythematosus",
+        "SJIA",
+        "AOSD",
+        "MAS"
+      ],
+      "interventions": [
+        "Emapalumab"
+      ]
+    },
+    "NCT05006573": {
+      "start": "2021-07-21",
+      "first_post": "2021-08-16",
+      "title": "Efficacy and Safety of Benralizumab in Patients With Non-cystic Fibrosis Bronchiectasis",
+      "conditions": [
+        "Non-cystic Fibrosis Bronchiectasis"
+      ],
+      "interventions": [
+        "Benralizumab",
+        "Placebo to Benralizumab"
+      ]
+    },
+    "NCT05007392": {
+      "start": "2021-12-21",
+      "first_post": "2021-08-16",
+      "title": "A Study to Evaluate Efficacy of Dotinurad and Febuxostat for the Treatment of Participants With Gout",
+      "conditions": [
+        "Gout"
+      ],
+      "interventions": [
+        "Dotinurad",
+        "Febuxostat",
+        "Dotinurad Matched Placebo",
+        "Febuxostat Matched Placebo"
+      ]
+    },
+    "NCT05007522": {
+      "start": "2022-05-03",
+      "first_post": "2021-08-16",
+      "title": "Ketotifen and Indomethacin Combination Treatment Clinical Trial for COVID-19",
+      "conditions": [
+        "COVID-19 Respiratory Infection"
+      ],
+      "interventions": [
+        "Ketotifen/Indomethacin",
+        "Placebo"
+      ]
+    },
+    "NCT05008887": {
+      "start": "2022-09",
+      "first_post": "2021-08-17",
+      "title": "Fractional CO2 Laser-assisted Cutaneous Delivery of Methotrexate Versus 5-fluorouracil in Stable Non-segmental Vitiligo",
+      "conditions": [
+        "Vitiligo"
+      ],
+      "interventions": [
+        "Methotrexate",
+        "5-fluorouracil",
+        "Fractional CO2 laser"
+      ]
+    },
+    "NCT05008926": {
+      "start": "2022-03-15",
+      "first_post": "2021-08-17",
+      "title": "The NIPA Study Naloxegol Administration to Prevent Opioids Induced Gastrointestinal Motility Disturbance in Brain Injured PAtients",
+      "conditions": [
+        "Brain Injuries"
+      ],
+      "interventions": [
+        "Naloxegol",
+        "Placebo"
+      ]
+    },
+    "NCT05013242": {
+      "start": "2020-12-25",
+      "first_post": "2021-08-19",
+      "title": "Goserline Acetate VS Dienogest in Endometriosi",
+      "conditions": [
+        "Endometriosis"
+      ],
+      "interventions": [
+        "Zoladex",
+        "Visanne"
+      ]
+    },
+    "NCT05015322": {
+      "start": "2017-01-01",
+      "first_post": "2021-08-20",
+      "title": "Comparison of the Effectiveness of the Ultrasound Guided Injections in Patients With Shoulder Impingement Syndrome",
+      "conditions": [
+        "Shoulder Impingement",
+        "Ultrasound Guided Injection"
+      ],
+      "interventions": [
+        "bupivacaine and methylprednisolone",
+        "bupivacaine and methylprednisolone",
+        "bupivacaine and methylprednisolone"
+      ]
+    },
+    "NCT05024799": {
+      "start": "2022-01",
+      "first_post": "2021-08-27",
+      "title": "Effect of Different Sedation and Analgesia Strategies on Patients With Mechanical Ventilation",
+      "conditions": [
+        "Respiratory Insufficiency"
+      ],
+      "interventions": [
+        "Fentanyl, propofol",
+        "fentanyl and dexmedetomindine",
+        "Butorphanol and propofol",
+        "Butorphanol and dexmedetomindine"
+      ]
+    },
+    "NCT05026398": {
+      "start": "2021-04-12",
+      "first_post": "2021-08-30",
+      "title": "Fenfluramine and Cognition",
+      "conditions": [
+        "Cognitive Function"
+      ],
+      "interventions": [
+        "Fenfluramine",
+        "Placebo"
+      ]
+    },
+    "NCT05036317": {
+      "start": "2022-03-11",
+      "first_post": "2021-09-05",
+      "title": "Empagliflozin for the Treatment of Postprandial Hypoglycemia",
+      "conditions": [
+        "Postprandial Hypoglycemia"
+      ],
+      "interventions": [
+        "Empagliflozin (Jardiance\u00ae;",
+        "Placebo Control Intervention"
+      ]
+    },
+    "NCT05037032": {
+      "start": "2021-08-08",
+      "first_post": "2021-09-08",
+      "title": "Effects of Naltrexone on Nocturnal Breathing Patterns at Altitude",
+      "conditions": [
+        "Altitude",
+        "Sleep Apnea, Central"
+      ],
+      "interventions": [
+        "Naltrexone Pill",
+        "Placebo"
+      ]
+    },
+    "NCT05038878": {
+      "start": "2021-07-06",
+      "first_post": "2021-09-09",
+      "title": "An Oral GnRH Antagonist to Treat Mild Autonomous Cortisol Excess (MACE) Due to Adrenal Adenomas in Postmenopausal Women",
+      "conditions": [
+        "Mild Autonomous Cortisol Excess"
+      ],
+      "interventions": [
+        "Elagolix"
+      ]
+    },
+    "NCT05041725": {
+      "start": "2021-11-01",
+      "first_post": "2021-09-13",
+      "title": "The Impact of Remimazolam for Postoperative Sedation on the Left Ventricular Systolic Performance in Cardiac Surgery",
+      "conditions": [
+        "Coronary Artery Disease"
+      ],
+      "interventions": [
+        "Remimazolam Injection [Byfavo]"
+      ]
+    },
+    "NCT05045508": {
+      "start": "2021-08-30",
+      "first_post": "2021-09-16",
+      "title": "Investigator Initiated Study to Assess the Efficacy of OC-01 (Varenicline) Nasal Spray on Signs and Symptoms of Dry Eye Disease Following Photorefractive Keratectomy (PRK)",
+      "conditions": [
+        "Dry Eye"
+      ],
+      "interventions": [
+        "OC-01 (varenicline 0.6mg/ml) nasal spray",
+        "Placebo (vehicle) Nasal Spray"
+      ]
+    },
+    "NCT05049603": {
+      "start": "2024-01-01",
+      "first_post": "2021-09-20",
+      "title": "A Randomized Clinical Trial to Evaluate the Effects of Atorvastatin on Graves' Orbitopathy (GO): the STAGO-2 Study",
+      "conditions": [
+        "Graves' Orbitopathy"
+      ],
+      "interventions": [
+        "Atorvastatin 20mg",
+        "Placebo"
+      ]
+    },
+    "NCT05059626": {
+      "start": "2023-12-01",
+      "first_post": "2021-09-28",
+      "title": "Endometriosis and Microvascular Dysfunction; Simvastatin and Duavee",
+      "conditions": [
+        "Endometriosis"
+      ],
+      "interventions": [
+        "simvastatin 10mg",
+        "Bazedoxifene 20/Estrogens,Con 0.45Mg Tb"
+      ]
+    },
+    "NCT05061706": {
+      "start": "2021-09-30",
+      "first_post": "2021-09-29",
+      "title": "Multicenter Study of Lumateperone as Adjunctive Therapy in the Treatment of Patients With Major Depressive Disorder",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        "Lumateperone",
+        "Placebo"
+      ]
+    },
+    "NCT05061719": {
+      "start": "2021-10-08",
+      "first_post": "2021-09-29",
+      "title": "An Open-label Study of Lumateperone as Adjunctive Therapy in the Treatment of Patients With Major Depressive Disorder",
+      "conditions": [
+        "Major Depressive Disorder"
+      ],
+      "interventions": [
+        "Lumateperone"
+      ]
+    },
+    "NCT05064397": {
+      "start": "2021-09-17",
+      "first_post": "2021-10-01",
+      "title": "A 1-year Trial to Inform About Long-term Exposure to Eptinezumab in Participants With Chronic Cluster Headache (cCH)",
+      "conditions": [
+        "Chronic Cluster Headache"
+      ],
+      "interventions": [
+        "Eptinezumab"
+      ]
+    },
+    "NCT05065424": {
+      "start": "2022-04-06",
+      "first_post": "2021-10-04",
+      "title": "Premedication for Less Invasive Surfactant Administration Study (PRELISA)",
+      "conditions": [
+        "Respiratory Distress Syndrome, Newborn"
+      ],
+      "interventions": [
+        "IV Atropine and Fentanyl Premedication Arm",
+        "IV Normal Saline Placebo Arm"
+      ]
+    },
+    "NCT05070468": {
+      "start": "2020-11-22",
+      "first_post": "2021-10-07",
+      "title": "Effect of Dexamethasone on Labor Induction",
+      "conditions": [
+        "Dexamethasone",
+        "Pregnancy"
+      ],
+      "interventions": [
+        "Dexamethasone 0.5mg",
+        "Placebo"
+      ]
+    },
+    "NCT05071417": {
+      "start": "2021-11",
+      "first_post": "2021-10-08",
+      "title": "Effect Of Semaglutide In Coronary Atheroma Plaque",
+      "conditions": [
+        "Atheroscleroses, Coronary"
+      ],
+      "interventions": [
+        "Semaglutide"
+      ]
+    },
+    "NCT05072405": {
+      "start": "2013-01-11",
+      "first_post": "2021-10-08",
+      "title": "The Interaction of Herbs and Statins",
+      "conditions": [
+        "Drug Interaction"
+      ],
+      "interventions": [
+        "Simvastatin 20 mg (Zocor\u00ae, MSD)",
+        "rosuvastatin 10 mg (Crestor\u00ae, Astra Zeneca)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "W2_Consensus": {
+    "MRRs": {
+      "n": 85,
+      "HistGB": {
+        "G0": 0.0066,
+        "G3m": 0.0078,
+        "G3": 0.0535
+      },
+      "DistMult": {
+        "G0": [
+          0.0255,
+          0.0081
+        ],
+        "G3m": [
+          0.0323,
+          0.0099
+        ],
+        "G3": [
+          0.0324,
+          0.0074
+        ]
+      },
+      "HeteroRGCN": {
+        "G0": [
+          0.0309,
+          0.007
+        ],
+        "G3m": [
+          0.0422,
+          0.0115
+        ],
+        "G3": [
+          0.0424,
+          0.0112
+        ]
+      },
+      "HistGB_inflation_G3_over_G3m": 6.86,
+      "observed_ranking_reversal": true
+    },
+    "Interactions": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.0457,
+        "Drug_CI": [
+          0.0193,
+          0.0776
+        ],
+        "Drug_p_raw": 0.0002,
+        "Dis_CI": [
+          0.0149,
+          0.0859
+        ],
+        "Dis_p_raw": 0.0002,
+        "Trial_CI": [
+          0.0145,
+          0.0862
+        ],
+        "Trial_p_raw": 0.0002,
+        "Drug_p_holm": 0.0004,
+        "Dis_p_holm": 0.0004,
+        "Trial_p_holm": 0.0004
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0456,
+        "Drug_CI": [
+          0.0188,
+          0.078
+        ],
+        "Drug_p_raw": 0.0002,
+        "Dis_CI": [
+          0.0146,
+          0.086
+        ],
+        "Dis_p_raw": 0.0002,
+        "Trial_CI": [
+          0.0145,
+          0.0865
+        ],
+        "Trial_p_raw": 0.0002,
+        "Drug_p_holm": 0.0004,
+        "Dis_p_holm": 0.0004,
+        "Trial_p_holm": 0.0004
+      }
+    }
+  },
+  "W2_Inclusive": {
+    "MRRs": {
+      "n": 101,
+      "HistGB": {
+        "G0": 0.0058,
+        "G3m": 0.0068,
+        "G3": 0.0462
+      },
+      "DistMult": {
+        "G0": [
+          0.0241,
+          0.0063
+        ],
+        "G3m": [
+          0.0299,
+          0.0085
+        ],
+        "G3": [
+          0.0296,
+          0.0068
+        ]
+      },
+      "HeteroRGCN": {
+        "G0": [
+          0.0265,
+          0.0058
+        ],
+        "G3m": [
+          0.0362,
+          0.0098
+        ],
+        "G3": [
+          0.0363,
+          0.0096
+        ]
+      },
+      "HistGB_inflation_G3_over_G3m": 6.79,
+      "observed_ranking_reversal": true
+    },
+    "Interactions": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.0397,
+        "Drug_CI": [
+          0.0174,
+          0.0674
+        ],
+        "Drug_p_raw": 0.0002,
+        "Dis_CI": [
+          0.014,
+          0.0729
+        ],
+        "Dis_p_raw": 0.0002,
+        "Trial_CI": [
+          0.0137,
+          0.0746
+        ],
+        "Trial_p_raw": 0.0002,
+        "Drug_p_holm": 0.0004,
+        "Dis_p_holm": 0.0004,
+        "Trial_p_holm": 0.0004
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0392,
+        "Drug_CI": [
+          0.0166,
+          0.067
+        ],
+        "Drug_p_raw": 0.0002,
+        "Dis_CI": [
+          0.0135,
+          0.0723
+        ],
+        "Dis_p_raw": 0.0002,
+        "Trial_CI": [
+          0.0131,
+          0.074
+        ],
+        "Trial_p_raw": 0.0002,
+        "Drug_p_holm": 0.0004,
+        "Dis_p_holm": 0.0004,
+        "Trial_p_holm": 0.0004
+      }
+    }
+  }
+}

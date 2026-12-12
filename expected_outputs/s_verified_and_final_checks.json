@@ -1,0 +1,332 @@
+{
+  "S_verified_n105": {
+    "2Hop": {
+      "G0": {
+        "MRR": 0.0013,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0
+      },
+      "G3_minus_C": {
+        "MRR": 0.0052,
+        "Hits@10": 0.0095,
+        "Hits@50": 0.0667
+      },
+      "G3": {
+        "MRR": 0.0178,
+        "Hits@10": 0.019,
+        "Hits@50": 0.1143
+      }
+    },
+    "ResourceAlloc": {
+      "G0": {
+        "MRR": 0.0065,
+        "Hits@10": 0.0095,
+        "Hits@50": 0.019
+      },
+      "G3_minus_C": {
+        "MRR": 0.0063,
+        "Hits@10": 0.0,
+        "Hits@50": 0.1048
+      },
+      "G3": {
+        "MRR": 0.0101,
+        "Hits@10": 0.0095,
+        "Hits@50": 0.1238
+      }
+    },
+    "LogReg_GraphML": {
+      "G0": {
+        "MRR": 0.0024,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0095
+      },
+      "G3_minus_C": {
+        "MRR": 0.0085,
+        "Hits@10": 0.0286,
+        "Hits@50": 0.0952
+      },
+      "G3": {
+        "MRR": 0.023,
+        "Hits@10": 0.0571,
+        "Hits@50": 0.1429
+      }
+    },
+    "HistGB_GraphML": {
+      "G0": {
+        "MRR": 0.0049,
+        "Hits@10": 0.0,
+        "Hits@50": 0.0667
+      },
+      "G3_minus_C": {
+        "MRR": 0.0084,
+        "Hits@10": 0.0286,
+        "Hits@50": 0.1048
+      },
+      "G3": {
+        "MRR": 0.0247,
+        "Hits@10": 0.0476,
+        "Hits@50": 0.1619
+      }
+    },
+    "DistMult_s42": {
+      "G0": {
+        "MRR": 0.0459,
+        "Hits@10": 0.0762,
+        "Hits@50": 0.2667
+      },
+      "G3m": {
+        "MRR": 0.0549,
+        "Hits@10": 0.0667,
+        "Hits@50": 0.2476
+      },
+      "G3": {
+        "MRR": 0.056,
+        "Hits@10": 0.0762,
+        "Hits@50": 0.2381
+      }
+    },
+    "HeteroRGCN_s42": {
+      "G0": {
+        "MRR": 0.0327,
+        "Hits@10": 0.0857,
+        "Hits@50": 0.2095
+      },
+      "G3m": {
+        "MRR": 0.0256,
+        "Hits@10": 0.0762,
+        "Hits@50": 0.2286
+      },
+      "G3": {
+        "MRR": 0.0263,
+        "Hits@10": 0.0762,
+        "Hits@50": 0.2381
+      }
+    }
+  },
+  "multiseed_5": {
+    "DistMult_5seeds": {
+      "G0": {
+        "S_strict_mean_std": [
+          0.0222,
+          0.0023
+        ],
+        "S_verified_mean_std": [
+          0.0371,
+          0.0089
+        ]
+      },
+      "G3m": {
+        "S_strict_mean_std": [
+          0.0226,
+          0.0021
+        ],
+        "S_verified_mean_std": [
+          0.0394,
+          0.0089
+        ]
+      },
+      "G3": {
+        "S_strict_mean_std": [
+          0.0235,
+          0.0019
+        ],
+        "S_verified_mean_std": [
+          0.0404,
+          0.0089
+        ]
+      }
+    },
+    "HeteroRGCN_5seeds": {
+      "G0": {
+        "S_strict_mean_std": [
+          0.0149,
+          0.0021
+        ],
+        "S_verified_mean_std": [
+          0.0313,
+          0.0069
+        ]
+      },
+      "G3m": {
+        "S_strict_mean_std": [
+          0.0135,
+          0.0025
+        ],
+        "S_verified_mean_std": [
+          0.0304,
+          0.0116
+        ]
+      },
+      "G3": {
+        "S_strict_mean_std": [
+          0.0137,
+          0.0025
+        ],
+        "S_verified_mean_std": [
+          0.0303,
+          0.0114
+        ]
+      }
+    }
+  },
+  "Delta_circ": {
+    "S_strict": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.0314,
+        "Drug_CI": [
+          0.0159,
+          0.0535
+        ],
+        "Drug_p": 0.0,
+        "Dis_CI": [
+          0.0206,
+          0.0436
+        ],
+        "Dis_p": 0.0
+      },
+      "RA_vs_DistMult": {
+        "Delta_circ": 0.0253,
+        "Drug_CI": [
+          0.0162,
+          0.0358
+        ],
+        "Drug_p": 0.0,
+        "Dis_CI": [
+          0.0162,
+          0.0362
+        ],
+        "Dis_p": 0.0
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0308,
+        "Drug_CI": [
+          0.0154,
+          0.0529
+        ],
+        "Drug_p": 0.0,
+        "Dis_CI": [
+          0.0204,
+          0.0427
+        ],
+        "Dis_p": 0.0
+      }
+    },
+    "S_verified": {
+      "HistGB_vs_DistMult": {
+        "Delta_circ": 0.0153,
+        "Drug_CI": [
+          0.0006,
+          0.0392
+        ],
+        "Drug_p": 0.027,
+        "Dis_CI": [
+          0.0007,
+          0.0396
+        ],
+        "Dis_p": 0.028
+      },
+      "RA_vs_DistMult": {
+        "Delta_circ": 0.0027,
+        "Drug_CI": [
+          -0.0017,
+          0.0072
+        ],
+        "Drug_p": 0.215,
+        "Dis_CI": [
+          -0.0021,
+          0.0075
+        ],
+        "Dis_p": 0.241
+      },
+      "HistGB_vs_HeteroRGCN": {
+        "Delta_circ": 0.0156,
+        "Drug_CI": [
+          0.0018,
+          0.0392
+        ],
+        "Drug_p": 0.001,
+        "Dis_CI": [
+          0.002,
+          0.0405
+        ],
+        "Dis_p": 0.0
+      }
+    }
+  },
+  "chem_strata_reconciled": {
+    "Tanimoto>=0.7": {
+      "n": 127,
+      "ECFP4_H10": 0.6693,
+      "ECFP4_hits": 85,
+      "DistMult_G0_H10": 0.0709,
+      "RGCN_G0_H10": 0.0079,
+      "RA_G0_H10": 0.0079
+    },
+    "Tanimoto_0.4-0.7": {
+      "n": 136,
+      "ECFP4_H10": 0.1103,
+      "ECFP4_hits": 15,
+      "DistMult_G0_H10": 0.0588,
+      "RGCN_G0_H10": 0.0074,
+      "RA_G0_H10": 0.0074
+    },
+    "Tanimoto<0.4": {
+      "n": 638,
+      "ECFP4_H10": 0.0,
+      "ECFP4_hits": 0,
+      "DistMult_G0_H10": 0.0392,
+      "RGCN_G0_H10": 0.0423,
+      "RA_G0_H10": 0.0031
+    },
+    "Same_Murcko": {
+      "n": 221,
+      "ECFP4_H10": 0.4118,
+      "ECFP4_hits": 91,
+      "DistMult_G0_H10": 0.0679,
+      "RGCN_G0_H10": 0.0226,
+      "RA_G0_H10": 0.009
+    },
+    "Novel_Murcko": {
+      "n": 680,
+      "ECFP4_H10": 0.0132,
+      "ECFP4_hits": 9,
+      "DistMult_G0_H10": 0.0397,
+      "RGCN_G0_H10": 0.0353,
+      "RA_G0_H10": 0.0029
+    },
+    "Missing_SMILES": {
+      "n": 69,
+      "ECFP4_H10": 0.0,
+      "ECFP4_hits": 0,
+      "DistMult_G0_H10": 0.0145,
+      "RGCN_G0_H10": 0.029,
+      "RA_G0_H10": 0.0145
+    }
+  },
+  "S_verified_candidate_flips": [
+    {
+      "drugName": "ACETAMINOPHEN",
+      "diseaseName": "third-degree atrioventricular block",
+      "rank_G3": 7.0,
+      "rank_G3_minus_C": 1649.0,
+      "earliest_start": "2021-12",
+      "ncts": [
+        {
+          "nct": "NCT04931693",
+          "info": {
+            "start": "2021-12-20",
+            "first_post": "2021-06-18",
+            "title": "PECs Block for Pacemaker Insertion in Children",
+            "conditions": [
+              "Complete Heart Block"
+            ],
+            "interventions": [
+              "paracetamol",
+              "modifiedPECs block"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

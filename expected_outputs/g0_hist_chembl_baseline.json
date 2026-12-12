@@ -1,0 +1,84 @@
+{
+  "21.04->23.02": {
+    "n_ts_edges": 2534217,
+    "ResourceAlloc": {
+      "S_strict": 0.0105,
+      "S_verified": 0.0064,
+      "S_therapeutic": 0.0045
+    },
+    "HistGB": {
+      "S_strict": 0.0118,
+      "S_verified": 0.0086,
+      "S_therapeutic": 0.0066
+    },
+    "DistMult": {
+      "S_strict": [
+        0.0221,
+        0.0016
+      ],
+      "S_verified": [
+        0.0387,
+        0.0089
+      ],
+      "S_therapeutic": [
+        0.0357,
+        0.012
+      ]
+    },
+    "HeteroRGCN": {
+      "S_strict": [
+        0.0141,
+        0.0026
+      ],
+      "S_verified": [
+        0.0336,
+        0.0069
+      ],
+      "S_therapeutic": [
+        0.0242,
+        0.0064
+      ]
+    }
+  },
+  "23.02->25.03": {
+    "n_ts_edges": 2046204,
+    "ResourceAlloc": {
+      "S_strict": 0.0093,
+      "S_verified": 0.0065,
+      "S_therapeutic": 0.0073
+    },
+    "HistGB": {
+      "S_strict": 0.015,
+      "S_verified": 0.0067,
+      "S_therapeutic": 0.0073
+    },
+    "DistMult": {
+      "S_strict": [
+        0.0274,
+        0.0031
+      ],
+      "S_verified": [
+        0.0272,
+        0.0101
+      ],
+      "S_therapeutic": [
+        0.0296,
+        0.0124
+      ]
+    },
+    "HeteroRGCN": {
+      "S_strict": [
+        0.0224,
+        0.0026
+      ],
+      "S_verified": [
+        0.0371,
+        0.0062
+      ],
+      "S_therapeutic": [
+        0.0451,
+        0.0078
+      ]
+    }
+  }
+}

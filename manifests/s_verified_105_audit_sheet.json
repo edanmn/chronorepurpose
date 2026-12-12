@@ -1,0 +1,2089 @@
+[
+  {
+    "idx": 0,
+    "drugId": "CHEMBL1000",
+    "drug": "CETIRIZINE",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2021-08",
+    "nct": "NCT04836806",
+    "title": "Cetirizine and Famotidine for COVID-19",
+    "conditions": [
+      "Covid19"
+    ],
+    "interventions": [
+      "Cetirizine and Famotidine",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 1,
+    "drugId": "CHEMBL1002",
+    "drug": "LEVOSALBUTAMOL",
+    "diseaseId": "EFO_0000341",
+    "disease": "chronic obstructive pulmonary disease",
+    "date": "2021-09",
+    "nct": "NCT04446637",
+    "title": "Acute Bronchodilator Effects of Ipratropium/Levosalbutamol 20/50 mcg Fixed Dose Combination vs Salbutamol 100 mcg Inhaler Plus Ipratropium 20 mcg Inhalation Aerosol Free Combination in Patients With Stable COPD",
+    "conditions": [
+      "Chronic Obstructive Pulmonary Disease"
+    ],
+    "interventions": [
+      "Ipratropium/Levosalbutamol 20/50 mcg Fixed Dose Combination (2 inhalations) via pMDI",
+      "Salbutamol 100 mcg Inhaler (2 inhalations) + Ipratropium 20 mcg Inhalation Aerosol (2 inhalations) Free Combination via MDI"
+    ]
+  },
+  {
+    "idx": 2,
+    "drugId": "CHEMBL1009",
+    "drug": "LEVODOPA",
+    "diseaseId": "EFO_0004329",
+    "disease": "alcohol drinking",
+    "date": "2023-02",
+    "nct": "NCT04742348",
+    "title": "Research on Translational Outcomes of Alcohol (Project RETRO)",
+    "conditions": [
+      "Alcohol Drinking"
+    ],
+    "interventions": [
+      "Carbidopa Levodopa",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 3,
+    "drugId": "CHEMBL1034",
+    "drug": "DICLOFENAC SODIUM",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 4,
+    "drugId": "CHEMBL1064",
+    "drug": "SIMVASTATIN",
+    "diseaseId": "EFO_0001065",
+    "disease": "endometriosis",
+    "date": "2023-12",
+    "nct": "NCT05059626",
+    "title": "Endometriosis and Microvascular Dysfunction; Simvastatin and Duavee",
+    "conditions": [
+      "Endometriosis"
+    ],
+    "interventions": [
+      "simvastatin 10mg",
+      "Bazedoxifene 20/Estrogens,Con 0.45Mg Tb"
+    ]
+  },
+  {
+    "idx": 5,
+    "drugId": "CHEMBL1082407",
+    "drug": "ENZALUTAMIDE",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2022-04",
+    "nct": "NCT04986176",
+    "title": "HC-1119 Adjuvant Treatment for Hospitalized COVID-19 Patients",
+    "conditions": [
+      "COVID-19 Respiratory Infection"
+    ],
+    "interventions": [
+      "HC-1119",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 6,
+    "drugId": "CHEMBL1098",
+    "drug": "BUPIVACAINE",
+    "diseaseId": "EFO_0009867",
+    "disease": "dysphoria",
+    "date": "2021-11",
+    "nct": "NCT04979338",
+    "title": "Development of Effective, Opioid Sparing Techniques for Peri-operative Pain Management of Transgender Patients Undergoing Gender Affirming Surgeries",
+    "conditions": [
+      "Gender Dysphoria"
+    ],
+    "interventions": [
+      "Ultrasound guided Continuous Infraclavicular Brachial Plexus Block",
+      "Ultrasound guided Continuous Femoral Nerve Block",
+      "Ultrasound guided Pudendal Nerve Block",
+      "Bupivacaine",
+      "Bilateral ultrasound guided Transversus Abdominis Plane Block",
+      "Bilateral spermatic cord block",
+      "Pecs I & II Block",
+      "Local anesthetic"
+    ]
+  },
+  {
+    "idx": 7,
+    "drugId": "CHEMBL112",
+    "drug": "ACETAMINOPHEN",
+    "diseaseId": "MONDO_0000468",
+    "disease": "third-degree atrioventricular block",
+    "date": "2021-12",
+    "nct": "NCT04931693",
+    "title": "PECs Block for Pacemaker Insertion in Children",
+    "conditions": [
+      "Complete Heart Block"
+    ],
+    "interventions": [
+      "paracetamol",
+      "modifiedPECs block"
+    ]
+  },
+  {
+    "idx": 8,
+    "drugId": "CHEMBL1144",
+    "drug": "PRAVASTATIN",
+    "diseaseId": "EFO_0003854",
+    "disease": "postmenopausal osteoporosis",
+    "date": "2021-11",
+    "nct": "NCT04719481",
+    "title": "Pravastatin Reduces Acute Phase Response of Zoledronic Acid",
+    "conditions": [
+      "Postmenopausal Osteoporosis"
+    ],
+    "interventions": [
+      "Pravastatin Sodium 80 MG",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 9,
+    "drugId": "CHEMBL1200396",
+    "drug": "BUPIVACAINE HYDROCHLORIDE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 10,
+    "drugId": "CHEMBL1200396",
+    "drug": "BUPIVACAINE HYDROCHLORIDE",
+    "diseaseId": "HP_0000175",
+    "disease": "Cleft palate",
+    "date": "2021-06",
+    "nct": "NCT04928352",
+    "title": "Nebulized Bupivacaine Analgesia for Cleft Palate Repair",
+    "conditions": [
+      "Cleft Palate"
+    ],
+    "interventions": [
+      "Bupivacaine Hydrochloride",
+      "0.9% saline"
+    ]
+  },
+  {
+    "idx": 11,
+    "drugId": "CHEMBL1200409",
+    "drug": "LIDOCAINE HYDROCHLORIDE",
+    "diseaseId": "EFO_0004888",
+    "disease": "post operative nausea and vomiting",
+    "date": "2022-10",
+    "nct": "NCT04810494",
+    "title": "Intranasal Lidocaine for Prevention of Postoperative Nausea and Vomiting.",
+    "conditions": [
+      "Postoperative Nausea and Vomiting"
+    ],
+    "interventions": [
+      "2% Lidocaine HCl topical solution",
+      "0.9% Sodium chloride"
+    ]
+  },
+  {
+    "idx": 12,
+    "drugId": "CHEMBL1200490",
+    "drug": "CETRORELIX",
+    "diseaseId": "HP_0000138",
+    "disease": "Ovarian cyst",
+    "date": "2021-05",
+    "nct": "NCT04993924",
+    "title": "GnRH Antagonist Pre-treatment in the Early Follicular Phase for Resolution of a Baseline Functional Ovarian Cyst",
+    "conditions": [
+      "IVF",
+      "Ovarian Cysts"
+    ],
+    "interventions": [
+      "Cetrorelix Acetate, Ganerelix Acetate"
+    ]
+  },
+  {
+    "idx": 13,
+    "drugId": "CHEMBL1200748",
+    "drug": "CARBIDOPA",
+    "diseaseId": "EFO_0004329",
+    "disease": "alcohol drinking",
+    "date": "2023-02",
+    "nct": "NCT04742348",
+    "title": "Research on Translational Outcomes of Alcohol (Project RETRO)",
+    "conditions": [
+      "Alcohol Drinking"
+    ],
+    "interventions": [
+      "Carbidopa Levodopa",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 14,
+    "drugId": "CHEMBL1200791",
+    "drug": "OXYMETAZOLINE HYDROCHLORIDE",
+    "diseaseId": "MONDO_0000728",
+    "disease": "ptosis",
+    "date": "2021-06",
+    "nct": "NCT04831047",
+    "title": "The Effect of Upneeq (Oxymetazoline Hydrochloride 0.1%) on Eyelid Position, Eye Redness, and Eye Appearance",
+    "conditions": [
+      "Ptosis, Eyelid",
+      "Conjunctiva Inflamed",
+      "Eye Manifestations"
+    ],
+    "interventions": [
+      "Oxymetazoline hydrochloride 0.1% ophthalmic solution",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 15,
+    "drugId": "CHEMBL1200940",
+    "drug": "METOCLOPRAMIDE HYDROCHLORIDE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 16,
+    "drugId": "CHEMBL1201124",
+    "drug": "KETOROLAC TROMETHAMINE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 17,
+    "drugId": "CHEMBL1201129",
+    "drug": "DECITABINE",
+    "diseaseId": "MONDO_0013730",
+    "disease": "graft versus host disease",
+    "date": "2021-07",
+    "nct": "NCT04945096",
+    "title": "Outcomes of Patients After Allo-HSCT With Decitabine and NAC",
+    "conditions": [
+      "Engraft Failure",
+      "Relapse",
+      "GVHD"
+    ],
+    "interventions": [
+      "decitabine",
+      "Acetylcysteine",
+      "Semustine",
+      "Cytarabine",
+      "Busulfan",
+      "Cyclophosphamide",
+      "Cyclosporin A",
+      "Anti-thymocyte globulin",
+      "Mycophenolate"
+    ]
+  },
+  {
+    "idx": 18,
+    "drugId": "CHEMBL1201132",
+    "drug": "NALBUPHINE HYDROCHLORIDE",
+    "diseaseId": "HP_0000175",
+    "disease": "Cleft palate",
+    "date": "2021-06",
+    "nct": "NCT04928391",
+    "title": "A Single Bolus of Dexmedetomidine Versus Normal Saline in Postoperative Agitation",
+    "conditions": [
+      "Cleft Palate"
+    ],
+    "interventions": [
+      "Dexmedetomidine",
+      "0.9% saline"
+    ]
+  },
+  {
+    "idx": 19,
+    "drugId": "CHEMBL1201236",
+    "drug": "CARBIDOPA",
+    "diseaseId": "EFO_0004329",
+    "disease": "alcohol drinking",
+    "date": "2023-02",
+    "nct": "NCT04742348",
+    "title": "Research on Translational Outcomes of Alcohol (Project RETRO)",
+    "conditions": [
+      "Alcohol Drinking"
+    ],
+    "interventions": [
+      "Carbidopa Levodopa",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 20,
+    "drugId": "CHEMBL1201576",
+    "drug": "RITUXIMAB",
+    "diseaseId": "EFO_0000769",
+    "disease": "Epstein-Barr virus infection",
+    "date": "2021-12",
+    "nct": "NCT04989491",
+    "title": "Evaluation of the Efficacy of a Treatment by One Single Dose of Rituximab (375mg/m2 ) in the Prevention of the Epstein Barr Virus (EBV) Primary Infection and Post-transplant Lymphoproliferative Disorder in Adult EBV Seronegative Patients Who Received an EBV Seropositive Kidney Allograft",
+    "conditions": [
+      "Epstein-Barr Virus Infections"
+    ],
+    "interventions": [
+      "Rituximab",
+      "control group"
+    ]
+  },
+  {
+    "idx": 21,
+    "drugId": "CHEMBL1201580",
+    "drug": "ADALIMUMAB",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2021-09",
+    "nct": "NCT04705844",
+    "title": "Study of Adalimumab or Placebo in Patients With Mild to Moderate COVID-19 (COMBAAT)",
+    "conditions": [
+      "Mild to Moderate COVID-19"
+    ],
+    "interventions": [
+      "Adalimumab",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 22,
+    "drugId": "CHEMBL1201593",
+    "drug": "ALTEPLASE",
+    "diseaseId": "EFO_0009637",
+    "disease": "pleural effusion",
+    "date": "2021-06",
+    "nct": "NCT04806373",
+    "title": "Intrapleural Fibrinolytic Therapy to Enhance Chemical Pleurodesis Enhance Chemical Pleurodesis",
+    "conditions": [
+      "Pleural Effusion"
+    ],
+    "interventions": [
+      "Cathflo Activase",
+      "Talc Slurry Pleurodesis"
+    ]
+  },
+  {
+    "idx": 23,
+    "drugId": "CHEMBL1201835",
+    "drug": "USTEKINUMAB",
+    "diseaseId": "EFO_1001857",
+    "disease": "Takayasu arteritis",
+    "date": "2021-09",
+    "nct": "NCT04882072",
+    "title": "A Study of Ustekinumab in Participants With Takayasu Arteritis (TAK)",
+    "conditions": [
+      "Takayasu Arteritis"
+    ],
+    "interventions": [
+      "Ustekinumab",
+      "Placebo",
+      "Glucorticoid Taper Regimen"
+    ]
+  },
+  {
+    "idx": 24,
+    "drugId": "CHEMBL1208155",
+    "drug": "ELAGOLIX",
+    "diseaseId": "EFO_0003099",
+    "disease": "Cushing syndrome",
+    "date": "2021-07",
+    "nct": "NCT05038878",
+    "title": "An Oral GnRH Antagonist to Treat Mild Autonomous Cortisol Excess (MACE) Due to Adrenal Adenomas in Postmenopausal Women",
+    "conditions": [
+      "Mild Autonomous Cortisol Excess"
+    ],
+    "interventions": [
+      "Elagolix"
+    ]
+  },
+  {
+    "idx": 25,
+    "drugId": "CHEMBL122",
+    "drug": "ROFECOXIB",
+    "diseaseId": "HP_0003040",
+    "disease": "Arthropathy",
+    "date": "2021-06",
+    "nct": "NCT04684511",
+    "title": "Rofecoxib Efficacy and Safety Evaluation Trial in Hemophilic Arthropathy",
+    "conditions": [
+      "Hemophilic Arthropathy"
+    ],
+    "interventions": [
+      "TRM-201 (Rofecoxib)",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 26,
+    "drugId": "CHEMBL1237044",
+    "drug": "TRAMADOL",
+    "diseaseId": "MONDO_0002258",
+    "disease": "pharyngitis",
+    "date": "2021-09",
+    "nct": "NCT04991493",
+    "title": "Effect of Tramadol on Postoperative Sore Throat After General Anesthesia",
+    "conditions": [
+      "Post-operative Sore Throat",
+      "Intubation Intratracheal",
+      "Thyroid Surgery"
+    ],
+    "interventions": [
+      "Tramadol hydrochloride",
+      "Normal Saline"
+    ]
+  },
+  {
+    "idx": 27,
+    "drugId": "CHEMBL1237065",
+    "drug": "TRAMADOL HYDROCHLORIDE",
+    "diseaseId": "MONDO_0002258",
+    "disease": "pharyngitis",
+    "date": "2021-09",
+    "nct": "NCT04991493",
+    "title": "Effect of Tramadol on Postoperative Sore Throat After General Anesthesia",
+    "conditions": [
+      "Post-operative Sore Throat",
+      "Intubation Intratracheal",
+      "Thyroid Surgery"
+    ],
+    "interventions": [
+      "Tramadol hydrochloride",
+      "Normal Saline"
+    ]
+  },
+  {
+    "idx": 28,
+    "drugId": "CHEMBL134",
+    "drug": "CLONIDINE",
+    "diseaseId": "EFO_0001358",
+    "disease": "post-traumatic stress disorder",
+    "date": "2023-06",
+    "nct": "NCT04877093",
+    "title": "Repurposing Low-Dose Clonidine for PTSD in Veterans",
+    "conditions": [
+      "PTSD",
+      "Posttraumatic Stress Disorder",
+      "Sleep"
+    ],
+    "interventions": [
+      "Clonidine Pill",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 29,
+    "drugId": "CHEMBL135",
+    "drug": "ESTRADIOL",
+    "diseaseId": "EFO_0000546",
+    "disease": "injury",
+    "date": "2021-09",
+    "nct": "NCT04899778",
+    "title": "Do Oral Contraceptives Protect Against ACL Injuries in Female Athletes",
+    "conditions": [
+      "Ligament Injury"
+    ],
+    "interventions": [
+      "Oral Contraceptive Pill, norethindrn a-e estradiol-iron"
+    ]
+  },
+  {
+    "idx": 30,
+    "drugId": "CHEMBL135",
+    "drug": "ESTRADIOL",
+    "diseaseId": "EFO_1001249",
+    "disease": "non-alcoholic steatohepatitis",
+    "date": "2021-12",
+    "nct": "NCT04833140",
+    "title": "Estrogen Administration for the Treatment of NASH in Postmenopausal Women",
+    "conditions": [
+      "NASH - Nonalcoholic Steatohepatitis"
+    ],
+    "interventions": [
+      "Estradiol patch",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 31,
+    "drugId": "CHEMBL135",
+    "drug": "ESTRADIOL",
+    "diseaseId": "MP_0001914",
+    "disease": "hemorrhage",
+    "date": "2022-05",
+    "nct": "NCT04933240",
+    "title": "Tamoxifen Versus Estradiol for Unscheduled Bleeding in Etonogestrel Implant Users, a Randomized Pilot Trial",
+    "conditions": [
+      "Vaginal Bleeding"
+    ],
+    "interventions": [
+      "Tamoxifen Citrate 10Mg Tab",
+      "Estradiol",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 32,
+    "drugId": "CHEMBL139",
+    "drug": "DICLOFENAC",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 33,
+    "drugId": "CHEMBL1451",
+    "drug": "TRIAMCINOLONE",
+    "diseaseId": "EFO_1001077",
+    "disease": "orbital plasma cell granuloma",
+    "date": "2022-01",
+    "nct": "NCT03958344",
+    "title": "Intraorbital Injection Versus Oral Steroid in Anterior Idiopathic Orbital Inflammation",
+    "conditions": [
+      "Orbital Pseudotumor"
+    ],
+    "interventions": [
+      "Prednisolone",
+      "Triamcinolone + Betamethason"
+    ]
+  },
+  {
+    "idx": 34,
+    "drugId": "CHEMBL1456",
+    "drug": "MYCOPHENOLATE MOFETIL",
+    "diseaseId": "EFO_0000274",
+    "disease": "atopic eczema",
+    "date": "2021-11",
+    "nct": "NCT04895423",
+    "title": "Evaluation of the Effectiveness and Safety of Immunosuppressive and Biological Therapy of Atopic Dermatitis in Childhood",
+    "conditions": [
+      "Atopic Dermatitis"
+    ],
+    "interventions": [
+      "Methotrexate therapy",
+      "Mycophenolate mofetil therapy",
+      "Cyclosporine therapy",
+      "Dupilumab therapy"
+    ]
+  },
+  {
+    "idx": 35,
+    "drugId": "CHEMBL1473",
+    "drug": "FLUTICASONE PROPIONATE",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2021-06",
+    "nct": "NCT04885530",
+    "title": "ACTIV-6: COVID-19 Study of Repurposed Medications",
+    "conditions": [
+      "Covid19"
+    ],
+    "interventions": [
+      "Ivermectin",
+      "Fluvoxamine",
+      "Fluticasone",
+      "Placebo",
+      "Montelukast",
+      "Metformin"
+    ]
+  },
+  {
+    "idx": 36,
+    "drugId": "CHEMBL1487",
+    "drug": "ATORVASTATIN",
+    "diseaseId": "EFO_1001466",
+    "disease": "Graves ophthalmopathy",
+    "date": "2024-01",
+    "nct": "NCT05049603",
+    "title": "A Randomized Clinical Trial to Evaluate the Effects of Atorvastatin on Graves' Orbitopathy (GO): the STAGO-2 Study",
+    "conditions": [
+      "Graves' Orbitopathy"
+    ],
+    "interventions": [
+      "Atorvastatin 20mg",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 37,
+    "drugId": "CHEMBL1503",
+    "drug": "OMEPRAZOLE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 38,
+    "drugId": "CHEMBL1504",
+    "drug": "TRIAMCINOLONE ACETONIDE",
+    "diseaseId": "EFO_1001998",
+    "disease": "complex regional pain syndrome",
+    "date": "2024-05",
+    "nct": "NCT04744675",
+    "title": "Peripheral Nerve Injections for CRPS",
+    "conditions": [
+      "Complex Regional Pain Syndromes"
+    ],
+    "interventions": [
+      "Triamcinolone Acetonide 40mg/mL",
+      "Saline Injection",
+      "Bupivacaine"
+    ]
+  },
+  {
+    "idx": 39,
+    "drugId": "CHEMBL1536",
+    "drug": "ERGOCALCIFEROL",
+    "diseaseId": "HP_0002901",
+    "disease": "Hypocalcemia",
+    "date": "2021-06",
+    "nct": "NCT04775381",
+    "title": "Total Post-thyroidectomy Hypocalcemia After Preoperative Cholecalciferol Supplementation",
+    "conditions": [
+      "Hypocalcemia"
+    ],
+    "interventions": [
+      "Vitamin D"
+    ]
+  },
+  {
+    "idx": 40,
+    "drugId": "CHEMBL1690",
+    "drug": "HYDROXYCHLOROQUINE SULFATE",
+    "diseaseId": "EFO_0000699",
+    "disease": "Sjogren syndrome",
+    "date": "2022-01",
+    "nct": "NCT04981145",
+    "title": "The Efficacy and Safety of Iguratimod (IGU) in the Treatment of Primary Sj\u00f6gren's Syndrome",
+    "conditions": [
+      "Primary Sj\u00f6gren's Syndrome"
+    ],
+    "interventions": [
+      "Iguratimod Tablets",
+      "Hydroxychloroquine Sulfate Tablets"
+    ]
+  },
+  {
+    "idx": 41,
+    "drugId": "CHEMBL1714",
+    "drug": "KETAMINE HYDROCHLORIDE",
+    "diseaseId": "EFO_0004321",
+    "disease": "attempted suicide",
+    "date": "2022-06",
+    "nct": "NCT04763343",
+    "title": "Ketamine Treatment of Youth Suicide Attempters",
+    "conditions": [
+      "Suicide, Attempted"
+    ],
+    "interventions": [
+      "Ketamine Hydrochloride",
+      "Saline",
+      "CAMS Therapy"
+    ]
+  },
+  {
+    "idx": 42,
+    "drugId": "CHEMBL1742466",
+    "drug": "LANDIOLOL",
+    "diseaseId": "EFO_0006834",
+    "disease": "septic shock",
+    "date": "2022-07",
+    "nct": "NCT04931225",
+    "title": "LANdiolol MIcrocirculatory Effects During Septic chOc (MILANOS)",
+    "conditions": [
+      "Septic Shock"
+    ],
+    "interventions": [
+      "Landiolol"
+    ]
+  },
+  {
+    "idx": 43,
+    "drugId": "CHEMBL1742991",
+    "drug": "BENRALIZUMAB",
+    "diseaseId": "HP_0002110",
+    "disease": "Bronchiectasis",
+    "date": "2021-07",
+    "nct": "NCT05006573",
+    "title": "Efficacy and Safety of Benralizumab in Patients With Non-cystic Fibrosis Bronchiectasis",
+    "conditions": [
+      "Non-cystic Fibrosis Bronchiectasis"
+    ],
+    "interventions": [
+      "Benralizumab",
+      "Placebo to Benralizumab"
+    ]
+  },
+  {
+    "idx": 44,
+    "drugId": "CHEMBL185",
+    "drug": "FLUOROURACIL",
+    "diseaseId": "EFO_0004208",
+    "disease": "Vitiligo",
+    "date": "2022-09",
+    "nct": "NCT05008887",
+    "title": "Fractional CO2 Laser-assisted Cutaneous Delivery of Methotrexate Versus 5-fluorouracil in Stable Non-segmental Vitiligo",
+    "conditions": [
+      "Vitiligo"
+    ],
+    "interventions": [
+      "Methotrexate",
+      "5-fluorouracil",
+      "Fractional CO2 laser"
+    ]
+  },
+  {
+    "idx": 45,
+    "drugId": "CHEMBL19019",
+    "drug": "NALTREXONE",
+    "diseaseId": "EFO_0003877",
+    "disease": "sleep apnea",
+    "date": "2021-08",
+    "nct": "NCT05037032",
+    "title": "Effects of Naltrexone on Nocturnal Breathing Patterns at Altitude",
+    "conditions": [
+      "Altitude",
+      "Sleep Apnea, Central"
+    ],
+    "interventions": [
+      "Naltrexone Pill",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 46,
+    "drugId": "CHEMBL190461",
+    "drug": "CANNABIDIOL",
+    "diseaseId": "EFO_0003944",
+    "disease": "tibia fracture",
+    "date": "2021-10",
+    "nct": "NCT04768478",
+    "title": "CBD for Pain Reduction and Opioid Use After Ankle and Tibia Fracture ORIF",
+    "conditions": [
+      "Ankle Fractures",
+      "Tibia Fracture"
+    ],
+    "interventions": [
+      "CBD",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 47,
+    "drugId": "CHEMBL190461",
+    "drug": "CANNABIDIOL",
+    "diseaseId": "EFO_0009854",
+    "disease": "treatment resistant depression",
+    "date": "2021-07",
+    "nct": "NCT04732169",
+    "title": "Cannabidiol for Treatment Resistant Depression",
+    "conditions": [
+      "Treatment Resistant Depression"
+    ],
+    "interventions": [
+      "Active study drug ( oral CBD)",
+      "matching placebo"
+    ]
+  },
+  {
+    "idx": 48,
+    "drugId": "CHEMBL2028019",
+    "drug": "CARIPRAZINE",
+    "diseaseId": "EFO_0003888",
+    "disease": "attention deficit hyperactivity disorder",
+    "date": "2021-12",
+    "nct": "NCT04843423",
+    "title": "Adjunct Treatment With Cariprazine for Adults With Attention-deficit/Hyperactivity Disorder",
+    "conditions": [
+      "Attention Deficit Hyperactivity Disorder"
+    ],
+    "interventions": [
+      "Cariprazine"
+    ]
+  },
+  {
+    "idx": 49,
+    "drugId": "CHEMBL2103735",
+    "drug": "CETRORELIX ACETATE",
+    "diseaseId": "HP_0000138",
+    "disease": "Ovarian cyst",
+    "date": "2021-05",
+    "nct": "NCT04993924",
+    "title": "GnRH Antagonist Pre-treatment in the Early Follicular Phase for Resolution of a Baseline Functional Ovarian Cyst",
+    "conditions": [
+      "IVF",
+      "Ovarian Cysts"
+    ],
+    "interventions": [
+      "Cetrorelix Acetate, Ganerelix Acetate"
+    ]
+  },
+  {
+    "idx": 50,
+    "drugId": "CHEMBL2107830",
+    "drug": "EMPAGLIFLOZIN",
+    "diseaseId": "HP_0001943",
+    "disease": "Hypoglycemia",
+    "date": "2022-03",
+    "nct": "NCT05036317",
+    "title": "Empagliflozin for the Treatment of Postprandial Hypoglycemia",
+    "conditions": [
+      "Postprandial Hypoglycemia"
+    ],
+    "interventions": [
+      "Empagliflozin (Jardiance\u00ae;",
+      "Placebo Control Intervention"
+    ]
+  },
+  {
+    "idx": 51,
+    "drugId": "CHEMBL2108027",
+    "drug": "DULAGLUTIDE",
+    "diseaseId": "EFO_0000660",
+    "disease": "polycystic ovary syndrome",
+    "date": "2021-05",
+    "nct": "NCT04876027",
+    "title": "GLP-1 RAs in Patients With Polycystic Ovary Syndrome (PCOS)",
+    "conditions": [
+      "Polycystic Ovary Syndrome"
+    ],
+    "interventions": [
+      "GLP-1 RAs",
+      "calorie restricted diet"
+    ]
+  },
+  {
+    "idx": 52,
+    "drugId": "CHEMBL2108675",
+    "drug": "DUPILUMAB",
+    "diseaseId": "EFO_0004212",
+    "disease": "Keloid",
+    "date": "2021-05",
+    "nct": "NCT04988022",
+    "title": "Dupilumab in the Treatment of Keloids",
+    "conditions": [
+      "Keloid"
+    ],
+    "interventions": [
+      "Dupilumab",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 53,
+    "drugId": "CHEMBL2108724",
+    "drug": "SEMAGLUTIDE",
+    "diseaseId": "EFO_0001645",
+    "disease": "coronary artery disease",
+    "date": "2021-11",
+    "nct": "NCT05071417",
+    "title": "Effect Of Semaglutide In Coronary Atheroma Plaque",
+    "conditions": [
+      "Atheroscleroses, Coronary"
+    ],
+    "interventions": [
+      "Semaglutide"
+    ]
+  },
+  {
+    "idx": 54,
+    "drugId": "CHEMBL2108811",
+    "drug": "VISILIZUMAB",
+    "diseaseId": "EFO_0000222",
+    "disease": "acute myeloid leukemia",
+    "date": "2021-05",
+    "nct": "NCT04722952",
+    "title": "PD-1 Inhibitor Combined With Azacytidine and Homoharringtonine\uff0cCytarabine, G-CSF for Refractory or Relapsed AML",
+    "conditions": [
+      "Immunotherapy",
+      "Refractory Leukemia",
+      "Relapsed Adult AML",
+      "Acute Myeloid Leukemia"
+    ],
+    "interventions": [
+      "Visilizumab"
+    ]
+  },
+  {
+    "idx": 55,
+    "drugId": "CHEMBL2219418",
+    "drug": "NALOXEGOL",
+    "diseaseId": "MONDO_0043510",
+    "disease": "brain injury",
+    "date": "2022-03",
+    "nct": "NCT05008926",
+    "title": "The NIPA Study Naloxegol Administration to Prevent Opioids Induced Gastrointestinal Motility Disturbance in Brain Injured PAtients",
+    "conditions": [
+      "Brain Injuries"
+    ],
+    "interventions": [
+      "Naloxegol",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 56,
+    "drugId": "CHEMBL2356097",
+    "drug": "METOPROLOL SUCCINATE",
+    "diseaseId": "EFO_0005251",
+    "disease": "hypotension",
+    "date": "2025-12",
+    "nct": "NCT04914234",
+    "title": "Premedication With Atenolol Versus Metoprolol for Controlled Hypotensive Anesthesia During Nasal Surgeries",
+    "conditions": [
+      "Hypotension Drug-Induced"
+    ],
+    "interventions": [
+      "Atenolol Succinate Oral Tablet",
+      "Metoprolol Succinate Oral Tablet"
+    ]
+  },
+  {
+    "idx": 57,
+    "drugId": "CHEMBL2364655",
+    "drug": "EVOLOCUMAB",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2021-06",
+    "nct": "NCT04941105",
+    "title": "Impact of PCSK9 Inhibition on Clinical Outcome in Patients During the Inflammatory Stage of the COVID-19",
+    "conditions": [
+      "Sars-CoV-2 Infection"
+    ],
+    "interventions": [
+      "Evolocumab",
+      "Saline solution"
+    ]
+  },
+  {
+    "idx": 58,
+    "drugId": "CHEMBL2387408",
+    "drug": "LINERIXIBAT",
+    "diseaseId": "HP_0000989",
+    "disease": "Pruritus",
+    "date": "2021-08",
+    "nct": "NCT04950127",
+    "title": "Global Linerixibat Itch Study of Efficacy and Safety in Primary Biliary Cholangitis (PBC) (GLISTEN)",
+    "conditions": [
+      "Pruritus"
+    ],
+    "interventions": [
+      "Linerixibat",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 59,
+    "drugId": "CHEMBL25",
+    "drug": "ASPIRIN",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 60,
+    "drugId": "CHEMBL3137301",
+    "drug": "SACUBITRIL",
+    "diseaseId": "EFO_0005529",
+    "disease": "Chagas cardiomyopathy",
+    "date": "2021-05",
+    "nct": "NCT04853758",
+    "title": "Angiotensin Receptor-Neprilysin Inhibition in Chagas Cardiomyopathy With Reduced Ejection Fraction: ANSWER-HF.",
+    "conditions": [
+      "Chagas Cardiomyopathy"
+    ],
+    "interventions": [
+      "Sacubitril / Valsartan Oral Tablet [Entresto]",
+      "Enalapril"
+    ]
+  },
+  {
+    "idx": 61,
+    "drugId": "CHEMBL3186492",
+    "drug": "ONDANSETRON HYDROCHLORIDE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 62,
+    "drugId": "CHEMBL33986",
+    "drug": "BUTORPHANOL",
+    "diseaseId": "HP_0002093",
+    "disease": "Respiratory insufficiency",
+    "date": "2022-01",
+    "nct": "NCT05024799",
+    "title": "Effect of Different Sedation and Analgesia Strategies on Patients With Mechanical Ventilation",
+    "conditions": [
+      "Respiratory Insufficiency"
+    ],
+    "interventions": [
+      "Fentanyl, propofol",
+      "fentanyl and dexmedetomindine",
+      "Butorphanol and propofol",
+      "Butorphanol and dexmedetomindine"
+    ]
+  },
+  {
+    "idx": 63,
+    "drugId": "CHEMBL3833307",
+    "drug": "SATRALIZUMAB",
+    "diseaseId": "EFO_0004991",
+    "disease": "Myasthenia gravis",
+    "date": "2021-10",
+    "nct": "NCT04963270",
+    "title": "A Study To Evaluate Efficacy, Safety, Pharmacokinetics, And Pharmacodynamics Of Satralizumab In Patients With Generalized Myasthenia Gravis",
+    "conditions": [
+      "Generalized Myasthenia Gravis"
+    ],
+    "interventions": [
+      "Satralizumab",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 64,
+    "drugId": "CHEMBL393220",
+    "drug": "ATORVASTATIN CALCIUM",
+    "diseaseId": "EFO_1001466",
+    "disease": "Graves ophthalmopathy",
+    "date": "2024-01",
+    "nct": "NCT05049603",
+    "title": "A Randomized Clinical Trial to Evaluate the Effects of Atorvastatin on Graves' Orbitopathy (GO): the STAGO-2 Study",
+    "conditions": [
+      "Graves' Orbitopathy"
+    ],
+    "interventions": [
+      "Atorvastatin 20mg",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 65,
+    "drugId": "CHEMBL3989977",
+    "drug": "EMAPALUMAB",
+    "diseaseId": "EFO_0007135",
+    "disease": "adult-onset Still's disease",
+    "date": "2021-12",
+    "nct": "NCT05001737",
+    "title": "Evaluate Efficacy, Safety and Tolerability, PK and PD of Emapalumab in Children and Adults With MAS in Still's or SLE",
+    "conditions": [
+      "Macrophage Activation Syndrome",
+      "Secondary Hemophagocytic Lymphohistiocytosis",
+      "Still Disease",
+      "Systemic Lupus Erythematosus",
+      "SJIA",
+      "AOSD",
+      "MAS"
+    ],
+    "interventions": [
+      "Emapalumab"
+    ]
+  },
+  {
+    "idx": 66,
+    "drugId": "CHEMBL408403",
+    "drug": "ANGIOTENSIN II",
+    "diseaseId": "HP_0031273",
+    "disease": "Shock",
+    "date": "2022-06",
+    "nct": "NCT04904562",
+    "title": "Angiotensin II for Distributive Shock",
+    "conditions": [
+      "Distributive Shock"
+    ],
+    "interventions": [
+      "Angiotensin II",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 67,
+    "drugId": "CHEMBL413",
+    "drug": "SIROLIMUS",
+    "diseaseId": "EFO_0007328",
+    "disease": "influenza",
+    "date": "2023-05",
+    "nct": "NCT03901001",
+    "title": "Adjunctive Sirolimus and Oseltamivir Versus Oseltamivir Alone for Treatment of Influenza",
+    "conditions": [
+      "Influenza"
+    ],
+    "interventions": [
+      "sirolimus and oseltamivir",
+      "Oseltamivir"
+    ]
+  },
+  {
+    "idx": 68,
+    "drugId": "CHEMBL4297526",
+    "drug": "REMIMAZOLAM",
+    "diseaseId": "EFO_0001645",
+    "disease": "coronary artery disease",
+    "date": "2021-11",
+    "nct": "NCT05041725",
+    "title": "The Impact of Remimazolam for Postoperative Sedation on the Left Ventricular Systolic Performance in Cardiac Surgery",
+    "conditions": [
+      "Coronary Artery Disease"
+    ],
+    "interventions": [
+      "Remimazolam Injection [Byfavo]"
+    ]
+  },
+  {
+    "idx": 69,
+    "drugId": "CHEMBL4297526",
+    "drug": "REMIMAZOLAM",
+    "diseaseId": "EFO_0003843",
+    "disease": "pain",
+    "date": "2021-09",
+    "nct": "NCT04947345",
+    "title": "The Availability and Safety Study of Remimazolam Besylate for Injection on Sedation of ERAS Patients",
+    "conditions": [
+      "Analgesia",
+      "Postoperative Pain"
+    ],
+    "interventions": [
+      "Remimazolam Besylate",
+      "Propofol"
+    ]
+  },
+  {
+    "idx": 70,
+    "drugId": "CHEMBL4297526",
+    "drug": "REMIMAZOLAM",
+    "diseaseId": "EFO_0004888",
+    "disease": "post operative nausea and vomiting",
+    "date": "2021-05",
+    "nct": "NCT04861337",
+    "title": "Remimazolam and Postoperative Nausea and Vomiting in High-risk Patients",
+    "conditions": [
+      "Postoperative Nausea and Vomiting",
+      "Benzodiazepine",
+      "High-risk Patients"
+    ],
+    "interventions": [
+      "Remimazolam",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 71,
+    "drugId": "CHEMBL4297526",
+    "drug": "REMIMAZOLAM",
+    "diseaseId": "EFO_0005251",
+    "disease": "hypotension",
+    "date": "2021-07",
+    "nct": "NCT04908553",
+    "title": "Study on the Safety and Effectiveness of Remimazolam Tosilate for Injection for Short-term Elective Surgery in Adults",
+    "conditions": [
+      "Hypotension During Surgery"
+    ],
+    "interventions": [
+      "Remimazolam Tosilate for Injection 0.1mg/kg",
+      "Remimazolam Tosilate for Injection 0.15mg/kg",
+      "Remimazolam Tosilate for Injection 0.2mg/kg"
+    ]
+  },
+  {
+    "idx": 72,
+    "drugId": "CHEMBL429910",
+    "drug": "DAPAGLIFLOZIN",
+    "diseaseId": "EFO_0000275",
+    "disease": "atrial fibrillation",
+    "date": "2021-07",
+    "nct": "NCT04792190",
+    "title": "Use of Dapagliflozin to Reduce Burden of Atrial Fibrillation in Patients Undergoing Catheter Ablation of Symptomatic Atrial Fibrillation",
+    "conditions": [
+      "Atrial Fibrillation"
+    ],
+    "interventions": [
+      "dapagliflozin",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 73,
+    "drugId": "CHEMBL434394",
+    "drug": "NEBIVOLOL",
+    "diseaseId": "EFO_0000341",
+    "disease": "chronic obstructive pulmonary disease",
+    "date": "2021-10",
+    "nct": "NCT04845061",
+    "title": "Evaluating the Outcome of Cardio Selective beta1- Blockers Use in Patients With Copd",
+    "conditions": [
+      "Copd"
+    ],
+    "interventions": [
+      "Nebivolol Tablets"
+    ]
+  },
+  {
+    "idx": 74,
+    "drugId": "CHEMBL434394",
+    "drug": "NEBIVOLOL",
+    "diseaseId": "EFO_0009658",
+    "disease": "adverse effect",
+    "date": "2030-01",
+    "nct": "NCT04432610",
+    "title": "Echocardiographic Study of a Single Dose Bisoprolol Versus Nebivolol in Healthy Subjects",
+    "conditions": [
+      "Bisoprolol Adverse Reaction",
+      "Nebivolol Adverse Reaction"
+    ],
+    "interventions": [
+      "Bisoprolol versus Nebivolol"
+    ]
+  },
+  {
+    "idx": 75,
+    "drugId": "CHEMBL45",
+    "drug": "MELATONIN",
+    "diseaseId": "EFO_0003854",
+    "disease": "postmenopausal osteoporosis",
+    "date": "2021-05",
+    "nct": "NCT04864509",
+    "title": "The Effects of Melatonin Treatment on Bone, Marrow, Sleep and Blood Pressure",
+    "conditions": [
+      "Osteoporosis, Postmenopausal"
+    ],
+    "interventions": [
+      "Melatonin 10 MG",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 76,
+    "drugId": "CHEMBL45",
+    "drug": "MELATONIN",
+    "diseaseId": "HP_0000713",
+    "disease": "Agitation",
+    "date": "2021-06",
+    "nct": "NCT04908605",
+    "title": "Emergence Agitation After Nasal Surgery: a Randomized Controlled Comparison Between Melatonin and Mirtazapine",
+    "conditions": [
+      "Agitation"
+    ],
+    "interventions": [
+      "Mirtazapine",
+      "Melatonin",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 77,
+    "drugId": "CHEMBL4594446",
+    "drug": "DOTINURAD",
+    "diseaseId": "EFO_0004274",
+    "disease": "gout",
+    "date": "2021-12",
+    "nct": "NCT05007392",
+    "title": "A Study to Evaluate Efficacy of Dotinurad and Febuxostat for the Treatment of Participants With Gout",
+    "conditions": [
+      "Gout"
+    ],
+    "interventions": [
+      "Dotinurad",
+      "Febuxostat",
+      "Dotinurad Matched Placebo",
+      "Febuxostat Matched Placebo"
+    ]
+  },
+  {
+    "idx": 78,
+    "drugId": "CHEMBL46740",
+    "drug": "BAZEDOXIFENE",
+    "diseaseId": "EFO_0001065",
+    "disease": "endometriosis",
+    "date": "2023-12",
+    "nct": "NCT05059626",
+    "title": "Endometriosis and Microvascular Dysfunction; Simvastatin and Duavee",
+    "conditions": [
+      "Endometriosis"
+    ],
+    "interventions": [
+      "simvastatin 10mg",
+      "Bazedoxifene 20/Estrogens,Con 0.45Mg Tb"
+    ]
+  },
+  {
+    "idx": 79,
+    "drugId": "CHEMBL469",
+    "drug": "KETOROLAC",
+    "diseaseId": "EFO_0003959",
+    "disease": "cleft lip",
+    "date": "2021-09",
+    "nct": "NCT04771156",
+    "title": "Ketorolac in Palatoplasty",
+    "conditions": [
+      "Cleft Lip and Palate"
+    ],
+    "interventions": [
+      "Ketorolac",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 80,
+    "drugId": "CHEMBL516",
+    "drug": "CYPROHEPTADINE",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2021-07",
+    "nct": "NCT04979221",
+    "title": "Effect of Cyproheptadine on Ventilatory Support-free Days in Critically Ill Patients With COVID-19",
+    "conditions": [
+      "COVID-19 Pneumonia"
+    ],
+    "interventions": [
+      "Cyproheptadine"
+    ]
+  },
+  {
+    "idx": 81,
+    "drugId": "CHEMBL517712",
+    "drug": "ATROPINE",
+    "diseaseId": "EFO_1000644",
+    "disease": "newborn respiratory distress syndrome",
+    "date": "2022-04",
+    "nct": "NCT05065424",
+    "title": "Premedication for Less Invasive Surfactant Administration Study (PRELISA)",
+    "conditions": [
+      "Respiratory Distress Syndrome, Newborn"
+    ],
+    "interventions": [
+      "IV Atropine and Fentanyl Premedication Arm",
+      "IV Normal Saline Placebo Arm"
+    ]
+  },
+  {
+    "idx": 82,
+    "drugId": "CHEMBL534",
+    "drug": "KETOTIFEN",
+    "diseaseId": "MONDO_0100096",
+    "disease": "COVID-19",
+    "date": "2022-05",
+    "nct": "NCT05007522",
+    "title": "Ketotifen and Indomethacin Combination Treatment Clinical Trial for COVID-19",
+    "conditions": [
+      "COVID-19 Respiratory Infection"
+    ],
+    "interventions": [
+      "Ketotifen/Indomethacin",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 83,
+    "drugId": "CHEMBL569713",
+    "drug": "SCOPOLAMINE",
+    "diseaseId": "HP_0002013",
+    "disease": "Vomiting",
+    "date": "2021-10",
+    "nct": "NCT04785118",
+    "title": "Hyoscine Butyl-bromide Versus Ondansetron for Nausea and Vomiting During Cesarean Section Under Spinal Anesthesia",
+    "conditions": [
+      "Vomiting"
+    ],
+    "interventions": [
+      "Hyoscine N Butylbromide",
+      "Ondansetron",
+      "Saline"
+    ]
+  },
+  {
+    "idx": 84,
+    "drugId": "CHEMBL596",
+    "drug": "FENTANYL",
+    "diseaseId": "EFO_0003884",
+    "disease": "chronic kidney disease",
+    "date": "2021-05",
+    "nct": "NCT04908345",
+    "title": "Methadone Anesthesia For Kidney Transplant Receptors",
+    "conditions": [
+      "Renal Failure Chronic",
+      "Surgery"
+    ],
+    "interventions": [
+      "Methadone",
+      "Fentanyl"
+    ]
+  },
+  {
+    "idx": 85,
+    "drugId": "CHEMBL599",
+    "drug": "MELOXICAM",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 86,
+    "drugId": "CHEMBL632",
+    "drug": "BETAMETHASONE",
+    "diseaseId": "EFO_1001077",
+    "disease": "orbital plasma cell granuloma",
+    "date": "2022-01",
+    "nct": "NCT03958344",
+    "title": "Intraorbital Injection Versus Oral Steroid in Anterior Idiopathic Orbital Inflammation",
+    "conditions": [
+      "Orbital Pseudotumor"
+    ],
+    "interventions": [
+      "Prednisolone",
+      "Triamcinolone + Betamethason"
+    ]
+  },
+  {
+    "idx": 87,
+    "drugId": "CHEMBL632",
+    "drug": "BETAMETHASONE",
+    "diseaseId": "EFO_1001466",
+    "disease": "Graves ophthalmopathy",
+    "date": "2021-12",
+    "nct": "NCT04976816",
+    "title": "Local Betamethasone Versus Triamcinolone Injection in Management of Thyroid Eye Disease",
+    "conditions": [
+      "Thyroid Eye Disease"
+    ],
+    "interventions": [
+      "peri-levator betamethasone injection",
+      "peri-levator triamcinolone injection",
+      "peri-levator and retrobulbar betamethasone injection",
+      "peri-levator and retrobulbar triamcinolone injection"
+    ]
+  },
+  {
+    "idx": 88,
+    "drugId": "CHEMBL635",
+    "drug": "PREDNISONE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 89,
+    "drugId": "CHEMBL645",
+    "drug": "BISOPROLOL",
+    "diseaseId": "EFO_0009658",
+    "disease": "adverse effect",
+    "date": "2030-01",
+    "nct": "NCT04432610",
+    "title": "Echocardiographic Study of a Single Dose Bisoprolol Versus Nebivolol in Healthy Subjects",
+    "conditions": [
+      "Bisoprolol Adverse Reaction",
+      "Nebivolol Adverse Reaction"
+    ],
+    "interventions": [
+      "Bisoprolol versus Nebivolol"
+    ]
+  },
+  {
+    "idx": 90,
+    "drugId": "CHEMBL651",
+    "drug": "METHADONE",
+    "diseaseId": "EFO_0003884",
+    "disease": "chronic kidney disease",
+    "date": "2021-05",
+    "nct": "NCT04908345",
+    "title": "Methadone Anesthesia For Kidney Transplant Receptors",
+    "conditions": [
+      "Renal Failure Chronic",
+      "Surgery"
+    ],
+    "interventions": [
+      "Methadone",
+      "Fentanyl"
+    ]
+  },
+  {
+    "idx": 91,
+    "drugId": "CHEMBL654",
+    "drug": "MIRTAZAPINE",
+    "diseaseId": "HP_0000713",
+    "disease": "Agitation",
+    "date": "2021-06",
+    "nct": "NCT04908605",
+    "title": "Emergence Agitation After Nasal Surgery: a Randomized Controlled Comparison Between Melatonin and Mirtazapine",
+    "conditions": [
+      "Agitation"
+    ],
+    "interventions": [
+      "Mirtazapine",
+      "Melatonin",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 92,
+    "drugId": "CHEMBL690",
+    "drug": "PRAVASTATIN SODIUM",
+    "diseaseId": "EFO_0003854",
+    "disease": "postmenopausal osteoporosis",
+    "date": "2021-11",
+    "nct": "NCT04719481",
+    "title": "Pravastatin Reduces Acute Phase Response of Zoledronic Acid",
+    "conditions": [
+      "Postmenopausal Osteoporosis"
+    ],
+    "interventions": [
+      "Pravastatin Sodium 80 MG",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 93,
+    "drugId": "CHEMBL762",
+    "drug": "OXYMETAZOLINE",
+    "diseaseId": "MONDO_0000728",
+    "disease": "ptosis",
+    "date": "2021-06",
+    "nct": "NCT04831047",
+    "title": "The Effect of Upneeq (Oxymetazoline Hydrochloride 0.1%) on Eyelid Position, Eye Redness, and Eye Appearance",
+    "conditions": [
+      "Ptosis, Eyelid",
+      "Conjunctiva Inflamed",
+      "Eye Manifestations"
+    ],
+    "interventions": [
+      "Oxymetazoline hydrochloride 0.1% ophthalmic solution",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 94,
+    "drugId": "CHEMBL778",
+    "drug": "DEXMEDETOMIDINE",
+    "diseaseId": "HP_0002093",
+    "disease": "Respiratory insufficiency",
+    "date": "2022-01",
+    "nct": "NCT04878510",
+    "title": "Non-invasive Ventilation and Dex in Critically Ill Adults",
+    "conditions": [
+      "Respiratory Insufficiency"
+    ],
+    "interventions": [
+      "Dexmedetomidine",
+      "Placebo"
+    ]
+  },
+  {
+    "idx": 95,
+    "drugId": "CHEMBL778",
+    "drug": "DEXMEDETOMIDINE",
+    "diseaseId": "HP_0002140",
+    "disease": "Ischemic stroke",
+    "date": "2024-03",
+    "nct": "NCT04916197",
+    "title": "Effect of Postoperative Prolonged Sedation With Dexmedetomidine After Successful Reperfusion With EVT on Long-term Prognosis in Patients With AIS (PPDET)",
+    "conditions": [
+      "Acute Ischemic Stroke"
+    ],
+    "interventions": [
+      "Dexmedetomidine prolonged sedation",
+      "0.9% saline"
+    ]
+  },
+  {
+    "idx": 96,
+    "drugId": "CHEMBL778",
+    "drug": "DEXMEDETOMIDINE",
+    "diseaseId": "MONDO_0002258",
+    "disease": "pharyngitis",
+    "date": "2021-08",
+    "nct": "NCT04955158",
+    "title": "Dexmedetpmidine Versus Ketamine for Postoperative Sore Throat in Sinus Surgery",
+    "conditions": [
+      "Sore Throat"
+    ],
+    "interventions": [
+      "Dexmedetomidine",
+      "Ketamine",
+      "saline 0.9%"
+    ]
+  },
+  {
+    "idx": 97,
+    "drugId": "CHEMBL79",
+    "drug": "LIDOCAINE",
+    "diseaseId": "EFO_0004888",
+    "disease": "post operative nausea and vomiting",
+    "date": "2022-10",
+    "nct": "NCT04810494",
+    "title": "Intranasal Lidocaine for Prevention of Postoperative Nausea and Vomiting.",
+    "conditions": [
+      "Postoperative Nausea and Vomiting"
+    ],
+    "interventions": [
+      "2% Lidocaine HCl topical solution",
+      "0.9% Sodium chloride"
+    ]
+  },
+  {
+    "idx": 98,
+    "drugId": "CHEMBL803",
+    "drug": "CYTARABINE",
+    "diseaseId": "MONDO_0013730",
+    "disease": "graft versus host disease",
+    "date": "2021-07",
+    "nct": "NCT04945096",
+    "title": "Outcomes of Patients After Allo-HSCT With Decitabine and NAC",
+    "conditions": [
+      "Engraft Failure",
+      "Relapse",
+      "GVHD"
+    ],
+    "interventions": [
+      "decitabine",
+      "Acetylcysteine",
+      "Semustine",
+      "Cytarabine",
+      "Busulfan",
+      "Cyclophosphamide",
+      "Cyclosporin A",
+      "Anti-thymocyte globulin",
+      "Mycophenolate"
+    ]
+  },
+  {
+    "idx": 99,
+    "drugId": "CHEMBL877",
+    "drug": "TRANEXAMIC ACID",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 100,
+    "drugId": "CHEMBL877",
+    "drug": "TRANEXAMIC ACID",
+    "diseaseId": "EFO_0009373",
+    "disease": "edema",
+    "date": "2021-08",
+    "nct": "NCT04951128",
+    "title": "The Effect of Local Tranexamic Acid on Post-operative Edema and Ecchymosis in Eyelid Surgery",
+    "conditions": [
+      "Edema",
+      "Ecchymosis; Eyelid"
+    ],
+    "interventions": [
+      "Tranexamic acid injection",
+      "Local anesthetic control"
+    ]
+  },
+  {
+    "idx": 101,
+    "drugId": "CHEMBL877",
+    "drug": "TRANEXAMIC ACID",
+    "diseaseId": "HP_0100806",
+    "disease": "Sepsis",
+    "date": "2021-06",
+    "nct": "NCT04910464",
+    "title": "Early Tranexamic Acid and Modulating the Inflammatory Response in Sepsis",
+    "conditions": [
+      "Sepsis"
+    ],
+    "interventions": [
+      "Tranexamic acid",
+      "0.9% saline"
+    ]
+  },
+  {
+    "idx": 102,
+    "drugId": "CHEMBL895",
+    "drug": "NALBUPHINE",
+    "diseaseId": "HP_0000175",
+    "disease": "Cleft palate",
+    "date": "2021-06",
+    "nct": "NCT04928391",
+    "title": "A Single Bolus of Dexmedetomidine Versus Normal Saline in Postoperative Agitation",
+    "conditions": [
+      "Cleft Palate"
+    ],
+    "interventions": [
+      "Dexmedetomidine",
+      "0.9% saline"
+    ]
+  },
+  {
+    "idx": 103,
+    "drugId": "CHEMBL902",
+    "drug": "FAMOTIDINE",
+    "diseaseId": "EFO_0005611",
+    "disease": "opioid dependence",
+    "date": "2021-05",
+    "nct": "NCT04766996",
+    "title": "PROUD Study - Preventing Opioid Use Disorders",
+    "conditions": [
+      "Anesthesia",
+      "Opioid Use"
+    ],
+    "interventions": [
+      "Guided mindfulness exercises",
+      "Self-administered aromatherapy",
+      "Baby aspirin",
+      "Tylenol/Acetaminophen",
+      "Pregabalin",
+      "Prednisone",
+      "Meloxicam",
+      "Prilosec",
+      "Tramadol",
+      "Voltaren",
+      "Zofran",
+      "Pepcid",
+      "Reglan",
+      "Versed",
+      "Lidocaine",
+      "Propofol",
+      "Ancef",
+      "Tranexamic Acid (TXA)",
+      "Decadron",
+      "Bupivacaine hydrochloride",
+      "Toradol"
+    ]
+  },
+  {
+    "idx": 104,
+    "drugId": "CHEMBL940",
+    "drug": "GABAPENTIN",
+    "diseaseId": "MONDO_0002959",
+    "disease": "radiculopathy",
+    "date": "2022-02",
+    "nct": "NCT04865042",
+    "title": "Short-term Effectiveness of Gabapentin Versus Placebo in Acute Lumbosacral Radiculalgia by Herniation Disc (GRADE)",
+    "conditions": [
+      "Radiculopathy of Lumbosacral Spine Due to Disc Disorder"
+    ],
+    "interventions": [
+      "Gabapentin 300mg",
+      "PLACEBO"
+    ]
+  }
+]

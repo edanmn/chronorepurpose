@@ -1,0 +1,42 @@
+{
+  "chem_21_23": {
+    "n_strict": 970,
+    "n_with_smiles": 2395,
+    "ECFP4_MaxSim": {
+      "MRR": 0.043,
+      "Hits@10": 0.1031,
+      "Hits@50": 0.233
+    },
+    "ECFP4_MeanSim": {
+      "MRR": 0.0405,
+      "Hits@10": 0.0753,
+      "Hits@50": 0.1598
+    }
+  },
+  "chem_23_25": {
+    "n_strict": 393,
+    "n_with_smiles": 2936,
+    "ECFP4_MaxSim": {
+      "MRR": 0.053,
+      "Hits@10": 0.1196,
+      "Hits@50": 0.2468
+    },
+    "ECFP4_MeanSim": {
+      "MRR": 0.0337,
+      "Hits@10": 0.0687,
+      "Hits@50": 0.1399
+    }
+  },
+  "status_2503_p34": {
+    "Completed": 26250,
+    "Missing": 11855,
+    "Recruiting": 8587,
+    "Terminated": 8384,
+    "Active, not recruiting": 5533,
+    "Unknown status": 5367,
+    "Not yet recruiting": 2860,
+    "Withdrawn": 2529,
+    "Suspended": 565,
+    "Enrolling by invitation": 504
+  }
+}

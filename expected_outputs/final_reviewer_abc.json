@@ -1,0 +1,196 @@
+{
+  "G0_strictly_historical_vocab": {
+    "21.04->23.02": {
+      "nD_hist": 3211,
+      "nT_hist": 29293,
+      "nS_hist": 12761,
+      "HistGB": {
+        "S_strict": 0.0108,
+        "S_verified": 0.0074,
+        "S_therapeutic": 0.0096
+      },
+      "DistMult": {
+        "S_strict": [
+          0.0227,
+          0.0017
+        ],
+        "S_verified": [
+          0.0303,
+          0.0048
+        ],
+        "S_therapeutic": [
+          0.0245,
+          0.0073
+        ]
+      },
+      "HeteroRGCN": {
+        "S_strict": [
+          0.0165,
+          0.0012
+        ],
+        "S_verified": [
+          0.034,
+          0.0079
+        ],
+        "S_therapeutic": [
+          0.0225,
+          0.0069
+        ]
+      }
+    },
+    "23.02->25.03": {
+      "nD_hist": 4026,
+      "nT_hist": 29065,
+      "nS_hist": 15081,
+      "HistGB": {
+        "S_strict": 0.0184,
+        "S_verified": 0.0259,
+        "S_therapeutic": 0.0311
+      },
+      "DistMult": {
+        "S_strict": [
+          0.0283,
+          0.0046
+        ],
+        "S_verified": [
+          0.0369,
+          0.0082
+        ],
+        "S_therapeutic": [
+          0.0371,
+          0.0076
+        ]
+      },
+      "HeteroRGCN": {
+        "S_strict": [
+          0.0181,
+          0.0023
+        ],
+        "S_verified": [
+          0.0169,
+          0.001
+        ],
+        "S_therapeutic": [
+          0.0187,
+          0.0011
+        ]
+      }
+    }
+  },
+  "W2_per_seed_Delta_circ": {
+    "42": {
+      "S_verified": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.0397,
+          "Drug_CI": [
+            0.0168,
+            0.067
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0363,
+          "Drug_CI": [
+            0.0152,
+            0.0618
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      },
+      "S_therapeutic": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.0486,
+          "Drug_CI": [
+            0.0204,
+            0.0828
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0444,
+          "Drug_CI": [
+            0.0181,
+            0.076
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      }
+    },
+    "43": {
+      "S_verified": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.036,
+          "Drug_CI": [
+            0.0145,
+            0.0618
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0367,
+          "Drug_CI": [
+            0.0157,
+            0.0622
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      },
+      "S_therapeutic": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.0432,
+          "Drug_CI": [
+            0.0167,
+            0.0752
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0449,
+          "Drug_CI": [
+            0.0188,
+            0.0764
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      }
+    },
+    "44": {
+      "S_verified": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.0355,
+          "Drug_CI": [
+            0.0149,
+            0.0601
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0377,
+          "Drug_CI": [
+            0.0167,
+            0.0632
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      },
+      "S_therapeutic": {
+        "HistGB_vs_DistMult": {
+          "Delta_circ": 0.0418,
+          "Drug_CI": [
+            0.0167,
+            0.0722
+          ],
+          "Drug_p_raw": 0.0002
+        },
+        "HistGB_vs_HeteroRGCN": {
+          "Delta_circ": 0.0444,
+          "Drug_CI": [
+            0.0182,
+            0.0759
+          ],
+          "Drug_p_raw": 0.0002
+        }
+      }
+    }
+  }
+}

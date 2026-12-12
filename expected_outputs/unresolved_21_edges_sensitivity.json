@@ -1,0 +1,36 @@
+{
+  "W1": {
+    "n_unresolved": 2,
+    "G3_minus_DirectCirc": {
+      "2Hop_strict": 0.0098,
+      "RA_strict": 0.0149,
+      "HistGB_strict": 0.0175,
+      "HistGB_ver": 0.0083,
+      "HistGB_ther": 0.0073
+    },
+    "G3_minus_ConfirmedOnly": {
+      "2Hop_strict": 0.0098,
+      "RA_strict": 0.0149,
+      "HistGB_strict": 0.0175,
+      "HistGB_ver": 0.0083,
+      "HistGB_ther": 0.0073
+    }
+  },
+  "W2": {
+    "n_unresolved": 19,
+    "G3_minus_DirectCirc": {
+      "2Hop_strict": 0.0085,
+      "RA_strict": 0.0113,
+      "HistGB_strict": 0.0125,
+      "HistGB_ver": 0.0135,
+      "HistGB_ther": 0.0159
+    },
+    "G3_minus_ConfirmedOnly": {
+      "2Hop_strict": 0.0085,
+      "RA_strict": 0.0113,
+      "HistGB_strict": 0.0119,
+      "HistGB_ver": 0.0083,
+      "HistGB_ther": 0.0095
+    }
+  }
+}
